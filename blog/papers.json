@@ -1,5 +1,17 @@
 [
   {
+    "file": "self_substrate_triggered_esd.md",
+    "title": "自衬底触发多指 ESD 保护器件：让中心指当点火器，把 16 根指全部点亮",
+    "date": "2026-12-11",
+    "tags": [
+      "layout"
+    ],
+    "authors": "Ming-Dou Ker, Jia-Huei Chen",
+    "source": "IEEE Journal of Solid-State Circuits, vol. 41, no. 11, Nov. 2006, pp. 2601–2609（台湾交通大学 NCTU 纳米电子与特大系统实验室；0.13 µm CMOS，t_ox = 25 Å；DOI 10.1109/JSSC.2006.883331）",
+    "abstract": "多指 GGnMOS 在 ESD 应力下只有中间几指先导通，其余指旁观；因此面积翻倍，HBM/MM 等级却几乎不涨（360→480 µm 时 I_t2/µm 从 7.39 掉到 5.86）。本文把\"中间指必然先开\"这个由保护环几何决定的缺陷反过来用：中心指源极不接 VSS，改接插在各指漏区内的 P+ 触发节点（即各寄生 npn 的基极），中心指先触发后把源极电流灌进所有指的基极，正偏寄生 npn 实现全指同时导通，并在侧指导通后自动关断（自终止）。设计门槛被量化：R_well ≈ 172 Ω，需 ≈7 mA 触发电流才能把 V_BE 顶到 1.1 V 使 beta>1，低于门槛只换来 V_t1 从 4.8 V 降到 4.4 V、仍然靠 snapback。结果：480 µm 下 HBM 2.9→7.2 kV、MM 100→250 V；600 µm 下 HBM >8 kV、MM 375 V；零额外面积、零额外掩模、零外部 RC。",
+    "readtime": 15
+  },
+  {
     "file": "TCASII2022_Loop_Analysis_and_Stability_Considerations_of_Hybrid_PA_Supply_Modulators.md",
     "title": "混合 PA 电源调制器的环路分析与稳定性：电流环放大\"等效跨导\"",
     "date": "2026-10-11",

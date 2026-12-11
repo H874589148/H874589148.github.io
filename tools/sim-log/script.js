@@ -4,8 +4,8 @@
 
     var STORE_KEY = 'ee-sim-log';
     var PARASITIC_TYPES = ['R+C+CC', 'R+C', 'R', 'C+CC', 'No R/C'];
-    var CATEGORIES = ['common', 'amp', 'ldo', 'power', 'custom'];
-    var CATEGORY_NAMES = { amp: 'AMP', ldo: 'LDO', power: 'PowerStage', custom: '自定义' };
+    var CATEGORIES = ['common', 'amp', 'ldo', 'power', 'ams', 'custom'];
+    var CATEGORY_NAMES = { amp: 'AMP', ldo: 'LDO', power: 'PowerStage', ams: 'AMS', custom: '自定义' };
     var CURRENT_TYPES = { ZTC: 'ZTC（零温度系数）', PTAT: 'PTAT（正比于绝对温度）', POLY: 'POLY（多项式补偿）' };
     var CUSTOM_ITEMS_MAX = 30;
     var COLORS = {
@@ -19,7 +19,12 @@
         mcMode: 'global', voltPreset: '1.62–1.98 V', voltCustom: '',
         tempPreset: '-50–160 °C', tempCustom: '', simMode: '前仿', parasiticType: '',
         category: 'common', cmVolt: '', currentType: 'ZTC',
-        loadCurrent: '', loadCap: '', paraR: '', paraL: ''
+        loadCurrent: '', loadCap: '', paraR: '', paraL: '',
+        powerUpRate: '1 V/µs', powerUpRateCustom: '',
+        powerDownRate: '1 V/µs', powerDownRateCustom: '',
+        netlistType: 'RTL网表', netlistTypeCustom: '', interfacePath: '',
+        configType: '理想时钟', configTypeCustom: '',
+        otpConfig: 'NA', otpConfigCustom: ''
     };
     var OPTIONS = {
         simType: ['tt', 'corner', 'mc'],
@@ -28,7 +33,12 @@
         voltPreset: ['1.62–1.98 V', '1.7–1.9 V', '1.65–1.95 V', '1.08–1.32 V', '2.97–3.63 V', '4.5–5.5 V', '4.5 V, 5 V, 5.5 V', '1.8 V', '3.3 V', '__custom__'],
         tempPreset: ['-50–160 °C', '-40–150 °C', '-40–125 °C', '-40–85 °C', '-20–85 °C', '0–70 °C', '25 °C', '27 °C', '125 °C', '__custom__'],
         simMode: ['前仿', '后仿'], parasiticType: [''].concat(PARASITIC_TYPES),
-        currentType: ['ZTC', 'PTAT', 'POLY']
+        currentType: ['ZTC', 'PTAT', 'POLY'],
+        powerUpRate: ['1 V/µs', '1 V/ms', '__custom__'],
+        powerDownRate: ['1 V/µs', '1 V/ms', '__custom__'],
+        netlistType: ['RTL网表', '门级网表', '后仿网表', '__custom__'],
+        configType: ['理想时钟', '真实时钟', '无时钟', '__custom__'],
+        otpConfig: ['Read EFUSE', '不Read EFUSE', 'NA', '__custom__']
     };
     function objectOrEmpty(value) {
         return value && typeof value === 'object' && !Array.isArray(value) ? value : {};
@@ -56,7 +66,7 @@
         });
         /* category 不在 OPTIONS（对应隐藏输入而非 select），单独白名单校验 */
         if (CATEGORIES.indexOf(result.category) === -1) result.category = DEFAULTS.category;
-        result.customItems = normalizeItems(state.customItems);
+        result.itemsByCategory = normalizeItemsByCategory(state.itemsByCategory, state.customItems);
         result.format = normalizeFormat(state.format);
         return result;
     }
@@ -76,6 +86,18 @@
         }
         return result;
     }
+    /* 新结构按分类保存；旧版 customItems 仅迁移到“自定义”分类。 */
+    function normalizeItemsByCategory(itemsByCategory, legacyCustomItems) {
+        var source = objectOrEmpty(itemsByCategory), result = {};
+        CATEGORIES.forEach(function (category) {
+            var items = source[category];
+            if (category === 'custom' && !Array.isArray(items) && Array.isArray(legacyCustomItems)) {
+                items = legacyCustomItems;
+            }
+            result[category] = normalizeItems(items);
+        });
+        return result;
+    }
     function parseState(raw) {
         try { return normalizeState(JSON.parse(raw)); }
         catch (e) { return normalizeState({}); }
@@ -83,6 +105,9 @@
 
     /* ---------- 字段组装 ---------- */
     function field(label, value) { return { label: label, value: String(value == null ? '' : value).trim() }; }
+    function presetValue(state, key) {
+        return state[key] === '__custom__' ? state[key + 'Custom'] : state[key];
+    }
 
     function buildFields(state) {
         var s = normalizeState(state), t = s.simType;
@@ -101,7 +126,7 @@
         f.push(field('温度', s.tempPreset === '__custom__' ? s.tempCustom : s.tempPreset));
         f.push(field('仿真方式', s.simMode));
         if (s.simMode === '后仿') f.push(field('寄生提参', s.parasiticType || '（待选择）'));
-        /* 模块类别专有字段：common 不追加；自定义条目仅条目名非空的行进输出 */
+        /* 模块类别专有字段：common 不追加模块名；附加条目仅条目名非空的行进输出 */
         if (s.category === 'amp') {
             f.push(field('电路模块', CATEGORY_NAMES.amp));
             f.push(field('共模输入电压', s.cmVolt));
@@ -114,12 +139,20 @@
             f.push(field('电路模块', CATEGORY_NAMES.power));
             f.push(field('寄生电阻', s.paraR));
             f.push(field('寄生电感', s.paraL));
+        } else if (s.category === 'ams') {
+            f.push(field('电路模块', CATEGORY_NAMES.ams));
+            f.push(field('上电速度', presetValue(s, 'powerUpRate')));
+            f.push(field('下电速度', presetValue(s, 'powerDownRate')));
+            f.push(field('数字网表类型', presetValue(s, 'netlistType')));
+            f.push(field('Interface 配置', s.interfacePath));
+            f.push(field('Config 配置', presetValue(s, 'configType')));
+            f.push(field('OTP 配置', presetValue(s, 'otpConfig')));
         } else if (s.category === 'custom') {
             f.push(field('电路模块', CATEGORY_NAMES.custom));
-            s.customItems.forEach(function (item) {
-                if (item.label.trim()) f.push(field(item.label, item.value));
-            });
         }
+        s.itemsByCategory[s.category].forEach(function (item) {
+            if (item.label.trim()) f.push(field(item.label, item.value));
+        });
         return f;
     }
 
@@ -197,6 +230,7 @@
             CURRENT_TYPES: CURRENT_TYPES, CUSTOM_ITEMS_MAX: CUSTOM_ITEMS_MAX,
             COLORS: COLORS, DEFAULTS: DEFAULTS, OPTIONS: OPTIONS,
             normalizeFormat: normalizeFormat, normalizeState: normalizeState, normalizeItems: normalizeItems,
+            normalizeItemsByCategory: normalizeItemsByCategory,
             parseState: parseState,
             buildFields: buildFields, buildHtml: buildHtml, buildPlain: buildPlain, buildMd: buildMd,
             buildLatex: buildLatex, escapeHtml: escapeHtml, mdEscape: mdEscape, latexEscape: latexEscape
@@ -206,7 +240,8 @@
 
     var $ = function (id) { return document.getElementById(id); };
     var els = {}, formats = {}, outputs = {};
-    var customRows = [];
+    var customRows = [], itemsByCategory = normalizeItemsByCategory(null, null);
+    var currentItemsCategory = 'common';
     Object.keys(DEFAULTS).forEach(function (key) { els[key] = $(key); });
     ['label', 'value'].forEach(function (group) {
         formats[group] = { bold: $(group + 'Bold'), italic: $(group + 'Italic'), color: $(group + 'Color') };
@@ -221,6 +256,9 @@
         $('mcCountCustomWrap').style.display = isMc && els.mcCount.value === '__custom__' ? '' : 'none';
         $('voltCustomWrap').style.display = els.voltPreset.value === '__custom__' ? '' : 'none';
         $('tempCustomWrap').style.display = els.tempPreset.value === '__custom__' ? '' : 'none';
+        ['powerUpRate', 'powerDownRate', 'netlistType', 'configType', 'otpConfig'].forEach(function (key) {
+            $(key + 'CustomWrap').style.display = els[key].value === '__custom__' ? '' : 'none';
+        });
         var isPost = els.simMode.value === '后仿';
         $('parasiticTypeWrap').hidden = !isPost;
         els.parasiticType.disabled = !isPost;
@@ -229,7 +267,7 @@
         $('catAmpWrap').style.display = cat === 'amp' ? '' : 'none';
         $('catLdoWrap').style.display = cat === 'ldo' ? '' : 'none';
         $('catPowerWrap').style.display = cat === 'power' ? '' : 'none';
-        $('catCustomWrap').style.display = cat === 'custom' ? '' : 'none';
+        $('catAmsWrap').style.display = cat === 'ams' ? '' : 'none';
         CATEGORIES.forEach(function (c) {
             $('catBtn-' + c).setAttribute('aria-pressed', String(c === cat));
         });
@@ -268,12 +306,26 @@
         customRows.forEach(function (r) { list.removeChild(r.row); });
         customRows = [];
     }
+    function captureCustomRows() {
+        itemsByCategory[currentItemsCategory] = customRows.map(function (r) {
+            return { label: r.labelInput.value, value: r.valueInput.value };
+        });
+    }
+    function loadCustomRows(category) {
+        currentItemsCategory = category;
+        clearCustomRows();
+        (itemsByCategory[category] || []).forEach(function (item) { addCustomRow(item.label, item.value); });
+    }
+    function syncItemLimit() {
+        var atLimit = customRows.length >= CUSTOM_ITEMS_MAX;
+        $('customAddBtn').disabled = atLimit;
+        $('customItemsLimit').textContent = atLimit ? '当前模板已达到 ' + CUSTOM_ITEMS_MAX + ' 条上限，删除条目后可继续添加。' : '';
+    }
     function readState() {
         var state = { format: {} };
         Object.keys(els).forEach(function (key) { state[key] = els[key].value; });
-        state.customItems = customRows.map(function (r) {
-            return { label: r.labelInput.value, value: r.valueInput.value };
-        });
+        captureCustomRows();
+        state.itemsByCategory = itemsByCategory;
         Object.keys(formats).forEach(function (group) {
             state.format[group] = {
                 bold: formats[group].bold.checked, italic: formats[group].italic.checked,
@@ -295,6 +347,7 @@
     function render() {
         syncVisibility();
         var state = readState(), fields = buildFields(state);
+        syncItemLimit();
         outputs.html = buildHtml(fields, state.format, 'word');
         outputs.plain = buildPlain(fields);
         outputs.md = buildMd(fields, state.format);
@@ -312,8 +365,8 @@
         try { state = parseState(localStorage.getItem(STORE_KEY)); } catch (e) { state = normalizeState({}); }
         Object.keys(els).forEach(function (key) { els[key].value = state[key]; });
         applyFormat(state.format);
-        clearCustomRows();
-        state.customItems.forEach(function (item) { addCustomRow(item.label, item.value); });
+        itemsByCategory = state.itemsByCategory;
+        loadCustomRows(state.category);
     }
 
     /* ---------- 复制 ---------- */
@@ -413,14 +466,16 @@
                 formats[group][key].addEventListener('change', render);
             });
         });
-        /* 分类按钮：写隐藏输入 category 后重渲染；各类别数据隐藏保留 */
+        /* 分类按钮：先保存旧分类附加行，再载入目标分类；各模板数据独立保留 */
         CATEGORIES.forEach(function (c) {
             $('catBtn-' + c).addEventListener('click', function () {
+                captureCustomRows();
                 els.category.value = c;
+                loadCustomRows(c);
                 render();
             });
         });
-        /* 自定义条目：容器委托 input（实时收集）与 click（删除行） */
+        /* 附加条目：容器委托 input（实时收集）与 click（删除当前分类行） */
         $('customList').addEventListener('input', render);
         $('customList').addEventListener('click', function (e) {
             var idx = -1;

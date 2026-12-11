@@ -79,7 +79,7 @@
                 hint: '<strong>如何添加新论文：</strong>在 <code>blog/papers/</code> 目录下新建 <code>.md</code> 文件（文件头写 <code>title / date / tags / authors / source / abstract</code> 等 front matter，写法可参考已有文章），然后双击 <code>tools/build-blog.bat</code> 重建清单并刷新本页即可。正文支持 Markdown 语法与 LaTeX 公式（<code>$...$</code> 行内 / <code>$$...$$</code> 独立成行）。'
             }
         };
-        var TAG_NAMES = { analog: '模拟电路', power: '电力电子', control: '控制理论', noise: '噪声与匹配', tools: '工具', motor: '电机' };
+        var TAG_NAMES = { analog: '模拟电路', power: '电力电子', control: '控制理论', noise: '噪声与匹配', tools: '工具', motor: '电机', layout: '版图设计' };
         /* ?m=papers 进入论文分享；兼容旧单数 ?m=paper */
         var modParam = new URLSearchParams(location.search).get('m');
         if (modParam === 'paper') modParam = 'papers';

@@ -62,6 +62,19 @@
 .custom-row .custom-del {
     flex: 0 0 auto;
 }
+#extraItemsWrap h4 {
+    margin: 0 0 var(--space-sm);
+}
+#customItemsLimit {
+    margin-top: var(--space-sm);
+    color: var(--color-accent);
+}
+#customItemsLimit:empty {
+    display: none;
+}
+#customAddBtn:disabled {
+    cursor: not-allowed;
+}
 
 /* 预览区：字段名黑体加粗、值楷体斜体 */
 .simlog-preview {

@@ -29,7 +29,7 @@
         </div>
         <p id="sim-ui-warning" class="hint" role="status"></p>
         <section id="sim-panel-settings" role="tabpanel" aria-labelledby="sim-tab-settings">
-        <p class="tool-desc">按电路模块类别（Common / AMP / LDO / PowerStage / 自定义）填写仿真设置与后仿寄生提参类型，实时生成规范化记录；字段名与字段值可分别设置加粗、斜体和颜色。默认字段名黑体加粗、值楷体斜体，支持 Word、Markdown、LaTeX 三格式复制。填写内容及样式自动保存在本机，刷新后恢复。</p>
+        <p class="tool-desc">按电路模块类别（Common / AMP / LDO / PowerStage / AMS / 自定义）填写仿真设置与后仿寄生提参类型，实时生成规范化记录；每个模板均可独立添加或删除附加条目。字段名与字段值可分别设置加粗、斜体和颜色。默认字段名黑体加粗、值楷体斜体，支持 Word、Markdown、LaTeX 三格式复制。填写内容及样式自动保存在本机，刷新后恢复。</p>
 
         <div class="simlog-layout">
             <aside class="simlog-params">
@@ -40,6 +40,7 @@
                         <button type="button" class="btn cat-btn" id="catBtn-amp" data-cat="amp" aria-pressed="false">AMP</button>
                         <button type="button" class="btn cat-btn" id="catBtn-ldo" data-cat="ldo" aria-pressed="false">LDO</button>
                         <button type="button" class="btn cat-btn" id="catBtn-power" data-cat="power" aria-pressed="false">PowerStage</button>
+                        <button type="button" class="btn cat-btn" id="catBtn-ams" data-cat="ams" aria-pressed="false">AMS</button>
                         <button type="button" class="btn cat-btn" id="catBtn-custom" data-cat="custom" aria-pressed="false">自定义</button>
                     </div>
                     <input type="hidden" id="category" value="common">
@@ -176,10 +177,82 @@
                         </div>
                         <p class="hint">此处记录仿真中加入的寄生数值（键合线、封装、走线等），与上方后仿「寄生提参」的提取类型含义不同。</p>
                     </div>
-                    <div class="cat-fields" id="catCustomWrap" style="display:none;">
+                    <div class="cat-fields" id="catAmsWrap" style="display:none;">
+                        <div class="field">
+                            <label for="powerUpRate">上电速度</label>
+                            <select id="powerUpRate">
+                                <option value="1 V/µs" selected>1 V/µs</option>
+                                <option value="1 V/ms">1 V/ms</option>
+                                <option value="__custom__">自定义…</option>
+                            </select>
+                        </div>
+                        <div class="field sub-field" id="powerUpRateCustomWrap" style="display:none;">
+                            <label for="powerUpRateCustom">自定义上电速度</label>
+                            <input type="text" id="powerUpRateCustom" placeholder="如：0.5 V/µs">
+                        </div>
+                        <div class="field">
+                            <label for="powerDownRate">下电速度</label>
+                            <select id="powerDownRate">
+                                <option value="1 V/µs" selected>1 V/µs</option>
+                                <option value="1 V/ms">1 V/ms</option>
+                                <option value="__custom__">自定义…</option>
+                            </select>
+                        </div>
+                        <div class="field sub-field" id="powerDownRateCustomWrap" style="display:none;">
+                            <label for="powerDownRateCustom">自定义下电速度</label>
+                            <input type="text" id="powerDownRateCustom" placeholder="如：0.5 V/µs">
+                        </div>
+                        <div class="field">
+                            <label for="netlistType">数字网表类型</label>
+                            <select id="netlistType">
+                                <option value="RTL网表" selected>RTL网表</option>
+                                <option value="门级网表">门级网表</option>
+                                <option value="后仿网表">后仿网表</option>
+                                <option value="__custom__">自定义…</option>
+                            </select>
+                        </div>
+                        <div class="field sub-field" id="netlistTypeCustomWrap" style="display:none;">
+                            <label for="netlistTypeCustom">自定义数字网表类型</label>
+                            <input type="text" id="netlistTypeCustom" placeholder="如：RTL + 门级混合网表">
+                        </div>
+                        <div class="field">
+                            <label for="interfacePath">Interface 配置</label>
+                            <input type="text" id="interfacePath" placeholder="如：../sim/ams_tb/interface.cfg" aria-describedby="amsHint">
+                        </div>
+                        <div class="field">
+                            <label for="configType">Config 配置</label>
+                            <select id="configType">
+                                <option value="理想时钟" selected>理想时钟</option>
+                                <option value="真实时钟">真实时钟</option>
+                                <option value="无时钟">无时钟</option>
+                                <option value="__custom__">自定义…</option>
+                            </select>
+                        </div>
+                        <div class="field sub-field" id="configTypeCustomWrap" style="display:none;">
+                            <label for="configTypeCustom">自定义 Config 配置</label>
+                            <input type="text" id="configTypeCustom" placeholder="如：理想时钟，周期 10 ns">
+                        </div>
+                        <div class="field">
+                            <label for="otpConfig">OTP 配置</label>
+                            <select id="otpConfig">
+                                <option value="Read EFUSE">Read EFUSE</option>
+                                <option value="不Read EFUSE">不Read EFUSE</option>
+                                <option value="NA" selected>NA</option>
+                                <option value="__custom__">自定义…</option>
+                            </select>
+                        </div>
+                        <div class="field sub-field" id="otpConfigCustomWrap" style="display:none;">
+                            <label for="otpConfigCustom">自定义 OTP 配置</label>
+                            <input type="text" id="otpConfigCustom" placeholder="如：Read EFUSE，使用用户配置">
+                        </div>
+                        <p class="hint" id="amsHint">上电 / 下电速度记录电源电压斜率，自定义时请填写完整工程值及单位。Interface 配置仅记录文件路径文本，不读取或校验本地文件。</p>
+                    </div>
+                    <div class="cat-fields" id="extraItemsWrap">
+                        <h4>附加条目</h4>
                         <div id="customList"></div>
                         <button class="btn cat-btn" id="customAddBtn" type="button">+ 添加条目</button>
-                        <p class="hint">条目名与内容均自由填写；条目名为空的行不会写入输出，但会保留在界面与本机存档中。</p>
+                        <p class="hint">当前模板的附加条目独立保存；条目名为空的行不会写入输出，但会保留在界面与本机存档中。</p>
+                        <p class="hint" id="customItemsLimit" role="status"></p>
                     </div>
                     <p class="hint" id="simlogHint">电压 / 温度选「自定义…」后可直接填写任意点或范围；顶部分类按钮切换模块类别，各类别已填内容切换后保留；设置自动保存在本机，刷新后恢复。</p>
                 </div>

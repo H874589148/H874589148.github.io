@@ -345,15 +345,154 @@ test('入口与脚本语法保持有效；窄屏、隐藏与焦点规则存在',
     assert.doesNotMatch(css, /#[\da-f]{3,8}\b/i);
 });
 
+test('AMS 按钮顺序、默认字段、全部预设与非法值回退符合模板约定', () => {
+    const categories = ['common', 'amp', 'ldo', 'power', 'ams', 'custom'];
+    const positions = categories.map(c => html.indexOf('id="catBtn-' + c + '"'));
+    assert.ok(positions.every((p, i) => p >= 0 && (i === 0 || p > positions[i - 1])));
+    const expected = {
+        powerUpRate: '1 V/µs', powerDownRate: '1 V/µs', netlistType: 'RTL网表',
+        interfacePath: '', configType: '理想时钟', otpConfig: 'NA'
+    };
+    for (const [key, value] of Object.entries(expected)) assert.equal(M.DEFAULTS[key], value, key);
+    const fields = M.buildFields({ category: 'ams' });
+    assert.deepEqual(fields.map(f => f.label), [
+        '仿真路径', '仿真类型', '电压', '温度', '仿真方式', '电路模块',
+        '上电速度', '下电速度', '数字网表类型', 'Interface 配置', 'Config 配置', 'OTP 配置'
+    ]);
+    const values = fieldValues({ category: 'ams' });
+    assert.equal(values['电路模块'], 'AMS');
+    assert.equal(values['上电速度'], '1 V/µs');
+    assert.equal(values['下电速度'], '1 V/µs');
+    assert.equal(values['数字网表类型'], 'RTL网表');
+    assert.equal(values['Config 配置'], '理想时钟');
+    assert.equal(values['OTP 配置'], 'NA');
+    const labels = {
+        powerUpRate: '上电速度', powerDownRate: '下电速度', netlistType: '数字网表类型',
+        configType: 'Config 配置', otpConfig: 'OTP 配置'
+    };
+    for (const [key, label] of Object.entries(labels)) {
+        for (const value of M.OPTIONS[key].filter(v => v !== '__custom__')) {
+            assert.equal(fieldValues({ category: 'ams', [key]: value })[label], value, key + '=' + value);
+        }
+    }
+    const bad = M.normalizeState({
+        powerUpRate: 'bad', powerDownRate: {}, netlistType: 'toString',
+        configType: '<script>', otpConfig: 'read', interfacePath: 42
+    });
+    for (const [key, value] of Object.entries(expected)) assert.equal(bad[key], value, key);
+});
+
+test('AMS 自定义输入联动、四种输出、路径记录与刷新恢复', () => {
+    const h = harness();
+    h.click('catBtn-ams');
+    for (const key of ['powerUpRate', 'powerDownRate', 'netlistType', 'configType', 'otpConfig']) {
+        h.change(key, '__custom__');
+        assert.equal(h.nodes[key + 'CustomWrap'].style.display, '', key);
+    }
+    h.change('powerUpRateCustom', '0.5 V/µs');
+    h.change('powerDownRateCustom', '2 V/ms');
+    h.change('netlistTypeCustom', 'RTL + 门级混合网表');
+    h.change('interfacePath', 'F:\\sim\\ams_tb\\interface.cfg');
+    h.change('configTypeCustom', '真实时钟，周期 10 ns');
+    h.change('otpConfigCustom', 'Read EFUSE，使用用户配置');
+    const fields = M.buildFields(h.state()), values = fieldValues(h.state());
+    assert.equal(values['上电速度'], '0.5 V/µs');
+    assert.equal(values['下电速度'], '2 V/ms');
+    assert.equal(values['数字网表类型'], 'RTL + 门级混合网表');
+    assert.equal(values['Interface 配置'], 'F:\\sim\\ams_tb\\interface.cfg');
+    assert.equal(values['Config 配置'], '真实时钟，周期 10 ns');
+    assert.equal(values['OTP 配置'], 'Read EFUSE，使用用户配置');
+    for (const build of [M.buildPlain, M.buildHtml, M.buildMd, M.buildLatex]) {
+        const text = build === M.buildHtml ? build(fields, undefined, 'preview') : build(fields);
+        for (const label of ['上电速度', '下电速度', '数字网表类型', 'Interface 配置', 'Config 配置', 'OTP 配置']) {
+            assert.ok(text.includes(label), label);
+        }
+        assert.ok(text.includes('interface'), 'Interface 路径');
+    }
+    assert.match(M.buildLatex(fields), /ams\\_tb/);
+    assert.ok(M.buildPlain(M.buildFields({ category: 'ams', interfacePath: '/home/user/ams_tb/interface.cfg' })).includes('/home/user/ams_tb/interface.cfg'));
+    h.change('powerUpRateCustom', '');
+    assert.match(M.buildPlain(M.buildFields(h.state())), /上电速度：（待填写）/);
+    h.change('powerUpRateCustom', '0.5 V/µs');
+    h.click('catBtn-common');
+    assert.equal(h.nodes.catAmsWrap.style.display, 'none');
+    h.click('catBtn-ams');
+    assert.equal(fieldValues(h.state())['数字网表类型'], 'RTL + 门级混合网表');
+    const restored = harness({ raw: h.raw });
+    assert.equal(restored.state().category, 'ams');
+    assert.equal(restored.nodes.powerUpRateCustomWrap.style.display, '');
+    assert.equal(restored.nodes.powerUpRateCustom.value, '0.5 V/µs');
+    assert.equal(restored.nodes.interfacePath.value, 'F:\\sim\\ams_tb\\interface.cfg');
+});
+
+test('六个模板的附加条目独立增删、切换不串行且刷新后保持', () => {
+    const h = harness();
+    M.CATEGORIES.forEach((category, index) => {
+        h.click('catBtn-' + category);
+        h.click('customAddBtn');
+        assert.equal(h.nodes.customList.children.length, 1, category);
+        const row = h.nodes.customList.children[0];
+        row.children[0].value = '条目' + index;
+        row.children[1].value = '内容' + index;
+        h.nodes.customList.emit('input', { target: row.children[0] });
+        assert.equal(fieldValues(h.state())['条目' + index], '内容' + index);
+        if (category === 'common') assert.ok(!('电路模块' in fieldValues(h.state())));
+    });
+    const restored = harness({ raw: h.raw });
+    M.CATEGORIES.forEach((category, index) => {
+        restored.click('catBtn-' + category);
+        assert.equal(restored.nodes.customList.children.length, 1, category);
+        assert.equal(restored.nodes.customList.children[0].children[0].value, '条目' + index);
+        assert.equal(restored.state().itemsByCategory[category][0].value, '内容' + index);
+    });
+    restored.click('catBtn-ams');
+    const amsRow = restored.nodes.customList.children[0];
+    restored.nodes.customList.emit('click', { target: amsRow.children[2] });
+    assert.equal(restored.nodes.customList.children.length, 0);
+    assert.deepEqual(restored.state().itemsByCategory.ams, []);
+    restored.click('catBtn-amp');
+    assert.equal(restored.nodes.customList.children.length, 1);
+    assert.equal(restored.nodes.customList.children[0].children[0].value, '条目1');
+});
+
+test('旧 customItems 无损迁移，新结构优先且每类 30 条上限有明确反馈', () => {
+    const legacy = {
+        category: 'custom', simPath: '../sim/legacy/',
+        customItems: [{ label: '环路带宽', value: '10 MHz' }, { label: '', value: '保留空名' }]
+    };
+    const normalized = M.normalizeState(legacy);
+    assert.deepEqual(normalized.itemsByCategory.custom, legacy.customItems);
+    assert.equal(normalized.simPath, legacy.simPath);
+    assert.equal(Object.hasOwn(normalized, 'customItems'), false);
+    assert.deepEqual(M.normalizeState({ itemsByCategory: { custom: [] }, customItems: legacy.customItems }).itemsByCategory.custom, []);
+    const migrated = harness({ raw: JSON.stringify(legacy) });
+    assert.equal(migrated.nodes.customList.children.length, 2);
+    assert.equal(fieldValues(migrated.state())['环路带宽'], '10 MHz');
+    assert.equal(Object.hasOwn(migrated.state(), 'customItems'), false);
+    const h = harness();
+    for (let i = 0; i < M.CUSTOM_ITEMS_MAX; i++) h.click('customAddBtn');
+    assert.equal(h.nodes.customList.children.length, 30);
+    assert.equal(h.nodes.customAddBtn.disabled, true);
+    assert.match(h.nodes.customItemsLimit.textContent, /30 条上限/);
+    h.click('customAddBtn');
+    assert.equal(h.nodes.customList.children.length, 30);
+    const row = h.nodes.customList.children[0];
+    h.nodes.customList.emit('click', { target: row.children[2] });
+    assert.equal(h.nodes.customList.children.length, 29);
+    assert.equal(h.nodes.customAddBtn.disabled, false);
+    assert.equal(h.nodes.customItemsLimit.textContent, '');
+});
+
 test('分类按钮切换显隐与激活态，专有字段按类别追加且切走保留数据', () => {
     const h = harness();
-    for (const id of ['catAmpWrap', 'catLdoWrap', 'catPowerWrap', 'catCustomWrap']) assert.equal(h.nodes[id].style.display, 'none');
+    for (const id of ['catAmpWrap', 'catLdoWrap', 'catPowerWrap', 'catAmsWrap']) assert.equal(h.nodes[id].style.display, 'none');
+    assert.notEqual(h.nodes.extraItemsWrap.style.display, 'none');
     assert.equal(h.nodes['catBtn-common'].attributes['aria-pressed'], 'true');
     assert.doesNotMatch(h.nodes.simlogPreview.innerHTML, /电路模块/);
     h.click('catBtn-amp');
     assert.equal(h.state().category, 'amp');
     assert.equal(h.nodes.catAmpWrap.style.display, '');
-    assert.equal(h.nodes.catCustomWrap.style.display, 'none');
+    assert.equal(h.nodes.catAmsWrap.style.display, 'none');
     assert.equal(h.nodes['catBtn-amp'].attributes['aria-pressed'], 'true');
     assert.equal(h.nodes['catBtn-common'].attributes['aria-pressed'], 'false');
     h.change('cmVolt', '0.9 V'); h.change('currentType', 'PTAT');
@@ -376,6 +515,10 @@ test('分类按钮切换显隐与激活态，专有字段按类别追加且切�
     assert.equal(fv3['电路模块'], 'PowerStage');
     assert.equal(fv3['寄生电阻'], '50 mΩ');
     assert.equal(fv3['寄生电感'], '2 nH');
+    h.click('catBtn-ams');
+    assert.equal(h.nodes.catPowerWrap.style.display, 'none');
+    assert.equal(h.nodes.catAmsWrap.style.display, '');
+    assert.equal(fieldValues(h.state())['电路模块'], 'AMS');
     h.click('catBtn-common');
     assert.ok(!('电路模块' in fieldValues(h.state())));
     const restored = harness({ raw: h.raw });
@@ -383,23 +526,23 @@ test('分类按钮切换显隐与激活态，专有字段按类别追加且切�
     assert.equal(fieldValues(restored.state())['共模输入电压'], '0.9 V');
 });
 
-test('customItems 规范化：非数组回落、脏项处理、控制字符截断、上限与类别白名单', () => {
-    assert.deepEqual(M.normalizeState({ customItems: 'bad' }).customItems, []);
-    assert.deepEqual(M.normalizeState({ customItems: [null, 42, 'x', [1], { label: 1 }, { label: 'a', value: 'b' }] }).customItems,
+test('分类附加条目规范化：非数组回落、脏项处理、控制字符截断、上限与类别白名单', () => {
+    assert.deepEqual(M.normalizeState({ itemsByCategory: 'bad' }).itemsByCategory.custom, []);
+    assert.deepEqual(M.normalizeState({ itemsByCategory: { custom: [null, 42, 'x', [1], { label: 1 }, { label: 'a', value: 'b' }] } }).itemsByCategory.custom,
         [{ label: '', value: '' }, { label: 'a', value: 'b' }]);
-    assert.deepEqual(M.normalizeState({ customItems: [{ label: 'a\x00b\n', value: 'c\x07d' }] }).customItems,
+    assert.deepEqual(M.normalizeState({ itemsByCategory: { ams: [{ label: 'a\x00b\n', value: 'c\x07d' }] } }).itemsByCategory.ams,
         [{ label: 'ab', value: 'cd' }]);
     const many = Array.from({ length: 40 }, (_, i) => ({ label: 'L' + i, value: 'v' }));
-    assert.equal(M.normalizeState({ customItems: many }).customItems.length, M.CUSTOM_ITEMS_MAX);
+    assert.equal(M.normalizeState({ itemsByCategory: { power: many } }).itemsByCategory.power.length, M.CUSTOM_ITEMS_MAX);
     assert.equal(M.normalizeState({ category: 'nope' }).category, 'common');
-    assert.deepEqual(M.CATEGORIES, ['common', 'amp', 'ldo', 'power', 'custom']);
-    assert.equal(M.normalizeState({ category: 'amp' }).category, 'amp');
+    assert.deepEqual(M.CATEGORIES, ['common', 'amp', 'ldo', 'power', 'ams', 'custom']);
+    assert.equal(M.normalizeState({ category: 'ams' }).category, 'ams');
 });
 
-test('自定义条目增删、空条目名过滤与刷新恢复', () => {
+test('自定义模板附加条目增删、空条目名过滤与刷新恢复', () => {
     const h = harness();
     h.click('catBtn-custom');
-    assert.equal(h.nodes.catCustomWrap.style.display, '');
+    assert.notEqual(h.nodes.extraItemsWrap.style.display, 'none');
     h.click('customAddBtn'); h.click('customAddBtn');
     assert.equal(h.nodes.customList.children.length, 2);
     const row0 = h.nodes.customList.children[0];
@@ -409,7 +552,7 @@ test('自定义条目增删、空条目名过滤与刷新恢复', () => {
     let fv = fieldValues(h.state());
     assert.equal(fv['电路模块'], '自定义');
     assert.equal(fv['环路带宽'], '10 MHz');
-    assert.equal(h.state().customItems.length, 2);
+    assert.equal(h.state().itemsByCategory.custom.length, 2);
     assert.equal(Object.keys(fv).length, 7);
     h.nodes.customList.emit('click', { target: row0.children[2] });
     assert.equal(h.nodes.customList.children.length, 1);
@@ -418,11 +561,11 @@ test('自定义条目增删、空条目名过滤与刷新恢复', () => {
     const restored = harness({ raw: h.raw });
     assert.equal(restored.nodes.customList.children.length, 1);
     assert.equal(restored.state().category, 'custom');
-    assert.equal(restored.nodes.catCustomWrap.style.display, '');
+    assert.notEqual(restored.nodes.extraItemsWrap.style.display, 'none');
 });
 
 test('自定义条目名与内容经 HTML/Markdown/LaTeX 转义，不注入标签或命令', () => {
-    const fields = M.buildFields({ category: 'custom', customItems: [{ label: '<b>x</b>&"*', value: 'F:\\a_b {y} $%' }] });
+    const fields = M.buildFields({ category: 'custom', itemsByCategory: { custom: [{ label: '<b>x</b>&"*', value: 'F:\\a_b {y} $%' }] } });
     const rich = M.buildHtml(fields, undefined, 'preview');
     assert.doesNotMatch(rich, /<b>/);
     assert.match(rich, /&lt;b&gt;/);
