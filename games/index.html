@@ -235,6 +235,7 @@
     <link rel="stylesheet" href="../css/yuexinmiao-widget.css">
     <div id="yuexinmiao-root"></div>
     <script src="../assets/music/playlist.js"></script>
+    <script src="../assets/data/daily-english.js"></script>
     <script src="../js/yuexinmiao-widget.js"></script>
     <script>
         YuexinmiaoWidget.init({
@@ -248,6 +249,9 @@
             music: {
                 baseUrl: '../assets/music/',
                 tracks: window.YuexinmiaoMusicTracks || []
+            },
+            english: {
+                data: window.YuexinmiaoDailyEnglish || null
             },
             links: {
                 games: 'index.html',

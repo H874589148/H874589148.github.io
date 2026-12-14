@@ -105,6 +105,7 @@
         baseUrl: (opts.music && typeof opts.music.baseUrl === 'string' && opts.music.baseUrl) || 'assets/music/',
         tracks: musicTracks(opts.music && opts.music.tracks)
       },
+      english: englishConfig(opts.english),
       autoIdle: opts.autoIdle !== false,        // 是否随机触发小动作
       speak: opts.speak !== false               // 是否自动冒泡
     };
@@ -137,6 +138,41 @@
     });
     return tracks;
   }
+  /* 每日英语配置：快照对象与代理列表都做白名单校验。 */
+  var ENGLISH_API = 'https://open.iciba.com/dsapi/';
+  var ENGLISH_PROXIES = [
+    'https://api.allorigins.win/raw?url=',
+    'https://api.codetabs.com/v1/proxy?quest='
+  ];
+  function normalizeEnglish(data) {
+    var fields = ['dateline', 'content', 'note', 'fenxiang_img', 'tts'], i, value;
+    if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('每日英语数据必须是对象');
+    for (i = 0; i < fields.length; i++) {
+      value = data[fields[i]];
+      if (typeof value !== 'string' || !value.trim()) throw new Error('每日英语字段缺失：' + fields[i]);
+    }
+    if (!/^https:\/\//i.test(data.fenxiang_img) || !/^https:\/\//i.test(data.tts)) {
+      throw new Error('每日英语媒体字段必须是 https 地址');
+    }
+    return { dateline: data.dateline.trim(), content: data.content.trim(), note: data.note.trim(),
+      fenxiang_img: data.fenxiang_img, tts: data.tts };
+  }
+  function dailyEnglishData(data) {
+    try { return normalizeEnglish(data); } catch (_) { return null; }
+  }
+  function englishConfig(opts) {
+    opts = opts || {};
+    var proxies = [];
+    (Array.isArray(opts.proxies) ? opts.proxies : []).forEach(function (url) {
+      if (typeof url === 'string' && /^https:\/\//i.test(url) && !/\s/.test(url) && proxies.indexOf(url) < 0) proxies.push(url);
+    });
+    return {
+      api: typeof opts.api === 'string' && /^https:\/\//i.test(opts.api) && !/\s/.test(opts.api) ? opts.api : ENGLISH_API,
+      proxies: proxies.length ? proxies : ENGLISH_PROXIES.slice(),
+      cacheKey: typeof opts.cacheKey === 'string' && /^[A-Za-z0-9_-]{1,64}$/.test(opts.cacheKey) ? opts.cacheKey : 'ym-daily-english',
+      data: dailyEnglishData(opts.data)
+    };
+  }
   function icon(paths) {
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths + '</svg>';
   }
@@ -148,6 +184,7 @@
     audioPlay: icon('<path d="m8 5 11 7-11 7Z"/>'),
     audioPause: icon('<path d="M8 5v14M16 5v14" stroke-width="3"/>'),
     audioLoading: icon('<path d="M20 12a8 8 0 1 1-8-8"/><path d="m16 4 4 4m0-4-4 4"/>'),
+    book: icon('<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/>'),
     hide: icon('<path d="m6 6 12 12M18 6 6 18"/>'),
     more: icon('<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>')
   };
@@ -181,6 +218,14 @@
     this._musicRequested = false;
     this._musicStatus = 'idle';
     this._musicSeq = 0;
+    this._ttsAudio = null;
+    this._ttsRequested = false;
+    this._ttsStatus = 'idle';
+    this._english = null;
+    this._englishOpen = false;
+    this._englishFetching = false;
+    this._englishRefreshSeq = 0;
+    this._copyTimer = null;
     this.menuOpen = false;
     this._build();
     this._load();
@@ -273,9 +318,62 @@
     control('number', '24点计算器', '<span aria-hidden="true">24</span>', null, cfg.links.calculator);
     this.audioBtn = control('audio', '随机播放音乐', ICONS.audioPlay, function () { self._toggleMusic(); });
     this._setMusicStatus('idle');
+    this.englishBtn = control('english', '每日学英语', ICONS.book, function () { self._toggleEnglish(); });
     this.toolbarList.appendChild(el('div', 'ym-divider'));
     this.hideBtn = control('hide', '隐藏看板娘', ICONS.hide, function () { self.hide(); });
     this.root.appendChild(this.toolbar);
+
+    // 每日英语弹窗：分享图 + 可复制双语文本 + 发音按钮，结构与气泡一致，默认收起。
+    this.englishPop = el('div', 'ym-english-pop');
+    this.englishPop.setAttribute('role', 'dialog');
+    this.englishPop.setAttribute('aria-label', '每日学英语');
+    this.englishPop.inert = true;
+    this.englishPop.tabIndex = -1;
+    var englishHead = el('div', 'ym-english-head');
+    this.englishDate = el('span', 'ym-english-date');
+    this.englishClose = el('button', 'ym-english-close', '×');
+    this.englishClose.type = 'button';
+    this.englishClose.title = '关闭弹窗';
+    this.englishClose.setAttribute('aria-label', '关闭每日英语弹窗');
+    this.englishClose.tabIndex = -1;
+    this._listen(this.englishClose, 'click', function () { self._closeEnglish(); });
+    englishHead.appendChild(this.englishDate);
+    englishHead.appendChild(this.englishClose);
+    this.englishPop.appendChild(englishHead);
+    this.englishImg = el('img', 'ym-english-img');
+    this.englishImg.alt = '';
+    this.englishImg.hidden = true;
+    this.englishImg.onerror = function () { self.englishImg.hidden = true; };
+    this.englishPop.appendChild(this.englishImg);
+    this.englishContent = el('button', 'ym-english-text');
+    this.englishContent.type = 'button';
+    this.englishContent.tabIndex = -1;
+    this.englishNote = el('button', 'ym-english-text ym-english-note');
+    this.englishNote.type = 'button';
+    this.englishNote.tabIndex = -1;
+    // 失败态下原文行作为重试入口；正常态点击即复制。
+    this._listen(this.englishContent, 'click', function () {
+      if (!self._english) { self._loadEnglish(true); return; }
+      self._copyEnglish(self._english.content, self.englishContent);
+    });
+    this._listen(this.englishNote, 'click', function () {
+      if (self._english) self._copyEnglish(self._english.note, self.englishNote);
+    });
+    this.englishPop.appendChild(this.englishContent);
+    this.englishPop.appendChild(this.englishNote);
+    this.englishFoot = el('div', 'ym-english-foot');
+    this.englishTts = el('button', 'ym-btn ym-english-tts', ICONS.audioPlay);
+    this.englishTts.type = 'button';
+    this.englishTts.title = '播放发音';
+    this.englishTts.setAttribute('aria-label', '播放发音');
+    this.englishTts.tabIndex = -1;
+    this._listen(this.englishTts, 'click', function () { self._toggleTts(); });
+    this.englishStatus = el('span', 'ym-english-status');
+    this.englishStatus.setAttribute('aria-live', 'polite');
+    this.englishFoot.appendChild(this.englishTts);
+    this.englishFoot.appendChild(this.englishStatus);
+    this.englishPop.appendChild(this.englishFoot);
+    this.root.appendChild(this.englishPop);
 
     // 显示按钮（隐藏后用于唤回）
     this.showBtn = el('button', 'ym-show-btn', '喵');
@@ -395,6 +493,19 @@
     this.bubble.style.top = (by - r.top) + 'px';
     this.bubble.classList.toggle('ym-bubble-below', below && !compact);
     this.bubble.classList.toggle('ym-bubble-compact', compact);
+
+    // 每日英语弹窗与工具栏同思路：贴在脚下，空间不足才翻到上方。
+    if (this._englishOpen) {
+      this.englishPop.style.maxWidth = Math.max(0, Math.min(300, vw - 16)) + 'px';
+      this.englishPop.style.maxHeight = Math.max(0, vh - 16) + 'px';
+      var pw = this.englishPop.offsetWidth, ph = this.englishPop.offsetHeight;
+      var px = clamp(r.right - pw, 8, Math.max(8, vw - pw - 8));
+      var py = r.bottom + gap;
+      if (py + ph > vh - 8 && r.top - ph - gap >= 8) py = r.top - ph - gap;
+      py = clamp(py, 8, Math.max(8, vh - ph - 8));
+      this.englishPop.style.left = (px - r.left) + 'px';
+      this.englishPop.style.top = (py - r.top) + 'px';
+    }
   };
 
   Widget.prototype._load = function () {
@@ -552,6 +663,8 @@
   };
   Widget.prototype._startMusic = function (fresh) {
     if (this._destroyed || !this.cfg.music.tracks.length) return;
+    // 发音与背景音乐双向互斥：开播任一方前先暂停另一方。
+    if (this._ttsRequested) this._pauseTts(false);
     if (fresh) this._musicTrack = randExcept(this.cfg.music.tracks, this._musicTrack);
     var self = this, seq = ++this._musicSeq;
     this._musicRequested = true;
@@ -594,6 +707,266 @@
     this._setMusicStatus('error');
     this.say(err && err.name === 'NotAllowedError' ? '浏览器阻止了播放，请再次点击音乐按钮。' :
       '音乐加载或播放失败，请再次点击重试。', 5000);
+  };
+
+  /* ---------- 每日英语：快照保底 + 后台代理刷新 + 当日缓存 ---------- */
+  Widget.prototype._todayKey = function () {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  };
+  Widget.prototype._readEnglishCache = function () {
+    try {
+      var raw = window.localStorage.getItem(this.cfg.english.cacheKey);
+      if (!raw) return null;
+      var parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed.day !== 'string') return null;
+      return { day: parsed.day, data: normalizeEnglish(parsed.data) };
+    } catch (_) { return null; }
+  };
+  Widget.prototype._writeEnglishCache = function (data) {
+    try {
+      window.localStorage.setItem(this.cfg.english.cacheKey, JSON.stringify({ day: this._todayKey(), data: data }));
+    } catch (_) {}
+  };
+  Widget.prototype._toggleEnglish = function () {
+    if (this._destroyed) return;
+    if (this._englishOpen) this._closeEnglish();
+    else this._openEnglish();
+  };
+  Widget.prototype._openEnglish = function () {
+    var nodes = [this.englishClose, this.englishContent, this.englishNote, this.englishTts];
+    this._englishOpen = true;
+    this.root.classList.add('ym-english-open');
+    this.englishPop.inert = false;
+    nodes.forEach(function (node) { node.tabIndex = 0; });
+    this._loadEnglish(false);
+    this._positionOverlays();
+    this.englishPop.focus({ preventScroll: true });
+  };
+  Widget.prototype._closeEnglish = function () {
+    if (!this._englishOpen) return;
+    this._englishOpen = false;
+    this.root.classList.remove('ym-english-open');
+    this.englishPop.inert = true;
+    clearTimeout(this._copyTimer);
+    this._copyTimer = null;
+    this.englishStatus.textContent = '';
+    [this.englishClose, this.englishContent, this.englishNote, this.englishTts].forEach(function (node) { node.tabIndex = -1; });
+    if (this.englishPop.contains(document.activeElement)) this.englishBtn.focus({ preventScroll: true });
+  };
+  Widget.prototype._loadEnglish = function (retry) {
+    var today = this._todayKey();
+    var cached = this._readEnglishCache();
+    var data = cached && cached.day === today ? cached.data : this.cfg.english.data || (cached && cached.data);
+    if (data) this._renderEnglish(data);
+    else this._showEnglishError();
+    // 当日缓存命中则不再请求；快照可能落后于词霸接口，仍在后台静默刷新。
+    if (retry || !cached || cached.day !== today) this._refreshEnglish(retry);
+  };
+  Widget.prototype._renderEnglish = function (data) {
+    this._english = data;
+    if (this._ttsRequested) this._pauseTts(true);
+    this.englishDate.textContent = '每日英语 · ' + data.dateline;
+    this.englishImg.hidden = false;
+    this.englishImg.alt = data.content;
+    this.englishImg.src = data.fenxiang_img;
+    this.englishContent.textContent = data.content;
+    this.englishContent.title = '点击复制原文';
+    this.englishContent.classList.remove('ym-copied', 'ym-copy-fail');
+    this.englishContent.hidden = false;
+    this.englishNote.textContent = data.note;
+    this.englishNote.title = '点击复制译文';
+    this.englishNote.classList.remove('ym-copied', 'ym-copy-fail');
+    this.englishNote.hidden = false;
+    this._setTtsStatus('idle');
+  };
+  Widget.prototype._showEnglishError = function () {
+    this._english = null;
+    if (this._ttsRequested) this._pauseTts(true);
+    this.englishDate.textContent = '每日英语';
+    this.englishImg.hidden = true;
+    this.englishImg.removeAttribute('src');
+    this.englishContent.textContent = '今日内容获取失败，点击重试';
+    this.englishContent.title = '点击重试';
+    this.englishContent.classList.remove('ym-copied', 'ym-copy-fail');
+    this.englishNote.hidden = true;
+    this.englishNote.textContent = '';
+    this._setTtsStatus('idle');
+  };
+  Widget.prototype._hintEnglish = function (text) {
+    var self = this;
+    this.englishStatus.textContent = text;
+    clearTimeout(this._copyTimer);
+    this._copyTimer = setTimeout(function () {
+      self._copyTimer = null;
+      self.englishStatus.textContent = '';
+    }, 1500);
+  };
+  Widget.prototype._copyEnglish = function (text, line) {
+    var self = this;
+    if (!text) { this._hintEnglish('暂无可复制内容'); return; }
+    function done(ok) {
+      self._hintEnglish(ok ? '已复制' : '复制失败');
+      if (line) {
+        line.classList.add(ok ? 'ym-copied' : 'ym-copy-fail');
+        setTimeout(function () { line.classList.remove('ym-copied', 'ym-copy-fail'); }, 1200);
+      }
+    }
+    if (typeof navigator !== 'undefined' && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { self._copyFallback(text, done); });
+    } else {
+      this._copyFallback(text, done);
+    }
+  };
+  Widget.prototype._copyFallback = function (text, done) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = typeof document.execCommand === 'function' && document.execCommand('copy');
+      document.body.removeChild(ta);
+      done(!!ok);
+    } catch (_) { done(false); }
+  };
+  Widget.prototype._refreshEnglish = function (force) {
+    if (this._destroyed || this._englishFetching) return;
+    // 代理全线失败后当天不再自动重试，手动点击重试可强制刷新。
+    if (!force) {
+      try {
+        if (window.localStorage.getItem(this.cfg.english.cacheKey + ':failed') === this._todayKey()) return;
+      } catch (_) {}
+    }
+    var self = this, seq = ++this._englishRefreshSeq;
+    this._englishFetching = true;
+    this._fetchEnglish(0, function (data) {
+      if (self._destroyed || seq !== self._englishRefreshSeq) return;
+      self._englishFetching = false;
+      if (!data) {
+        try { window.localStorage.setItem(self.cfg.english.cacheKey + ':failed', self._todayKey()); } catch (_) {}
+        return;
+      }
+      try {
+        var normalized = normalizeEnglish(data);
+        self._writeEnglishCache(normalized);
+        try { window.localStorage.removeItem(self.cfg.english.cacheKey + ':failed'); } catch (_) {}
+        if (self._englishOpen && (!self._english || self._english.dateline !== normalized.dateline || self._english.content !== normalized.content)) {
+          self._renderEnglish(normalized);
+          self._positionOverlays();
+        }
+      } catch (_) {}
+    });
+  };
+  Widget.prototype._fetchEnglish = function (index, done) {
+    var self = this, proxies = this.cfg.english.proxies, settled = false;
+    if (index >= proxies.length) { done(null); return; }
+    if (typeof fetch !== 'function') { done(null); return; }
+    var controller = typeof AbortController === 'function' ? new AbortController() : null;
+    function finish(result) {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timeout);
+      if (result === undefined) self._fetchEnglish(index + 1, done);
+      else done(result);
+    }
+    var timeout = setTimeout(function () {
+      if (controller) controller.abort();
+      finish(undefined);
+    }, 8000);
+    fetch(proxies[index] + encodeURIComponent(this.cfg.english.api), controller ? { signal: controller.signal } : undefined)
+      .then(function (res) {
+        if (!res || !res.ok) throw new Error('HTTP ' + (res && res.status));
+        return res.text();
+      })
+      .then(function (text) {
+        var data = null;
+        try { data = JSON.parse(text); } catch (_) {}
+        finish(data || undefined);
+      })
+      .catch(function () { finish(undefined); });
+  };
+
+  /* ---------- TTS 发音：独立短音频，与背景音乐互斥 ---------- */
+  Widget.prototype._setTtsStatus = function (status) {
+    this._ttsStatus = status;
+    var loading = status === 'loading', playing = status === 'playing';
+    var label = loading ? '停止加载发音' : playing ? '暂停发音' :
+      status === 'error' ? '发音播放失败，点击重试' : '播放发音';
+    this.englishTts.innerHTML = loading ? ICONS.audioLoading : playing ? ICONS.audioPause : ICONS.audioPlay;
+    this.englishTts.title = label;
+    this.englishTts.setAttribute('aria-label', label);
+    this.englishTts.setAttribute('aria-busy', String(loading));
+    this.englishTts.classList.toggle('ym-english-tts-playing', playing);
+    this.englishTts.classList.toggle('ym-english-tts-loading', loading);
+  };
+  Widget.prototype._ensureTtsAudio = function () {
+    if (this._ttsAudio) return this._ttsAudio;
+    var self = this, audio = new Audio();
+    audio.preload = 'none';
+    this._ttsAudio = audio;
+    function active() { return !self._destroyed && self._ttsAudio === audio && self._ttsRequested; }
+    this._listen(audio, 'playing', function () {
+      if (!active()) { if (!audio.paused) audio.pause(); return; }
+      if (!audio.paused && !audio.ended && audio.readyState >= 3) self._setTtsStatus('playing');
+    });
+    this._listen(audio, 'waiting', function () {
+      if (active() && !audio.paused && !audio.ended && audio.readyState < 3) self._setTtsStatus('loading');
+    });
+    this._listen(audio, 'pause', function () {
+      if (active() && audio.paused && !audio.ended) self._pauseTts(false);
+    });
+    this._listen(audio, 'ended', function () {
+      if (active() && audio.ended) { self._ttsRequested = false; self._setTtsStatus('idle'); }
+    });
+    this._listen(audio, 'error', function () {
+      if (active() && audio.error) { self._ttsRequested = false; self._setTtsStatus('error'); }
+    });
+    return audio;
+  };
+  Widget.prototype._toggleTts = function () {
+    if (this._destroyed) return;
+    if (this._ttsRequested) { this._pauseTts(false); return; }
+    if (!this._english || !this._english.tts) { this._hintEnglish('暂无可发音内容'); return; }
+    this._startTts();
+  };
+  Widget.prototype._startTts = function () {
+    if (this._destroyed || !this._english) return;
+    // 发音与背景音乐双向互斥：开播任一方前先暂停另一方。
+    if (this._musicRequested) this._pauseMusic(false);
+    var self = this, audio = this._ensureTtsAudio();
+    this._ttsRequested = true;
+    this._setTtsStatus('loading');
+    audio.src = this._english.tts;
+    audio.load();
+    try {
+      var result = audio.play();
+      if (result && typeof result.then === 'function') result.then(function () {
+        if (self._destroyed || !self._ttsRequested) { audio.pause(); return; }
+        if (!audio.paused && !audio.ended && audio.readyState >= 3) self._setTtsStatus('playing');
+      }, function (err) {
+        if (self._destroyed || !self._ttsRequested) return;
+        self._ttsRequested = false;
+        self._setTtsStatus(err && err.name === 'NotAllowedError' ? 'idle' : 'error');
+        if (err && err.name === 'NotAllowedError') self._hintEnglish('浏览器阻止了播放，请再次点击');
+      });
+    } catch (_) {
+      this._ttsRequested = false;
+      this._setTtsStatus('error');
+    }
+  };
+  Widget.prototype._pauseTts = function (reset) {
+    this._ttsRequested = false;
+    if (this._ttsAudio) {
+      this._ttsAudio.pause();
+      if (reset) {
+        this._ttsAudio.removeAttribute('src');
+        this._ttsAudio.load();
+      }
+    }
+    this._setTtsStatus('idle');
   };
 
   Widget.prototype.isBusy = function () {
@@ -681,6 +1054,7 @@
     this._listen(this.root, 'keydown', function (e) {
       if (e.key !== 'Escape') return;
       e.preventDefault();
+      if (self._englishOpen) { self._closeEnglish(); return; }
       self._pinned = false;
       self._setMenu(false);
       self._focusStage();
@@ -690,9 +1064,17 @@
         self._pinned = false;
         self._setMenu(false);
       }
+      // 弹窗打开时，点击弹窗与触发按钮以外的区域直接关闭。
+      if (self._englishOpen && !self.englishPop.contains(e.target) && e.target !== self.englishBtn) {
+        self._closeEnglish();
+      }
     });
     this._listen(window, 'resize', function () { self._fitPosition(); });
-    this._listen(window, 'pagehide', function () { self._pauseMusic(true); });
+    this._listen(window, 'pagehide', function () {
+      self._pauseMusic(true);
+      self._pauseTts(true);
+      self._closeEnglish();
+    });
     this._listen(window, 'blur', function () {
       self._finishPointer(true);
       self._pinned = self._hovered = false;
@@ -776,6 +1158,7 @@
     this._pinned = this._hovered = false;
     this._setMenu(false);
     this.hideBubble();
+    this._closeEnglish();
     this.hidden = true;
     this._then = null;
     this._stopIdle();
@@ -812,6 +1195,9 @@
     this._finishPointer(true);
     this._destroyed = true;
     this._pauseMusic(true);
+    this._pauseTts(true);
+    clearTimeout(this._copyTimer);
+    this._copyTimer = null;
     if (this._raf !== null) cancelAnimationFrame(this._raf);
     this._raf = null;
     this._stopIdle();
@@ -821,9 +1207,11 @@
     this._speakTimer = this._bubbleTimer = this._menuTimer = null;
     this._then = null;
     if (this.img) this.img.onload = this.img.onerror = null;
+    if (this.englishImg) this.englishImg.onerror = null;
     this._listeners.forEach(function (off) { off(); });
     this._listeners = [];
     this._audio = null;
+    this._ttsAudio = null;
     if (this.root && this.root.parentNode) this.root.parentNode.removeChild(this.root);
     if (this.showBtn && this.showBtn.parentNode) this.showBtn.parentNode.removeChild(this.showBtn);
   };

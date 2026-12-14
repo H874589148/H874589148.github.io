@@ -1,0 +1,31 @@
+# 每日英语快照定时更新：北京时间 00:05 抓取词霸每日一句并提交，
+# 触发 GitHub Pages 自动重建，保证挂件静态快照按日更新。
+# 注意：仓库 60 天无活动时 GitHub 会自动停用 schedule，
+# 届时需在 Actions 页面重新启用，或手动运行 workflow_dispatch 触发。
+name: daily-english
+on:
+  schedule:
+    - cron: '5 16 * * *' # UTC 16:05 = 北京时间 00:05
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/build-daily-english.js
+      - name: Commit snapshot when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/data/daily-english.js
+          if git diff --cached --quiet; then
+            echo "快照无变化，跳过提交"
+          else
+            git commit -m "chore(daily-english): update $(date -u +%F)"
+            git push
+          fi

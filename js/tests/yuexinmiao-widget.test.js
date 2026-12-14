@@ -3,11 +3,13 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const vm = require('node:vm');
-const { Element, code } = require('./handoff-harness');
+const { Element, Storage, code } = require('./handoff-harness');
 
 function widget(options = {}, screen = {}) {
     let now = 0, sequence = 0, s;
     const timers = new Map(), frames = new Map(), drawings = [], audios = [];
+    const clipboard = { writes: [], execCalls: [], fail: false, execOk: true };
+    const storage = new Storage();
     const coarse = !!screen.coarse;
     class Node extends Element {
         constructor(tag) { super(tag); this.tabIndex = -1; }
@@ -32,6 +34,7 @@ function widget(options = {}, screen = {}) {
             this.fire('focusin', { relatedTarget: old });
         }
         setPointerCapture(id) { this.capture = id; }
+        select() {}
         releasePointerCapture(id) {
             if (this.capture !== id) return;
             this.capture = null;
@@ -49,6 +52,7 @@ function widget(options = {}, screen = {}) {
                 const text = this.children.find(n => n.classList.contains('ym-bubble-text'))?.textContent || '';
                 return Math.min(text.length * 7 + (coarse ? 62 : 46), parseFloat(this.style.maxWidth) || 220);
             }
+            if (this.classList.contains('ym-english-pop')) return Math.min(300, parseFloat(this.style.maxWidth) || 300);
             return 0;
         }
         get offsetHeight() {
@@ -61,6 +65,17 @@ function widget(options = {}, screen = {}) {
                 const text = this.children.find(n => n.classList.contains('ym-bubble-text'))?.textContent || '';
                 const lineWidth = Math.max(7, this.offsetWidth - (coarse ? 62 : 46));
                 return Math.min(Math.max(coarse ? 48 : 42, Math.ceil(text.length * 7 / lineWidth) * 20 + 22), parseFloat(this.style.maxHeight) || 1000);
+            }
+            if (this.classList.contains('ym-english-pop')) {
+                const lineWidth = Math.max(7, this.offsetWidth - 26);
+                const img = this.children.find(n => n.tagName === 'IMG');
+                let height = 80;
+                if (img && !img.hidden) height += 160;
+                for (const line of this.children.filter(n => n.classList.contains('ym-english-text'))) {
+                    if (line.hidden) continue;
+                    height += Math.ceil(Math.max(1, (line.textContent || '').length) * 7 / lineWidth) * 18 + 16;
+                }
+                return Math.min(height, parseFloat(this.style.maxHeight) || 1000);
             }
             return 0;
         }
@@ -118,9 +133,20 @@ function widget(options = {}, screen = {}) {
         Image: class {
             constructor() { this.complete = false; }
             load() { this.complete = true; if (this.onload) this.onload(); }
+        },
+        localStorage: storage,
+        navigator: { clipboard: { writeText: text => {
+            if (clipboard.fail) return Promise.reject(new Error('剪贴板被拒'));
+            clipboard.writes.push(text);
+            return Promise.resolve();
+        } } },
+        AbortController: class {
+            constructor() { this.signal = { aborted: false, addEventListener() {} }; this.aborted = false; }
+            abort() { this.aborted = true; this.signal.aborted = true; }
         }
     };
     s.Math.random = () => 0;
+    doc.execCommand = command => { clipboard.execCalls.push(command); return clipboard.execOk; };
     s.window = s;
     vm.createContext(s);
     vm.runInContext(code('js/yuexinmiao-widget.js'), s);
@@ -140,7 +166,7 @@ function widget(options = {}, screen = {}) {
         const callbacks = [...frames.values()]; frames.clear();
         callbacks.forEach(fn => fn(now));
     }
-    return { w, s, doc, body, mount, events, timers, frames, drawings, audios, advance, frame, Node };
+    return { w, s, doc, body, mount, events, timers, frames, drawings, audios, clipboard, storage, advance, frame, Node };
 }
 function rect(node) { return node.getBoundingClientRect(); }
 function separated(a, b) { return a.right <= b.left || b.right <= a.left || a.bottom <= b.top || b.bottom <= a.top; }
@@ -149,10 +175,11 @@ function inside(r, width, height) {
 }
 function drag(h, type, x, y, extra = {}) { return h.w.stage.fire(type, { clientX: x, clientY: y, ...extra }); }
 
-test('生成六个功能入口和隐藏按钮，默认收起且不占 Tab 顺序', () => {
+test('生成七个功能入口和隐藏按钮，默认收起且不占 Tab 顺序', () => {
     const { w } = widget();
-    assert.equal(w.controls.length, 7);
-    assert.deepEqual(Array.from(w.controls, n => n.title), ['换姿势和对话', '只换对话', '小游戏合集', '识谱练习', '24点计算器', '暂无可播放音乐', '隐藏看板娘']);
+    assert.equal(w.controls.length, 8);
+    assert.deepEqual(Array.from(w.controls, n => n.title), ['换姿势和对话', '只换对话', '小游戏合集', '识谱练习', '24点计算器', '暂无可播放音乐', '每日学英语', '隐藏看板娘']);
+    assert.equal(w.controls[6], w.englishBtn);
     assert.equal(w.root.all().some(n => n.tagName === 'SELECT'), false);
     assert.equal(w.toolbar.inert, true);
     assert.equal(w.toolbar.getAttribute('aria-hidden'), 'true');
@@ -358,7 +385,7 @@ test('初始工具栏位于脚下，气泡距头顶6px且不随菜单展开上�
         assert.equal(rect(w.bridge).bottom, rect(w.toolbar).top);
         inside(rect(w.toolbar), width, 480);
         assert.equal(rect(w.toolbar).height, coarse ? (width < 363 ? 62 : 54) : 40);
-        assert.equal(w.toolbar.toolbarWidth(), coarse ? 347 : 249);
+        assert.equal(w.toolbar.toolbarWidth(), coarse ? 395 : 283);
         w._setMenu(false);
         assert.deepEqual(rect(w.bubble), bubble);
     }
@@ -627,12 +654,18 @@ test('两处真实页面提供正确相对链接，兼容站点子目录，24点
         const source = scripts.find(source => source.includes('YuexinmiaoWidget.init'));
         const page = { window: {}, YuexinmiaoWidget: { init: value => { config = value; } } };
         vm.runInNewContext(code('assets/music/playlist.js'), page);
+        vm.runInNewContext(code('assets/data/daily-english.js'), page);
         vm.runInNewContext(source, page);
-        const manifestPath = file === 'index.html' ? 'assets/music/playlist.js' : '../assets/music/playlist.js';
-        assert.ok(html.includes('src="' + manifestPath + '"'));
-        assert.ok(html.indexOf('src="' + manifestPath + '"') < html.indexOf('YuexinmiaoWidget.init'));
+        const resources = file === 'index.html'
+            ? ['assets/music/playlist.js', 'assets/data/daily-english.js']
+            : ['../assets/music/playlist.js', '../assets/data/daily-english.js'];
+        for (const resource of resources) {
+            assert.ok(html.includes('src="' + resource + '"'));
+            assert.ok(html.indexOf('src="' + resource + '"') < html.indexOf('YuexinmiaoWidget.init'));
+        }
         const h = widget(config);
         assert.ok(config.music.tracks.length > 0);
+        assert.equal(config.english.data.dateline, page.window.YuexinmiaoDailyEnglish.dateline);
         for (const track of config.music.tracks) for (const prefix of ['https://example.test/', 'https://example.test/project/', 'file:///F:/site/']) {
             const relative = track.file.split('/').map(encodeURIComponent).join('/');
             assert.equal(new URL(config.music.baseUrl + relative, prefix + file).href, prefix + 'assets/music/' + relative);
@@ -735,4 +768,270 @@ test('样式约束：不依赖纯hover，不硬编码配色，保留触屏尺寸
     assert.match(css, /\.ym-toolbar-list\s*\{[^}]*flex-direction: row;[^}]*gap: 4px;[^}]*padding: 4px;[^}]*overflow: auto;/);
     assert.match(css, /\.ym-divider\s*\{[^}]*border-left:/);
     assert.match(css, /prefers-reduced-motion/);
+    assert.match(css, /\.ym-english-open \.ym-english-pop/);
+});
+
+/* ---------- 每日英语 ---------- */
+const flush = async () => { for (let i = 0; i < 8; i++) await Promise.resolve(); };
+function todayKey() {
+    const d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+}
+const SNAPSHOT = { dateline: '2026-12-14', content: 'Hello world.', note: '你好，世界。',
+    fenxiang_img: 'https://cdn.example/i.png', tts: 'https://cdn.example/a.mp3' };
+
+test('每日英语弹窗用快照渲染，点击文字行复制并给出反馈', async () => {
+    const h = widget({ english: { data: SNAPSHOT } }), { w } = h;
+    assert.equal(w.englishBtn, w.controls[6]);
+    w.englishBtn.click();
+    assert.equal(w._englishOpen, true);
+    assert.equal(w.root.classList.contains('ym-english-open'), true);
+    assert.equal(w.englishPop.inert, false);
+    assert.equal(w.englishDate.textContent, '每日英语 · 2026-12-14');
+    assert.equal(w.englishImg.src, SNAPSHOT.fenxiang_img);
+    assert.equal(w.englishImg.alt, SNAPSHOT.content);
+    assert.equal(w.englishContent.textContent, 'Hello world.');
+    assert.equal(w.englishNote.textContent, '你好，世界。');
+    w.englishContent.click();
+    await flush(); // clipboard.writeText 为异步承诺，反馈在微任务后出现
+    assert.deepEqual(h.clipboard.writes, ['Hello world.']);
+    assert.equal(w.englishStatus.textContent, '已复制');
+    assert.equal(w.englishContent.classList.contains('ym-copied'), true);
+    h.advance(1600);
+    assert.equal(w.englishStatus.textContent, '');
+    assert.equal(w.englishContent.classList.contains('ym-copied'), false);
+    h.clipboard.fail = true;
+    w.englishNote.click();
+    await flush();
+    assert.deepEqual(h.clipboard.execCalls, ['copy']);
+    assert.equal(w.englishStatus.textContent, '已复制');
+    h.clipboard.execOk = false;
+    w.englishNote.click();
+    await flush();
+    assert.equal(w.englishStatus.textContent, '复制失败');
+    assert.equal(w.englishNote.classList.contains('ym-copy-fail'), true);
+    h.advance(1600);
+    assert.equal(w.englishStatus.textContent, '');
+    assert.equal(w.englishNote.classList.contains('ym-copy-fail'), false);
+});
+
+test('每日英语文本以纯文本插入，不执行 HTML', () => {
+    const { w } = widget({ english: { data: { ...SNAPSHOT, content: '<img src=x onerror=alert(1)>', note: '<b>粗体</b>' } } });
+    w.englishBtn.click();
+    assert.equal(w.englishContent.textContent, '<img src=x onerror=alert(1)>');
+    assert.doesNotMatch(w.englishContent.innerHTML, /<img/);
+    assert.equal(w.englishNote.textContent, '<b>粗体</b>');
+    assert.doesNotMatch(w.englishNote.innerHTML, /<b>/);
+});
+
+test('无快照显示失败态，代理刷新成功后渲染并写入当日缓存', async () => {
+    const fresh = { dateline: '2026-12-14', content: 'Fresh.', note: '新鲜的。', fenxiang_img: 'https://cdn.example/f.png', tts: 'https://cdn.example/f.mp3' };
+    const h = widget();
+    const calls = [];
+    h.s.fetch = (url, opts) => { calls.push({ url, opts }); return Promise.resolve({ ok: true, status: 200, text: async () => JSON.stringify(fresh) }); };
+    h.w.englishBtn.click();
+    assert.equal(h.w._english, null);
+    assert.match(h.w.englishContent.textContent, /获取失败/);
+    assert.equal(h.w.englishNote.hidden, true);
+    assert.equal(h.w.englishImg.hidden, true);
+    await flush();
+    assert.equal(calls.length, 1);
+    assert.equal(calls[0].url, 'https://api.allorigins.win/raw?url=' + encodeURIComponent('https://open.iciba.com/dsapi/'));
+    assert.equal(h.w.englishContent.textContent, 'Fresh.');
+    assert.equal(h.w.englishNote.hidden, false);
+    assert.equal(h.w.englishImg.hidden, false);
+    const cached = JSON.parse(h.storage.getItem('ym-daily-english'));
+    assert.equal(cached.day, todayKey());
+    assert.equal(JSON.stringify(cached.data), JSON.stringify(fresh));
+    h.w._closeEnglish();
+    h.w.englishBtn.click();
+    assert.equal(calls.length, 1);
+    assert.equal(h.w.englishContent.textContent, 'Fresh.');
+});
+
+test('快照过期时后台刷新成功更新弹窗；失败态手动重试可强制刷新', async () => {
+    const stale = { dateline: '2026-12-13', content: 'Old.', note: '旧的。', fenxiang_img: 'https://cdn.example/o.png', tts: 'https://cdn.example/o.mp3' };
+    const fresh = { dateline: '2026-12-14', content: 'New.', note: '新的。', fenxiang_img: 'https://cdn.example/n.png', tts: 'https://cdn.example/n.mp3' };
+    const h = widget({ english: { data: stale } });
+    const calls = [];
+    h.s.fetch = url => { calls.push(url); return Promise.resolve({ ok: true, status: 200, text: async () => JSON.stringify(fresh) }); };
+    h.w.englishBtn.click();
+    assert.equal(h.w.englishContent.textContent, 'Old.');
+    await flush();
+    assert.equal(calls.length, 1);
+    assert.equal(h.w.englishContent.textContent, 'New.');
+    assert.equal(h.w.englishDate.textContent, '每日英语 · 2026-12-14');
+    h.w._closeEnglish();
+    h.w.englishBtn.click();
+    assert.equal(calls.length, 1);
+
+    const b = widget();
+    let failures = 0;
+    b.s.fetch = () => { failures++; return Promise.reject(new Error('代理不可用')); };
+    b.w.englishBtn.click();
+    await flush();
+    assert.equal(failures, 2);
+    assert.match(b.w.englishContent.textContent, /获取失败/);
+    assert.equal(b.storage.getItem('ym-daily-english:failed'), todayKey());
+    b.w._closeEnglish();
+    b.w.englishBtn.click();
+    assert.equal(failures, 2);
+    b.s.fetch = () => Promise.resolve({ ok: true, status: 200, text: async () => JSON.stringify(fresh) });
+    b.w.englishContent.click();
+    await flush();
+    assert.equal(b.w.englishContent.textContent, 'New.');
+    assert.equal(b.storage.getItem('ym-daily-english:failed'), null);
+});
+
+test('代理挂起时超时中止回退下一个，刷新中重复打开不并发', async () => {
+    const fresh = { dateline: '2026-12-14', content: 'New.', note: '新的。', fenxiang_img: 'https://cdn.example/n.png', tts: 'https://cdn.example/n.mp3' };
+    const h = widget();
+    const seen = [];
+    h.s.fetch = url => {
+        seen.push(url);
+        if (url.includes('allorigins')) return new Promise(() => {});
+        return Promise.resolve({ ok: true, status: 200, text: async () => JSON.stringify(fresh) });
+    };
+    h.w.englishBtn.click();
+    assert.equal(seen.length, 1);
+    h.w._closeEnglish();
+    h.w.englishBtn.click();
+    assert.equal(seen.length, 1);
+    assert.match(h.w.englishContent.textContent, /获取失败/);
+    h.advance(8000);
+    await flush();
+    assert.equal(seen.length, 2);
+    assert.match(seen[1], /codetabs/);
+    assert.equal(h.w.englishContent.textContent, 'New.');
+});
+
+test('TTS 懒创建独立音频，与背景音乐双向互斥并处理失败', async () => {
+    const tracks = [{ file: '甲.mp3', title: '甲' }];
+    const { w, audios } = widget({ music: { baseUrl: 'assets/music/', tracks }, english: { data: SNAPSHOT } });
+    w.englishBtn.click();
+    assert.equal(audios.length, 0);
+    w.englishTts.click();
+    assert.equal(audios.length, 1);
+    const tts = audios[0];
+    assert.equal(tts.preload, 'none');
+    assert.deepEqual(tts.sources, [SNAPSHOT.tts]);
+    assert.equal(w._ttsStatus, 'loading');
+    assert.equal(w.englishTts.classList.contains('ym-english-tts-loading'), true);
+    tts.start();
+    assert.equal(w._ttsStatus, 'playing');
+    assert.equal(w.englishTts.classList.contains('ym-english-tts-playing'), true);
+    assert.equal(w.englishTts.title, '暂停发音');
+    w.audioBtn.click();
+    const music = audios[1];
+    assert.equal(w._ttsStatus, 'idle');
+    assert.equal(w._ttsRequested, false);
+    assert.equal(tts.paused, true);
+    music.start();
+    assert.equal(w._musicStatus, 'playing');
+    w.englishTts.click();
+    assert.equal(w._musicStatus, 'paused');
+    assert.equal(music.paused, true);
+    assert.equal(w._ttsStatus, 'loading');
+    assert.equal(tts.sources.length, 2);
+    assert.equal(tts.sources[1], SNAPSHOT.tts);
+    tts.start();
+    tts.finish();
+    assert.equal(w._ttsStatus, 'idle');
+    assert.equal(w._ttsRequested, false);
+    const err = new Error('拒绝'); err.name = 'NotAllowedError';
+    w.englishTts.click();
+    tts.requests.at(-1).reject(err);
+    await flush();
+    assert.equal(w._ttsStatus, 'idle');
+    assert.equal(w.englishStatus.textContent, '浏览器阻止了播放，请再次点击');
+    w.englishTts.click();
+    tts.error = { code: 9 };
+    tts.fire('error');
+    assert.equal(w._ttsStatus, 'error');
+    assert.equal(w.englishTts.title, '发音播放失败，点击重试');
+    w.englishTts.click();
+    tts.start();
+    assert.equal(w._ttsStatus, 'playing');
+});
+
+test('弹窗支持 ESC、外部点击与关闭按钮，焦点归还且隐藏角色连带关闭', () => {
+    const h = widget({ english: { data: SNAPSHOT } }), { w, doc, body } = h;
+    const outside = new h.Node('div');
+    body.appendChild(outside);
+    w.englishBtn.click();
+    w.englishPop.focus();
+    assert.equal(doc.activeElement, w.englishPop);
+    w.root.fire('keydown', { key: 'Escape' });
+    assert.equal(w._englishOpen, false);
+    assert.equal(doc.activeElement, w.englishBtn);
+    assert.equal(w.englishPop.inert, true);
+    w.englishBtn.click();
+    outside.fire('pointerdown');
+    assert.equal(w._englishOpen, false);
+    w.englishBtn.click();
+    w.englishBtn.fire('pointerdown');
+    assert.equal(w._englishOpen, true);
+    w.englishContent.fire('pointerdown');
+    assert.equal(w._englishOpen, true);
+    w.englishClose.click();
+    assert.equal(w._englishOpen, false);
+    w.englishBtn.click();
+    assert.equal(w._englishOpen, true);
+    w.hide();
+    assert.equal(w._englishOpen, false);
+});
+
+test('english 配置清洗：坏快照与非法代理被拒绝', () => {
+    const { w } = widget({ english: {
+        data: { dateline: 'x', content: 'c', note: 'n', fenxiang_img: 'http://x/i.png', tts: 'https://x/a.mp3' },
+        proxies: ['http://evil/?url=', 'https://good.example/?url=', 'https://good.example/?url=', 'javascript:x'],
+        cacheKey: 'bad key',
+        api: 'http://insecure/'
+    } });
+    assert.equal(w.cfg.english.data, null);
+    assert.equal(JSON.stringify(w.cfg.english.proxies), JSON.stringify(['https://good.example/?url=']));
+    assert.equal(w.cfg.english.cacheKey, 'ym-daily-english');
+    assert.equal(w.cfg.english.api, 'https://open.iciba.com/dsapi/');
+    w.englishBtn.click();
+    assert.equal(w._english, null);
+    assert.match(w.englishContent.textContent, /获取失败/);
+    const ok = widget({ english: { data: SNAPSHOT, cacheKey: 'custom-key' } });
+    assert.equal(ok.w.cfg.english.cacheKey, 'custom-key');
+    assert.equal(JSON.stringify(ok.w.cfg.english.data), JSON.stringify(SNAPSHOT));
+});
+
+test('pagehide 与 destroy 复位 TTS 音源并收起弹窗，不泄漏定时器', async () => {
+    const h = widget({ english: { data: SNAPSHOT } });
+    const { w, events, s, audios } = h;
+    w.englishBtn.click();
+    w.englishContent.click();
+    await flush(); // 复制完成回调在微任务后设置 _copyTimer
+    assert.notEqual(w._copyTimer, null);
+    w.englishTts.click();
+    const tts = audios[0];
+    tts.start();
+    assert.equal(w._ttsStatus, 'playing');
+    events.fire('pagehide');
+    assert.equal(w._ttsStatus, 'idle');
+    assert.equal(w._ttsRequested, false);
+    assert.equal(w._englishOpen, false);
+    assert.equal(tts.paused, true);
+    assert.equal(tts.getAttribute('src'), null);
+    assert.equal(tts.currentTime, 0);
+    assert.equal(w._copyTimer, null);
+    assert.equal(w.englishStatus.textContent, '');
+    s.YuexinmiaoWidget.destroy();
+    assert.equal(w._ttsAudio, null);
+    assert.equal(w._audio, null);
+    assert.equal(w.englishImg.onerror, null);
+});
+
+test('分享图加载失败时隐藏图片，文本仍可复制', () => {
+    const { w, clipboard } = widget({ english: { data: SNAPSHOT } });
+    w.englishBtn.click();
+    assert.equal(w.englishImg.hidden, false);
+    w.englishImg.onerror();
+    assert.equal(w.englishImg.hidden, true);
+    w.englishContent.click();
+    assert.deepEqual(clipboard.writes, ['Hello world.']);
 });
