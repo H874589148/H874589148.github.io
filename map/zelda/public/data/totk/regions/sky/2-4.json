@@ -1,0 +1,91 @@
+[
+  {
+    "id": "totk-shrine-sky-unknown-Dungeon055",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "sky",
+    "name": "希亚摩兹希神庙",
+    "nameEn": "Siyamotsus Shrine",
+    "x": -1795,
+    "y": 1130.2939453125,
+    "z": 3294.6005859375,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "灯火黯然",
+    "description": "灯火黯然",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Siyamotsus_Shrine",
+    "descriptionEn": "Unlit Blessing",
+    "subtitleEn": "Unlit Blessing",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0055",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2055",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2055",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GCS02",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GCS02",
+    "nameEn": "Korok GCS02",
+    "x": -1714.1112060546875,
+    "y": 1292.053955078125,
+    "z": 3578.260009765625,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追上光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Light",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  }
+]

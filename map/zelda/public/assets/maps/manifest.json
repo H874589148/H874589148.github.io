@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T11:33:10.551Z",
+  "tileSize": 256,
+  "worldSize": [
+    24000,
+    20000
+  ],
+  "nativeZoom": 7,
+  "baseZoomRange": [
+    2,
+    4
+  ],
+  "sample": {
+    "game": "totk",
+    "region": "central-hyrule",
+    "zoomRange": [
+      5,
+      7
+    ]
+  },
+  "note": "未下载的高倍瓦片不会生成伪造细节；底层真实预览保持可见。"
+}

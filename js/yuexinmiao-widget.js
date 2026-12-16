@@ -91,7 +91,7 @@
       mount: opts.mount || '#yuexinmiao-root',
       spritesheet: opts.spritesheet || 'assets/images/spritesheet.webp',
       width: opts.width || 128,                 // 显示宽度（px），高度按比例自适应
-      bottom: opts.bottom != null ? opts.bottom : 80,
+      bottom: opts.bottom != null ? opts.bottom : 128,
       right: opts.right != null ? opts.right : 24,
       messages: (Array.isArray(opts.messages) ? opts.messages : DEFAULT_MESSAGES).filter(function (text) {
         return typeof text === 'string' && text.trim();
@@ -99,7 +99,8 @@
       links: {
         games: (opts.links && opts.links.games) || 'games/index.html',
         sightReading: (opts.links && opts.links.sightReading) || 'games/sight-reading/index.html',
-        calculator: (opts.links && opts.links.calculator) || 'games/24point/index.html'
+        calculator: (opts.links && opts.links.calculator) || 'games/24point/index.html',
+        map: (opts.links && opts.links.map) || 'map/index.html'
       },
       music: {
         baseUrl: (opts.music && typeof opts.music.baseUrl === 'string' && opts.music.baseUrl) || 'assets/music/',
@@ -185,6 +186,7 @@
     audioPause: icon('<path d="M8 5v14M16 5v14" stroke-width="3"/>'),
     audioLoading: icon('<path d="M20 12a8 8 0 1 1-8-8"/><path d="m16 4 4 4m0-4-4 4"/>'),
     book: icon('<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/>'),
+    map: icon('<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15M15 6v15"/>'),
     hide: icon('<path d="m6 6 12 12M18 6 6 18"/>'),
     more: icon('<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>')
   };
@@ -319,6 +321,7 @@
     this.audioBtn = control('audio', '随机播放音乐', ICONS.audioPlay, function () { self._toggleMusic(); });
     this._setMusicStatus('idle');
     this.englishBtn = control('english', '每日学英语', ICONS.book, function () { self._toggleEnglish(); });
+    this.mapBtn = control('map', '地图', ICONS.map, null, cfg.links.map);
     this.toolbarList.appendChild(el('div', 'ym-divider'));
     this.hideBtn = control('hide', '隐藏看板娘', ICONS.hide, function () { self.hide(); });
     this.root.appendChild(this.toolbar);

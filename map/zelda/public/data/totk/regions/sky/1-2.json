@@ -1,0 +1,500 @@
+[
+  {
+    "id": "totk-shrine-sky-unknown-Dungeon117",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "sky",
+    "name": "嘎诺萨神庙",
+    "nameEn": "Ganos Shrine",
+    "x": -3369.644775390625,
+    "y": 1814.4820556640625,
+    "z": -467.49017333984375,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "劳鲁的祝福",
+    "description": "劳鲁的祝福",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Ganos_Shrine",
+    "descriptionEn": "Rauru's Blessing",
+    "subtitleEn": "Rauru's Blessing",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0117",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-sky-unknown-Dungeon121",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "sky",
+    "name": "塔乌恩喜悠神庙",
+    "nameEn": "Taunhiy Shrine",
+    "x": -2401.843994140625,
+    "y": 734.3179321289062,
+    "z": -825.2271118164062,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "战斗的教导 弓箭的精髓",
+    "description": "战斗的教导 弓箭的精髓",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Taunhiy_Shrine",
+    "descriptionEn": "Combat Training: Archery",
+    "subtitleEn": "Combat Training: Archery",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0121",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2121",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2121",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-sky-unknown-Dungeon128",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "sky",
+    "name": "嘎阿喜萨萨神庙",
+    "nameEn": "Ga-ahisas Shrine",
+    "x": -3596.146728515625,
+    "y": 1817.9693603515625,
+    "z": -960.786865234375,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "劳鲁的祝福",
+    "description": "劳鲁的祝福",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Ga-ahisas_Shrine",
+    "descriptionEn": "Rauru's Blessing",
+    "subtitleEn": "Rauru's Blessing",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0128",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-sky-unknown-Dungeon148",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "sky",
+    "name": "马亚希阿拉神庙",
+    "nameEn": "Mayasiar Shrine",
+    "x": -3546.68212890625,
+    "y": 2083.987060546875,
+    "z": 320.6548156738281,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "劳鲁的祝福",
+    "description": "劳鲁的祝福",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Mayasiar_Shrine",
+    "descriptionEn": "Rauru's Blessing",
+    "subtitleEn": "Rauru's Blessing",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0148",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GHS01",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GHS01",
+    "nameEn": "Korok GHS01",
+    "x": -3369.142822265625,
+    "y": 2392.144287109375,
+    "z": 50.824119567871094,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "降落在目标上",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Land on Target",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-LBS04",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · LBS04",
+    "nameEn": "Korok LBS04",
+    "x": -2367.10498046875,
+    "y": 724.782470703125,
+    "z": -865.105712890625,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追上光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Light",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-LBS02",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · LBS02",
+    "nameEn": "Korok LBS02",
+    "x": -3620.806884765625,
+    "y": 1769.02099609375,
+    "z": -996.9844360351562,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追上光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Light",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-LBS03",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · LBS03",
+    "nameEn": "Korok LBS03",
+    "x": -3598.968017578125,
+    "y": 1927.8623046875,
+    "z": -978.565185546875,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射落悬挂的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Hanging Acorn",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-LBS05",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · LBS05",
+    "nameEn": "Korok LBS05",
+    "x": -3959.785400390625,
+    "y": 1608.927490234375,
+    "z": -691.9070434570312,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "降落在目标上",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Land on Target",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-dispenser-sky-rbox-field-d-20",
+    "game": "totk",
+    "category": "dispenser",
+    "layer": "sky",
+    "name": "左纳乌装置制造机",
+    "nameEn": "Device Dispenser",
+    "x": -2370.5458984375,
+    "y": 716.0794067382812,
+    "z": -781.6613159179688,
+    "region": "C-3",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "左纳乌装置制造机位置；可用装置种类以游戏内为准。",
+    "icon": "dispenser",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-dispenser-sky-rbox-field-i-02-25",
+    "game": "totk",
+    "category": "dispenser",
+    "layer": "sky",
+    "name": "左纳乌装置制造机",
+    "nameEn": "Device Dispenser",
+    "x": -3455.3115234375,
+    "y": 1799.5528564453125,
+    "z": -393.5799560546875,
+    "region": "B-4",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "左纳乌装置制造机位置；可用装置种类以游戏内为准。",
+    "icon": "dispenser",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-dispenser-sky-rbox-field-i-28",
+    "game": "totk",
+    "category": "dispenser",
+    "layer": "sky",
+    "name": "左纳乌装置制造机",
+    "nameEn": "Device Dispenser",
+    "x": -3457.10107421875,
+    "y": 2048.4951171875,
+    "z": 373.6962585449219,
+    "region": "A-6",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "左纳乌装置制造机位置；可用装置种类以游戏内为准。",
+    "icon": "dispenser",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  }
+]

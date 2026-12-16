@@ -1,0 +1,3184 @@
+[
+  {
+    "id": "totk-shrine-surface-lindor-s-brow-Dungeon003",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "欧罗姆瓦卡神庙",
+    "nameEn": "Oromuwak Shrine",
+    "x": -3078.518310546875,
+    "y": 361.96356201171875,
+    "z": -1617.2672119140625,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "发射之物",
+    "description": "发射之物",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Oromuwak_Shrine",
+    "descriptionEn": "A Launching Device",
+    "subtitleEn": "A Launching Device",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0003",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2003",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2003",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-rospro-pass-Dungeon007",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "萨喜罗瓦神庙",
+    "nameEn": "Sahirow Shrine",
+    "x": -3354.11572265625,
+    "y": 479.8999938964844,
+    "z": -2386.2880859375,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "救赎在天",
+    "description": "救赎在天",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Sahirow_Shrine",
+    "descriptionEn": "Aid from Above",
+    "subtitleEn": "Aid from Above",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0007",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2007",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2007",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-rospro-pass-Dungeon040",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "嘎塔奇萨神庙",
+    "nameEn": "Gatakis Shrine",
+    "x": -3651.680908203125,
+    "y": 287.5999755859375,
+    "z": -1806.0263671875,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "乘风而行",
+    "description": "乘风而行",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Gatakis_Shrine",
+    "descriptionEn": "Ride the Winds",
+    "subtitleEn": "Ride the Winds",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0040",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2040",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2040",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-lindor-s-brow-Dungeon065",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "鲁纳奇塔神庙",
+    "nameEn": "Runakit Shrine",
+    "x": -2529.98486328125,
+    "y": 296.8999938964844,
+    "z": -1170.1737060546875,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "搬运之形",
+    "description": "搬运之形",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Runakit_Shrine",
+    "descriptionEn": "Built to Carry",
+    "subtitleEn": "Built to Carry",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0065",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2065",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2065",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-unknown-Dungeon070",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "诺乌达神庙",
+    "nameEn": "Nouda Shrine",
+    "x": -2318.20703125,
+    "y": 292.6999816894531,
+    "z": -2201.20703125,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "孑然一身之战 中等",
+    "description": "孑然一身之战 中等",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Nouda_Shrine",
+    "descriptionEn": "Proving Grounds: Intermediate",
+    "subtitleEn": "Proving Grounds: Intermediate",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0070",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2070",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2070",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-lindor-s-brow-Dungeon103",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "伊卡塔克神庙",
+    "nameEn": "Ikatak Shrine",
+    "x": -3951.059814453125,
+    "y": 230.89999389648438,
+    "z": -1139.0799560546875,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "劳鲁的祝福",
+    "description": "劳鲁的祝福",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Ikatak_Shrine",
+    "descriptionEn": "Rauru's Blessing",
+    "subtitleEn": "Rauru's Blessing",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0103",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP26",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP26",
+    "nameEn": "Korok RP26",
+    "x": -2795.93310546875,
+    "y": 706.56103515625,
+    "z": -2877.668212890625,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": -2834.8,
+        "Y": 687.5,
+        "Z": -2841.93
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-pikida-stonegrove-PS21",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PS21",
+    "nameEn": "Korok PS21",
+    "x": -2837.947021484375,
+    "y": 497.4568786621094,
+    "z": -2317.454345703125,
+    "region": "Pikida Stonegrove",
+    "regionZh": "茨茨齐齐雪原",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": -2795.5,
+        "Y": 459.72,
+        "Z": -2304.9
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/TutukikiSnow",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP56",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP56",
+    "nameEn": "Korok RP56",
+    "x": -3549.15185546875,
+    "y": 290.9400329589844,
+    "z": -1752.216552734375,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "风车气球射击",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pinwheel Balloons",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP29",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP29",
+    "nameEn": "Korok RP29",
+    "x": -3752.798583984375,
+    "y": 242.81129455566406,
+    "z": -2797.878662109375,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-pikida-stonegrove-PS29",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PS29",
+    "nameEn": "Korok PS29",
+    "x": -2635.1943359375,
+    "y": 450.1117248535156,
+    "z": -2055.721435546875,
+    "region": "Pikida Stonegrove",
+    "regionZh": "茨茨齐齐雪原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/TutukikiSnow",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB07",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB07",
+    "nameEn": "Korok LB07",
+    "x": -2221.22265625,
+    "y": 275.50360107421875,
+    "z": -1580.390869140625,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB04",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB04",
+    "nameEn": "Korok LB04",
+    "x": -2298.026123046875,
+    "y": 403.47882080078125,
+    "z": -1908.3582763671875,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "击碎洞中的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Acorn in a Hole",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-pikida-stonegrove-PS28",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PS28",
+    "nameEn": "Korok PS28",
+    "x": -2074.535888671875,
+    "y": 395.4657897949219,
+    "z": -2077.9267578125,
+    "region": "Pikida Stonegrove",
+    "regionZh": "茨茨齐齐雪原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射落悬挂的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Hanging Acorn",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/TutukikiSnow",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-pikida-stonegrove-PS25",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PS25",
+    "nameEn": "Korok PS25",
+    "x": -2384.70849609375,
+    "y": 500.4654541015625,
+    "z": -2137.02099609375,
+    "region": "Pikida Stonegrove",
+    "regionZh": "茨茨齐齐雪原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "风车气球射击",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pinwheel Balloons",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/TutukikiSnow",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP36",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP36",
+    "nameEn": "Korok RP36",
+    "x": -3162.3408203125,
+    "y": 480.2695617675781,
+    "z": -2465.93017578125,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "补齐石头图案",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Pattern",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP60",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP60",
+    "nameEn": "Korok RP60",
+    "x": -3696.410400390625,
+    "y": 208.61141967773438,
+    "z": -1685.382568359375,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB11",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB11",
+    "nameEn": "Korok LB11",
+    "x": -3284.533935546875,
+    "y": 293.7540588378906,
+    "z": -1340.560546875,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-pikida-stonegrove-PS16",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PS16",
+    "nameEn": "Korok PS16",
+    "x": -2077.611083984375,
+    "y": 407.1176452636719,
+    "z": -2589.769287109375,
+    "region": "Pikida Stonegrove",
+    "regionZh": "茨茨齐齐雪原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "补齐石头图案",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Pattern",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/TutukikiSnow",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP40",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP40",
+    "nameEn": "Korok RP40",
+    "x": -3792.6025390625,
+    "y": 285.7627868652344,
+    "z": -2319.18505859375,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追随花朵",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Flower Trail",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP41",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP41",
+    "nameEn": "Korok RP41",
+    "x": -3565.22021484375,
+    "y": 258.1619567871094,
+    "z": -2256.5322265625,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-pikida-stonegrove-PS30",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PS30",
+    "nameEn": "Korok PS30",
+    "x": -2530.60009765625,
+    "y": 409.06353759765625,
+    "z": -1854.9637451171875,
+    "region": "Pikida Stonegrove",
+    "regionZh": "茨茨齐齐雪原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射落悬挂的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Hanging Acorn",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/TutukikiSnow",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP52",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP52",
+    "nameEn": "Korok RP52",
+    "x": -3779.218505859375,
+    "y": 368.3854064941406,
+    "z": -1865.630615234375,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "修补屋顶",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Repair Roof",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-pikida-stonegrove-PS27",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PS27",
+    "nameEn": "Korok PS27",
+    "x": -2207.07958984375,
+    "y": 429.56640625,
+    "z": -2091.16015625,
+    "region": "Pikida Stonegrove",
+    "regionZh": "茨茨齐齐雪原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "搭建遮蔽处",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Provide Shelter",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/TutukikiSnow",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB22",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB22",
+    "nameEn": "Korok LB22",
+    "x": -3715.549560546875,
+    "y": 303.46917724609375,
+    "z": -1039.37158203125,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "穿越顶板",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Through the Roof",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB19",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB19",
+    "nameEn": "Korok LB19",
+    "x": -2436.08203125,
+    "y": 271.5504455566406,
+    "z": -1138.842041015625,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB20",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB20",
+    "nameEn": "Korok LB20",
+    "x": -3147.92529296875,
+    "y": 262.4275817871094,
+    "z": -1107.0621337890625,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB05",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB05",
+    "nameEn": "Korok LB05",
+    "x": -2687.92431640625,
+    "y": 374.83538818359375,
+    "z": -1662.2618408203125,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP48",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP48",
+    "nameEn": "Korok RP48",
+    "x": -2800.714599609375,
+    "y": 378.2069396972656,
+    "z": -1947.7470703125,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "补齐石头图案",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Pattern",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP37",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP37",
+    "nameEn": "Korok RP37",
+    "x": -3292.943115234375,
+    "y": 511.7484130859375,
+    "z": -2442.4697265625,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "限时到达终点光圈",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Goal Ring (Race)",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP35",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP35",
+    "nameEn": "Korok RP35",
+    "x": -3677.331787109375,
+    "y": 426.1240539550781,
+    "z": -2466.62939453125,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB15",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB15",
+    "nameEn": "Korok LB15",
+    "x": -2024.540283203125,
+    "y": 390.41204833984375,
+    "z": -1304.410888671875,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB14",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB14",
+    "nameEn": "Korok LB14",
+    "x": -3442,
+    "y": 232.5,
+    "z": -1313,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP51",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP51",
+    "nameEn": "Korok RP51",
+    "x": -3613.698486328125,
+    "y": 507.68536376953125,
+    "z": -1880.03369140625,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB10",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB10",
+    "nameEn": "Korok LB10",
+    "x": -3598.8369140625,
+    "y": 249.42933654785156,
+    "z": -1537.6844482421875,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追随花朵",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Flower Trail",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP47",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP47",
+    "nameEn": "Korok RP47",
+    "x": -3944.5400390625,
+    "y": 315.0529479980469,
+    "z": -1969.225830078125,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB16",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB16",
+    "nameEn": "Korok LB16",
+    "x": -2653.769287109375,
+    "y": 312.25,
+    "z": -1283.2513427734375,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "限时到达终点光圈",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Goal Ring (Race)",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB21",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB21",
+    "nameEn": "Korok LB21",
+    "x": -2233.7509765625,
+    "y": 216.4090576171875,
+    "z": -1070.4796142578125,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP27",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP27",
+    "nameEn": "Korok RP27",
+    "x": -3064.0107421875,
+    "y": 535.4359741210938,
+    "z": -2855.691650390625,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "补齐石头图案",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Pattern",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP25",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP25",
+    "nameEn": "Korok RP25",
+    "x": -3350.70458984375,
+    "y": 621.289306640625,
+    "z": -2992.552734375,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB12",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB12",
+    "nameEn": "Korok LB12",
+    "x": -3848.259033203125,
+    "y": 377.5007629394531,
+    "z": -1326.624267578125,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "降落在目标上",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Land on Target",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB13",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB13",
+    "nameEn": "Korok LB13",
+    "x": -3102.67041015625,
+    "y": 315.572998046875,
+    "z": -1316.054443359375,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射落悬挂的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Hanging Acorn",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP43",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP43",
+    "nameEn": "Korok RP43",
+    "x": -3087.092529296875,
+    "y": 226.93321228027344,
+    "z": -2119.89111328125,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-pikida-stonegrove-PS22",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PS22",
+    "nameEn": "Korok PS22",
+    "x": -2268.4306640625,
+    "y": 436.5675964355469,
+    "z": -2283.722412109375,
+    "region": "Pikida Stonegrove",
+    "regionZh": "茨茨齐齐雪原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "将巨石放上石台",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Boulder Stand",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/TutukikiSnow",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP30",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP30",
+    "nameEn": "Korok RP30",
+    "x": -2477.1845703125,
+    "y": 621.3200073242188,
+    "z": -2748.177734375,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP46",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP46",
+    "nameEn": "Korok RP46",
+    "x": -3958.43212890625,
+    "y": 313.8877258300781,
+    "z": -2035.986328125,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP32",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP32",
+    "nameEn": "Korok RP32",
+    "x": -3158.28271484375,
+    "y": 701.0693359375,
+    "z": -2689.440185546875,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP31",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP31",
+    "nameEn": "Korok RP31",
+    "x": -3849.864990234375,
+    "y": 135.36654663085938,
+    "z": -2737.931884765625,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB06",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB06",
+    "nameEn": "Korok LB06",
+    "x": -2818.4296875,
+    "y": 91.5,
+    "z": -1598.7218017578125,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP39",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP39",
+    "nameEn": "Korok RP39",
+    "x": -3048.5,
+    "y": 223.44525146484375,
+    "z": -2360,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB09",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB09",
+    "nameEn": "Korok LB09",
+    "x": -3137.127197265625,
+    "y": 229.9520263671875,
+    "z": -1553.15380859375,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拔出木塞",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pull the Plug",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP53",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP53",
+    "nameEn": "Korok RP53",
+    "x": -3634.4921875,
+    "y": 273.0565185546875,
+    "z": -1808.9036865234375,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP58",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP58",
+    "nameEn": "Korok RP58",
+    "x": -3985.505126953125,
+    "y": 285.2249755859375,
+    "z": -1708.934814453125,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-pikida-stonegrove-PS23",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PS23",
+    "nameEn": "Korok PS23",
+    "x": -2739.08740234375,
+    "y": 450.44000244140625,
+    "z": -2267.728271484375,
+    "region": "Pikida Stonegrove",
+    "regionZh": "茨茨齐齐雪原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射落悬挂的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Hanging Acorn",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/TutukikiSnow",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP44",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP44",
+    "nameEn": "Korok RP44",
+    "x": -3423.7001953125,
+    "y": 277.7301025390625,
+    "z": -2066.992431640625,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "穿越顶板",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Through the Roof",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-rospro-pass-RP55",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · RP55",
+    "nameEn": "Korok RP55",
+    "x": -3877.0849609375,
+    "y": 216.98300170898438,
+    "z": -1762.7509765625,
+    "region": "Rospro Pass",
+    "regionZh": "卡尔加岭",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MezusuPass",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-dragonTear-surface-surface-DragonTears02",
+    "game": "totk",
+    "category": "dragonTear",
+    "layer": "surface",
+    "name": "龙之泪 02",
+    "nameEn": "Dragon Tear 2",
+    "x": -2551.319580078125,
+    "y": 425.11700439453125,
+    "z": -1888.5400390625,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "description": "固定地表图案中的龙之泪位置。",
+    "guideUrl": "https://www.powerpyx.com/zelda-tears-of-the-kingdom-all-dragon-tears-locations/",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-skyviewTower-surface-tower15-15",
+    "game": "totk",
+    "category": "skyviewTower",
+    "layer": "surface",
+    "name": "卡尔加岭 鸟望台",
+    "nameEn": "Rospro Pass Skyview Tower",
+    "x": -3679.5849609375,
+    "y": 331.7388000488281,
+    "z": -2346.404296875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "鸟望台位置由 ZeldaMods 对象地图核验。",
+    "messageId": "Tower15",
+    "icon": "tower",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Tower15",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-village-surface-rito-7",
+    "game": "totk",
+    "category": "village",
+    "layer": "surface",
+    "name": "利特村",
+    "nameEn": "Rito Village",
+    "x": -3620.764892578125,
+    "y": 208.6719970703125,
+    "z": -1799.8160400390625,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "村庄位置由 ZeldaMods 对象地图核验。",
+    "messageId": "Rito",
+    "icon": "village",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Rito",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-shop-surface-shoparmor-rito-6",
+    "game": "totk",
+    "category": "shop",
+    "layer": "surface",
+    "name": "防具店",
+    "nameEn": "Armor Shop",
+    "x": -3631.490478515625,
+    "y": 292.21826171875,
+    "z": -1787.2845458984375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "商店或服务设施位置；营业内容以游戏内为准。",
+    "messageId": "ShopArmor_Rito",
+    "icon": "shopArmor",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/ShopArmor_Rito",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-shop-surface-shopgeneral-rito-22",
+    "game": "totk",
+    "category": "shop",
+    "layer": "surface",
+    "name": "杂货店",
+    "nameEn": "General Store",
+    "x": -3644.61279296875,
+    "y": 289.8779602050781,
+    "z": -1820.4560546875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "商店或服务设施位置；营业内容以游戏内为准。",
+    "messageId": "ShopGeneral_Rito",
+    "icon": "shopGeneral",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/ShopGeneral_Rito",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-shop-surface-shopinn-rito-32",
+    "game": "totk",
+    "category": "shop",
+    "layer": "surface",
+    "name": "旅馆",
+    "nameEn": "Inn",
+    "x": -3612.0908203125,
+    "y": 289.0341796875,
+    "z": -1852.534912109375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "商店或服务设施位置；营业内容以游戏内为准。",
+    "messageId": "ShopInn_Rito",
+    "icon": "shopInn",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/ShopInn_Rito",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hebra-0015-122",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "乌克池塘的洞窟",
+    "nameEn": "Lake Kilsie Cave",
+    "x": -3930.992431640625,
+    "y": 87.47372436523438,
+    "z": -2861.256591796875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Hebra_0015",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Hebra_0015",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hebra-0016-123",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "海布拉水源的洞窟",
+    "nameEn": "Hebra Headspring Cave",
+    "x": -2900.15625,
+    "y": 493.40167236328125,
+    "z": -2510.259765625,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Hebra_0016",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Hebra_0016",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hebra-0023-128",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "光亮蘑菇的洞窟",
+    "nameEn": "Brightcap Cave",
+    "x": -3005.718994140625,
+    "y": 304.83819580078125,
+    "z": -1635.02880859375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Hebra_0023",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Hebra_0023",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hebra-0025-129",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "卡尔加岭的洞窟",
+    "nameEn": "Rospro Pass Cave",
+    "x": -3559.555419921875,
+    "y": 332.7160339355469,
+    "z": -2488.3779296875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Hebra_0025",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Hebra_0025",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hebra-0026-130",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "夏利巴山的洞窟",
+    "nameEn": "Talonto Peak Cave",
+    "x": -3214.608154296875,
+    "y": 451.0323486328125,
+    "z": -2462.240478515625,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Hebra_0026",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Hebra_0026",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hebra-0030-131",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "海布拉山南岳的洞窟",
+    "nameEn": "Hebra South Summit Cave",
+    "x": -3398.43359375,
+    "y": 418.6059265136719,
+    "z": -2499.36083984375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Hebra_0030",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Hebra_0030",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hebra-0030-132",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "海布拉山南岳的洞窟",
+    "nameEn": "Hebra South Summit Cave",
+    "x": -3227.49560546875,
+    "y": 547.1563110351562,
+    "z": -2535.278564453125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Hebra_0030",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Hebra_0030",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hebra-0035-133",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "塔邦挞山丘的洞窟",
+    "nameEn": "Tabantha Hills Cave",
+    "x": -2840.93115234375,
+    "y": 328.4798583984375,
+    "z": -1771.911376953125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Hebra_0035",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Hebra_0035",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hebra-0037-135",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "柯库皮雪原的洞窟",
+    "nameEn": "Kopeeki Drifts Cave",
+    "x": -2395.837890625,
+    "y": 275,
+    "z": -2276.627685546875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Hebra_0037",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Hebra_0037",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hebra-0039-136",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "利利特特湖西边的洞窟",
+    "nameEn": "West Lake Totori Cave",
+    "x": -3958.686279296875,
+    "y": 306.0805969238281,
+    "z": -2029.479736328125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Hebra_0039",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Hebra_0039",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hyruleridge-0007-150",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "库库甲谷东边的洞窟",
+    "nameEn": "Tanagar Canyon East Cave",
+    "x": -2049.126708984375,
+    "y": 48.87498092651367,
+    "z": -1631.7071533203125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_HyruleRidge_0007",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_HyruleRidge_0007",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-tabantha-0001-191",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "吉萨的环形山的洞窟",
+    "nameEn": "Gisa Crater Cave",
+    "x": -3865.5,
+    "y": 178,
+    "z": -1011.5,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Tabantha_0001",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Tabantha_0001",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-tabantha-0001-192",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "吉萨的环形山的洞窟",
+    "nameEn": "Gisa Crater Cave",
+    "x": -3931.09912109375,
+    "y": 178.30873107910156,
+    "z": -1090.969482421875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Tabantha_0001",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Tabantha_0001",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-chasm-surface-cave-hyruleridge-0004-2",
+    "game": "totk",
+    "category": "chasm",
+    "layer": "surface",
+    "name": "海拉鲁丘陵的深穴",
+    "nameEn": "Hyrule Ridge Chasm",
+    "x": -2644.244384765625,
+    "y": 247.63172912597656,
+    "z": -1126.0235595703125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "通往地底的深穴入口位置。",
+    "messageId": "Cave_HyruleRidge_0004",
+    "icon": "chasm",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_HyruleRidge_0004",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-chasm-surface-deephole-rito-31",
+    "game": "totk",
+    "category": "chasm",
+    "layer": "surface",
+    "name": "利特村的深穴",
+    "nameEn": "Rito Village Chasm",
+    "x": -3571.25146484375,
+    "y": 224.04457092285156,
+    "z": -1803.0784912109375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "通往地底的深穴入口位置。",
+    "messageId": "DeepHole_Rito",
+    "icon": "chasm",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/DeepHole_Rito",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  }
+]

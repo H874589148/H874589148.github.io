@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "totk-shrine-sky-unknown-Dungeon061",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "sky",
+    "name": "古塔恩巴奇神庙",
+    "nameEn": "Gutanbac Shrine",
+    "x": 709.1300048828125,
+    "y": 1703.6500244140625,
+    "z": 1382.6861572265625,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "上升之力",
+    "description": "上升之力",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Gutanbac_Shrine",
+    "descriptionEn": "The Ability to Rise",
+    "subtitleEn": "The Ability to Rise",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0061",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2061",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2061",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-sky-unknown-Dungeon062",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "sky",
+    "name": "伊恩伊萨神庙",
+    "nameEn": "In-isa Shrine",
+    "x": 26.06717872619629,
+    "y": 1527.750244140625,
+    "z": 1503.59814453125,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "组合之力",
+    "description": "组合之力",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/In-isa_Shrine",
+    "descriptionEn": "The Ability to Combine",
+    "subtitleEn": "The Ability to Combine",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0062",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2062",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2062",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-sky-unknown-Dungeon063",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "sky",
+    "name": "纳裘亚哈神庙",
+    "nameEn": "Nachoyah Shrine",
+    "x": 389.62921142578125,
+    "y": 2417.9072265625,
+    "z": 1661.45361328125,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "倒流之力",
+    "description": "倒流之力",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Nachoyah_Shrine",
+    "descriptionEn": "The Ability to Rewind",
+    "subtitleEn": "The Ability to Rewind",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0063",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2063",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2063",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-sky-unknown-Dungeon127",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "sky",
+    "name": "乔希乌神庙",
+    "nameEn": "Josiu Shrine",
+    "x": 1758.48876953125,
+    "y": 1042.9652099609375,
+    "z": 1208.3843994140625,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "劳鲁的祝福",
+    "description": "劳鲁的祝福",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Josiu_Shrine",
+    "descriptionEn": "Rauru's Blessing",
+    "subtitleEn": "Rauru's Blessing",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0127",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-sky-unknown-Dungeon150",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "sky",
+    "name": "乌可欧吉希神庙",
+    "nameEn": "Ukoojisi Shrine",
+    "x": 1468.6114501953125,
+    "y": 704.813232421875,
+    "z": 2168.892578125,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "劳鲁的祝福",
+    "description": "劳鲁的祝福",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Ukoojisi_Shrine",
+    "descriptionEn": "Rauru's Blessing",
+    "subtitleEn": "Rauru's Blessing",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0150",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI17",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI17",
+    "nameEn": "Korok GSI17",
+    "x": 445.40472412109375,
+    "y": 1551.593017578125,
+    "z": 1786.6197509765625,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 475.46,
+        "Y": 1548.39,
+        "Z": 1698.93
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI07",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI07",
+    "nameEn": "Korok GSI07",
+    "x": 313.0470886230469,
+    "y": 2132.16259765625,
+    "z": 1436.1300048828125,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "跳水",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Dive",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI15",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI15",
+    "nameEn": "Korok GSI15",
+    "x": 376.848876953125,
+    "y": 2460.165771484375,
+    "z": 1731.8388671875,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI08",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI08",
+    "nameEn": "Korok GSI08",
+    "x": 424.21942138671875,
+    "y": 1606.04638671875,
+    "z": 1503.5692138671875,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "补齐石头图案",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Pattern",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI03",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI03",
+    "nameEn": "Korok GSI03",
+    "x": 113.26789855957031,
+    "y": 1522.5174560546875,
+    "z": 1081.223388671875,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI14",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI14",
+    "nameEn": "Korok GSI14",
+    "x": 622.08544921875,
+    "y": 1616.0850830078125,
+    "z": 1657.7900390625,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "接住蒲公英种子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Seed",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI10",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI10",
+    "nameEn": "Korok GSI10",
+    "x": 630.9010009765625,
+    "y": 1554.5693359375,
+    "z": 1531.10205078125,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI12",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI12",
+    "nameEn": "Korok GSI12",
+    "x": 542.0162963867188,
+    "y": 1593.1500244140625,
+    "z": 1581.3272705078125,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI05",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI05",
+    "nameEn": "Korok GSI05",
+    "x": 512.7326049804688,
+    "y": 1525.4637451171875,
+    "z": 1317.8388671875,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追随花朵",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Flower Trail",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI16",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI16",
+    "nameEn": "Korok GSI16",
+    "x": 342.819091796875,
+    "y": 2387.40625,
+    "z": 1755.998291015625,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-SSS07",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · SSS07",
+    "nameEn": "Korok SSS07",
+    "x": 1336.7220458984375,
+    "y": 700.41796875,
+    "z": 2061.8984375,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "降落在目标上",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Land on Target",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-SSS06",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · SSS06",
+    "nameEn": "Korok SSS06",
+    "x": 1677.2838134765625,
+    "y": 798.6576538085938,
+    "z": 1897.962890625,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "补齐石头图案",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Pattern",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI11",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI11",
+    "nameEn": "Korok GSI11",
+    "x": 23.640104293823242,
+    "y": 1557.39306640625,
+    "z": 1558.2265625,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI06",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI06",
+    "nameEn": "Korok GSI06",
+    "x": 760.4566040039062,
+    "y": 1708.803466796875,
+    "z": 1341.1422119140625,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "补齐石头图案",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Pattern",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-PFS01",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · PFS01",
+    "nameEn": "Korok PFS01",
+    "x": 126.0614013671875,
+    "y": 796.9144897460938,
+    "z": 2502.471435546875,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI09",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI09",
+    "nameEn": "Korok GSI09",
+    "x": 449.9394226074219,
+    "y": 1463.60205078125,
+    "z": 1522.146240234375,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射破固定气球",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Balloon",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-GSI13",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · GSI13",
+    "nameEn": "Korok GSI13",
+    "x": 229.46905517578125,
+    "y": 1511.434814453125,
+    "z": 1643.7476806640625,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-dispenser-sky-rbox-field-j-13",
+    "game": "totk",
+    "category": "dispenser",
+    "layer": "sky",
+    "name": "左纳乌装置制造机",
+    "nameEn": "Device Dispenser",
+    "x": 1344.172607421875,
+    "y": 689.9794921875,
+    "z": 2151.279541015625,
+    "region": "F-7",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "左纳乌装置制造机位置；可用装置种类以游戏内为准。",
+    "icon": "dispenser",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-dispenser-sky-rbox-field-r-21",
+    "game": "totk",
+    "category": "dispenser",
+    "layer": "sky",
+    "name": "左纳乌装置制造机",
+    "nameEn": "Device Dispenser",
+    "x": 1778.3809814453125,
+    "y": 1022.69384765625,
+    "z": 1096.4464111328125,
+    "region": "G-6",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "左纳乌装置制造机位置；可用装置种类以游戏内为准。",
+    "icon": "dispenser",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-dispenser-sky-rbox-field-a-29",
+    "game": "totk",
+    "category": "dispenser",
+    "layer": "sky",
+    "name": "左纳乌装置制造机",
+    "nameEn": "Device Dispenser",
+    "x": 435.44427490234375,
+    "y": 1547.82080078125,
+    "z": 1686.1851806640625,
+    "region": "F-6",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "左纳乌装置制造机位置；可用装置种类以游戏内为准。",
+    "icon": "dispenser",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-dispenser-sky-rbox-field-b-30",
+    "game": "totk",
+    "category": "dispenser",
+    "layer": "sky",
+    "name": "左纳乌装置制造机",
+    "nameEn": "Device Dispenser",
+    "x": 769.092041015625,
+    "y": 1684.458984375,
+    "z": 1259.5401611328125,
+    "region": "F-6",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "左纳乌装置制造机位置；可用装置种类以游戏内为准。",
+    "icon": "dispenser",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  }
+]

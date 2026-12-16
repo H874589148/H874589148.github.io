@@ -1,0 +1,757 @@
+[
+  {
+    "id": "totk-shrine-surface-thyphlo-ruins-Dungeon017",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "马亚可可神庙",
+    "nameEn": "Mayak Shrine",
+    "x": 1269.90478515625,
+    "y": 224.85220336914062,
+    "z": -3733.42578125,
+    "region": "Thyphlo Ruins",
+    "regionZh": "德依布朗遗迹",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "坠落一刹",
+    "description": "坠落一刹",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Mayak_Shrine",
+    "descriptionEn": "Timely Catches",
+    "subtitleEn": "Timely Catches",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0017",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BlindForest",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2017",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2017",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-unknown-Dungeon102",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "吉欧塔奇欧神庙",
+    "nameEn": "Jiotak Shrine",
+    "x": 1834.4454345703125,
+    "y": 376.785888671875,
+    "z": -3180.345703125,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "劳鲁的祝福",
+    "description": "劳鲁的祝福",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Jiotak_Shrine",
+    "descriptionEn": "Rauru's Blessing",
+    "subtitleEn": "Rauru's Blessing",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0102",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-unknown-Dungeon147",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "米聂塔卡卡神庙",
+    "nameEn": "Minetak Shrine",
+    "x": 393.8565368652344,
+    "y": 187.54428100585938,
+    "z": -3484.64453125,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "劳鲁的祝福",
+    "description": "劳鲁的祝福",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Minetak_Shrine",
+    "descriptionEn": "Rauru's Blessing",
+    "subtitleEn": "Rauru's Blessing",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0147",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/Ref_DungeonOfBlessingSuffix",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-thyphlo-ruins-TR09",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · TR09",
+    "nameEn": "Korok TR09",
+    "x": 18.888948440551758,
+    "y": 273.5960693359375,
+    "z": -3099.23388671875,
+    "region": "Thyphlo Ruins",
+    "regionZh": "德依布朗遗迹",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": -322.37,
+        "Y": 205.52,
+        "Z": -3161.93
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BlindForest",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-eldin-canyon-EC06",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · EC06",
+    "nameEn": "Korok EC06",
+    "x": 1714.4637451171875,
+    "y": 499.18035888671875,
+    "z": -3060.56494140625,
+    "region": "Eldin Canyon",
+    "regionZh": "奥尔汀峡谷",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 1720.1,
+        "Y": 535.93,
+        "Z": -2610.61
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_EldinCanyon",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-thyphlo-ruins-TR02",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · TR02",
+    "nameEn": "Korok TR02",
+    "x": 549.763916015625,
+    "y": 195.49179077148438,
+    "z": -3690.178466796875,
+    "region": "Thyphlo Ruins",
+    "regionZh": "德依布朗遗迹",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 1025,
+        "Y": 216.5,
+        "Z": -3671
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BlindForest",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-thyphlo-ruins-TR03",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · TR03",
+    "nameEn": "Korok TR03",
+    "x": 55.763912200927734,
+    "y": 180.3466339111328,
+    "z": -3554.2275390625,
+    "region": "Thyphlo Ruins",
+    "regionZh": "德依布朗遗迹",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 514.22,
+        "Y": 288.5,
+        "Z": -3396.6
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BlindForest",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-thyphlo-ruins-TR10",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · TR10",
+    "nameEn": "Korok TR10",
+    "x": 594.21533203125,
+    "y": 293.82666015625,
+    "z": -3043.842041015625,
+    "region": "Thyphlo Ruins",
+    "regionZh": "德依布朗遗迹",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 489,
+        "Y": 280.85,
+        "Z": -3057.5
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BlindForest",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-thyphlo-ruins-TR06",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · TR06",
+    "nameEn": "Korok TR06",
+    "x": 52.11347579956055,
+    "y": 281.826171875,
+    "z": -3147.03466796875,
+    "region": "Thyphlo Ruins",
+    "regionZh": "德依布朗遗迹",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "降落在目标上",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Land on Target",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BlindForest",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-thyphlo-ruins-TR08",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · TR08",
+    "nameEn": "Korok TR08",
+    "x": 276.3909912109375,
+    "y": 287.6558837890625,
+    "z": -3119.60400390625,
+    "region": "Thyphlo Ruins",
+    "regionZh": "德依布朗遗迹",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BlindForest",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-thyphlo-ruins-TR04",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · TR04",
+    "nameEn": "Korok TR04",
+    "x": 859.0892944335938,
+    "y": 315.1499328613281,
+    "z": -3355.5341796875,
+    "region": "Thyphlo Ruins",
+    "regionZh": "德依布朗遗迹",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BlindForest",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-thyphlo-ruins-TR01",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · TR01",
+    "nameEn": "Korok TR01",
+    "x": 1400.2620849609375,
+    "y": 237.92222595214844,
+    "z": -3782.41064453125,
+    "region": "Thyphlo Ruins",
+    "regionZh": "德依布朗遗迹",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BlindForest",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-thyphlo-ruins-TR11",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · TR11",
+    "nameEn": "Korok TR11",
+    "x": 171.6572265625,
+    "y": 282.0399475097656,
+    "z": -3036.58154296875,
+    "region": "Thyphlo Ruins",
+    "regionZh": "德依布朗遗迹",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BlindForest",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-thyphlo-ruins-TR05",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · TR05",
+    "nameEn": "Korok TR05",
+    "x": 127.90234375,
+    "y": 286.81695556640625,
+    "z": -3151.01220703125,
+    "region": "Thyphlo Ruins",
+    "regionZh": "德依布朗遗迹",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BlindForest",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-skyviewTower-surface-tower12-12",
+    "game": "totk",
+    "category": "skyviewTower",
+    "layer": "surface",
+    "name": "德依布朗遗迹 鸟望台",
+    "nameEn": "Thyphlo Ruins Skyview Tower",
+    "x": 343.6745300292969,
+    "y": 278.56170654296875,
+    "z": -3141.64794921875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "鸟望台位置由 ZeldaMods 对象地图核验。",
+    "messageId": "Tower12",
+    "icon": "tower",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Tower12",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-eldin-0023-35",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "蟹蟹岛坑道",
+    "nameEn": "Isle of Rabac Gallery",
+    "x": 1554.5587158203125,
+    "y": 498.4309387207031,
+    "z": -3102.513427734375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Eldin_0023",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Eldin_0023",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hyruleforest-0008-143",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "埃文坡高地的洞窟",
+    "nameEn": "Deplian Badlands Cave",
+    "x": 307.1300964355469,
+    "y": 193,
+    "z": -3579.347412109375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_HyruleForest_0008",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_HyruleForest_0008",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  }
+]

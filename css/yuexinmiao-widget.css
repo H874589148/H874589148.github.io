@@ -114,8 +114,8 @@
   box-shadow: var(--shadow-md);
 }
 .ym-toolbar-list {
-  display: flex;
-  flex-direction: row;
+  display: grid;
+  grid-template-columns: repeat(5, 30px);
   align-items: center;
   gap: 4px;
   padding: 4px;
@@ -170,7 +170,7 @@
   border-style: dashed;
 }
 .yuexinmiao-widget .ym-btn-hide { color: var(--color-text-secondary); border-color: transparent; }
-.ym-divider { flex: none; height: 20px; border-left: 1px dashed var(--color-border); }
+.ym-divider { display: none; }
 .ym-more-btn { display: none; position: absolute; right: 0; bottom: 0; z-index: 1; pointer-events: auto; }
 .yuexinmiao-widget :focus-visible, .ym-show-btn:focus-visible {
   outline: 2px solid var(--color-primary);
@@ -306,6 +306,7 @@
   .ym-bubble { font-size: 12px; }
 }
 @media (hover: none), (pointer: coarse) {
+  .ym-toolbar-list { grid-template-columns: repeat(5, 44px); }
   .ym-more-btn { display: inline-flex; }
   .yuexinmiao-widget .ym-btn, .ym-more-btn, .ym-bubble-close { width: 44px; height: 44px; }
   .ym-bubble { min-height: 48px; padding-right: 48px; }

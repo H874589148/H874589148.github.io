@@ -1,0 +1,816 @@
+[
+  {
+    "id": "totk-character-link",
+    "game": "totk",
+    "name": "林克",
+    "role": "海拉鲁骑士",
+    "summary": "在空岛苏醒后寻找塞尔达，并调查天地异变。",
+    "spoiler": "他的旅程与劳鲁的右臂、贤者之力及大师之剑紧密相连。",
+    "relatedQuests": [
+      "Find Princess Zelda",
+      "Trail of the Master Sword"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "寻找塞尔达",
+      "大师之剑的线索"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_MainChallenge/Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_MasterSwordClues/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-zelda",
+    "game": "totk",
+    "name": "塞尔达",
+    "role": "海拉鲁公主",
+    "summary": "与林克一同调查地底异变，随后失去踪影。",
+    "spoiler": "她在遥远的过去见证海拉鲁建国，并为大师之剑作出重大牺牲。",
+    "relatedQuests": [
+      "The Dragon’s Tears",
+      "Find the Fifth Sage"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "龙之泪",
+      "寻找第五位贤者"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_MemoryOfTheDragon/Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_ClueTotheSixthSage/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-purah",
+    "game": "totk",
+    "name": "普尔亚",
+    "role": "古代技术研究者",
+    "summary": "监视堡垒的研究负责人，为林克提供普尔亚平板与调查支援。",
+    "spoiler": "她统筹鸟望台、图鉴、感应器与各地异变调查。",
+    "relatedQuests": [
+      "Camera Work in the Depths",
+      "Presenting: Sensor +!"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "给地底人拍照！",
+      "重大发明！图鉴感应器！"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_GetCamera/Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_GetSensorPlus/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-rauru",
+    "game": "totk",
+    "name": "劳鲁",
+    "role": "海拉鲁初代国王",
+    "summary": "以灵魂姿态引导林克掌握右臂的能力。",
+    "spoiler": "他与索尼娅共同建立海拉鲁，并在封印战争中对抗魔王。",
+    "relatedQuests": [
+      "The Closed Door",
+      "Secret of the Ring Ruins"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "紧闭之门",
+      "环卡遗迹的秘密"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_LookingForLightSpot/Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_GotoFironeZonauRemains/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-mineru",
+    "game": "totk",
+    "name": "米涅鲁",
+    "role": "魂之贤者",
+    "summary": "佐纳乌族研究者，劳鲁的姐姐。",
+    "spoiler": "她的意识寄宿于普尔亚平板，并在魂之神殿获得新的躯体。",
+    "relatedQuests": [
+      "Find the Fifth Sage",
+      "Guidance from Ages Past"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "寻找第五位贤者",
+      "来自太古的指引"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_ClueTotheSixthSage/Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_SageOfSoul/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-tulin",
+    "game": "totk",
+    "name": "丘栗",
+    "role": "风之贤者",
+    "summary": "利特族的年轻战士，与林克共同调查暴风雪。",
+    "spoiler": "他继承风之贤者的秘石，能在探索与战斗中操纵风。",
+    "relatedQuests": [
+      "Tulin of Rito Village"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "利特村的丘栗"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_SageOfWind/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-yunobo",
+    "game": "totk",
+    "name": "阿沅",
+    "role": "火之贤者",
+    "summary": "鼓隆族的青年，也是鼓隆城的重要领袖。",
+    "spoiler": "他摆脱异常面具的影响，继承火之贤者的力量。",
+    "relatedQuests": [
+      "Yunobo of Goron City"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "鼓隆城的阿沅"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_SageOfFire/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-sidon",
+    "game": "totk",
+    "name": "希多",
+    "role": "水之贤者",
+    "summary": "卓拉族王子，积极处理领地内的淤泥危机。",
+    "spoiler": "他继承水之贤者的秘石，并与优娜共同守护卓拉领地。",
+    "relatedQuests": [
+      "Sidon of the Zora"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "卓拉领地的希多"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_SageOfZora/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-riju",
+    "game": "totk",
+    "name": "露珠",
+    "role": "雷之贤者",
+    "summary": "格鲁德族的年轻族长。",
+    "spoiler": "她在雷之神殿证明自己的力量，并继承雷之贤者的秘石。",
+    "relatedQuests": [
+      "Riju of Gerudo Town"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "格鲁德小镇的露珠"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_SageOfGerudo/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-ganondorf",
+    "game": "totk",
+    "name": "加侬多夫",
+    "role": "格鲁德之王／魔王",
+    "summary": "与天地异变及塞尔达失踪有关的强大敌人。",
+    "spoiler": "他在海拉鲁建国时代夺取秘石，成为被封印战争的魔王。",
+    "relatedQuests": [
+      "Destroy Ganondorf"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "讨伐加侬多夫"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_DefeatGanondorf/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-impa",
+    "game": "totk",
+    "name": "英帕",
+    "role": "希卡族长者",
+    "summary": "调查地上图画与历史传说的希卡族研究者。",
+    "spoiler": "她帮助林克理解龙之泪所保存的记忆。",
+    "relatedQuests": [
+      "Impa and the Geoglyphs",
+      "The Dragon’s Tears"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "英帕与地上图画",
+      "龙之泪"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_GroundPaintingAir01/Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_MemoryOfTheDragon/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-hestu",
+    "game": "totk",
+    "name": "伯库林",
+    "role": "克洛格音乐家",
+    "summary": "能用沙锤与舞蹈帮助林克扩展武器、弓箭和盾牌袋。",
+    "spoiler": "他的沙锤被克洛格森林附近的怪物拿走，需要林克协助。",
+    "relatedQuests": [
+      "Hestu’s Concerns"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "伯库林的烦恼"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_OldKorokHelp/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-robbie",
+    "game": "totk",
+    "name": "洛贝利",
+    "role": "古代技术研究者",
+    "summary": "普尔亚平板的开发者之一，擅长感应器与传送装置。",
+    "spoiler": "他在哈特诺古代研究所为平板增加多项便利功能。",
+    "relatedQuests": [
+      "Hateno Village Research Lab",
+      "Presenting: The Travel Medallion!"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "哈特诺村的研究所",
+      "重大发明！传送标记器！"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_FindWithSensors/Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_GetWarpMarker/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "totk-character-sonia",
+    "game": "totk",
+    "name": "索尼娅",
+    "role": "海拉鲁初代王后",
+    "summary": "劳鲁的妻子，拥有操纵时间的血统与力量。",
+    "spoiler": "她接纳来自未来的塞尔达，并在封印战争前遭遇加侬多夫的背叛。",
+    "relatedQuests": [
+      "The Dragon’s Tears"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "龙之泪"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "totk-game-text",
+          "textId": "ChallengeMsg/Info_MemoryOfTheDragon/Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-link",
+    "game": "botw",
+    "name": "林克",
+    "role": "苏醒的勇者",
+    "summary": "沉睡百年后，在初始台地重新踏上拯救海拉鲁的旅程。",
+    "spoiler": "他逐步找回记忆，并寻求击败灾厄加侬的方法。",
+    "relatedQuests": [
+      "Follow the Sheikah Slate",
+      "Destroy Ganon"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "希卡之石的指示地",
+      "讨伐盖侬"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_FirstTower/QL_FirstTower_Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_GanonQuest/QL_GanonQuest_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-zelda",
+    "game": "botw",
+    "name": "塞尔达",
+    "role": "海拉鲁公主",
+    "summary": "研究古代遗物并努力觉醒封印之力。",
+    "spoiler": "百年来她一直在海拉鲁城堡压制灾厄加侬。",
+    "relatedQuests": [
+      "Captured Memories",
+      "Destroy Ganon"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "照片里的记忆",
+      "讨伐盖侬"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_PictureMemory/QL_PictureMemory_Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_GanonQuest/QL_GanonQuest_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-impa",
+    "game": "botw",
+    "name": "英帕",
+    "role": "卡卡利科村族长",
+    "summary": "指引林克寻找记忆与四神兽的希卡族长者。",
+    "spoiler": "她是百年前大灾厄的幸存者之一。",
+    "relatedQuests": [
+      "Seek Out Impa",
+      "Locked Mementos"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "访问英帕",
+      "塞尔达的路标"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_Find_Impa/QL_Find_Impa_Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_CarryingBlueFireEXMini/QL_CarryingBlueFireEXMini_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-purah",
+    "game": "botw",
+    "name": "普尔亚",
+    "role": "希卡族研究者",
+    "summary": "哈特诺古代研究所负责人，协助修复希卡之石。",
+    "spoiler": "她的返老还童实验使外表停留在孩童状态。",
+    "relatedQuests": [
+      "Locked Mementos"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "塞尔达的路标"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_CarryingBlueFireEXMini/QL_CarryingBlueFireEXMini_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-robbie",
+    "game": "botw",
+    "name": "洛贝利",
+    "role": "古代技术研究者",
+    "summary": "阿卡莱古代研究所负责人，研究古代兵装与守护者。",
+    "spoiler": "他制造古代武器，并依靠炉火维持研究所设备。",
+    "relatedQuests": [
+      "Locked Mementos"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "塞尔达的路标"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_CarryingBlueFireEXMini/QL_CarryingBlueFireEXMini_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-mipha",
+    "game": "botw",
+    "name": "米法",
+    "role": "卓拉英杰",
+    "summary": "卓拉公主，操纵神兽瓦·露塔。",
+    "spoiler": "她拥有治愈之力，百年前在神兽内与咒焰加侬战斗。",
+    "relatedQuests": [
+      "Divine Beast Vah Ruta",
+      "EX Champion Mipha’s Song"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "水之神兽瓦·露塔",
+      "Ex 英杰米法之诗"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_Water_Relic/QL_Water_Relic_Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_BalladOfHeroZora/QL_BalladOfHeroZora_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-daruk",
+    "game": "botw",
+    "name": "达尔克尔",
+    "role": "鼓隆英杰",
+    "summary": "操纵神兽瓦·鲁达尼亚的鼓隆族战士。",
+    "spoiler": "他的守护之力可以形成抵御攻击的结界。",
+    "relatedQuests": [
+      "Divine Beast Vah Rudania",
+      "EX Champion Daruk’s Song"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "火之神兽瓦·鲁达尼亚",
+      "Ex 英杰达尔克尔之诗"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_Fire_Relic/QL_Fire_Relic_Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_BalladOfHeroGoron/QL_BalladOfHeroGoron_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-revali",
+    "game": "botw",
+    "name": "力巴尔",
+    "role": "利特英杰",
+    "summary": "操纵神兽瓦·梅德的利特族弓手。",
+    "spoiler": "他自尊心极强，能制造助力滑翔的上升气流。",
+    "relatedQuests": [
+      "Divine Beast Vah Medoh",
+      "EX Champion Revali’s Song"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "风之神兽瓦·梅德",
+      "Ex 英杰力巴尔之诗"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_Wind_Relic/QL_Wind_Relic_Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_BalladOfHeroRito/QL_BalladOfHeroRito_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-urbosa",
+    "game": "botw",
+    "name": "乌尔波扎",
+    "role": "格鲁德英杰",
+    "summary": "格鲁德族长，操纵神兽瓦·娜波力斯。",
+    "spoiler": "她能召唤雷电，也关心塞尔达所承受的压力。",
+    "relatedQuests": [
+      "Divine Beast Vah Naboris",
+      "EX Champion Urbosa’s Song"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "雷之神兽瓦·娜波力斯",
+      "Ex 英杰乌尔波扎之诗"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_Electric_Relic/QL_Electric_Relic_Name",
+          "method": "english-match"
+        },
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_BalladOfHeroGerudo/QL_BalladOfHeroGerudo_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-hestu",
+    "game": "botw",
+    "name": "伯库林",
+    "role": "克洛格音乐家",
+    "summary": "用沙锤帮助林克扩展装备袋的克洛格。",
+    "spoiler": "找回沙锤后，可用克洛格果实交换扩充次数。",
+    "relatedQuests": [
+      "The Priceless Maracas"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "重要的沙球"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_OldKorok_Help/QL_OldKorok_Help_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-ganon",
+    "game": "botw",
+    "name": "灾厄加侬",
+    "role": "海拉鲁的灾厄",
+    "summary": "百年前摧毁海拉鲁王国并控制守护者与神兽。",
+    "spoiler": "他在海拉鲁城堡中等待最终决战。",
+    "relatedQuests": [
+      "Destroy Ganon"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "讨伐盖侬"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_GanonQuest/QL_GanonQuest_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  },
+  {
+    "id": "botw-character-rhoam",
+    "game": "botw",
+    "name": "罗姆国王",
+    "role": "海拉鲁先王",
+    "summary": "以老人形象在初始台地引导苏醒的林克。",
+    "spoiler": "他是塞尔达的父亲，在大灾厄中去世后以灵魂出现。",
+    "relatedQuests": [
+      "The Isolated Plateau"
+    ],
+    "image": "",
+    "source": "editorial",
+    "verification": "reviewed-summary",
+    "relatedQuestsZh": [
+      "封锁的台地"
+    ],
+    "localization": {
+      "relatedQuests": [
+        {
+          "kind": "game-text",
+          "source": "botw-game-text",
+          "textId": "QuestMsg/QL_FindDungeon/QL_FindDungeon_Name",
+          "method": "english-match"
+        }
+      ]
+    }
+  }
+]

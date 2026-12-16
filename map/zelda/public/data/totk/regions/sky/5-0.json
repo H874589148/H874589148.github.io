@@ -1,0 +1,91 @@
+[
+  {
+    "id": "totk-shrine-sky-unknown-Dungeon052",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "sky",
+    "name": "摩基萨里神庙",
+    "nameEn": "Mogisari Shrine",
+    "x": 4655,
+    "y": 1129.7711181640625,
+    "z": -3499.5439453125,
+    "region": "unknown",
+    "regionZh": "不详",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "纵身之勇",
+    "description": "纵身之勇",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Mogisari_Shrine",
+    "descriptionEn": "Courage to Jump",
+    "subtitleEn": "Courage to Jump",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0052",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Unknown",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2052",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2052",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-sky-sky-UMS01",
+    "game": "totk",
+    "category": "korok",
+    "layer": "sky",
+    "name": "呀哈哈 · UMS01",
+    "nameEn": "Korok UMS01",
+    "x": 4795.91796875,
+    "y": 1291.1263427734375,
+    "z": -3755.849853515625,
+    "region": "Sky",
+    "regionZh": "空中",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追上光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Light",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  }
+]

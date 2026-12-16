@@ -42,8 +42,8 @@ function widget(options = {}, screen = {}) {
         }
         getContext() { return { clearRect() {}, drawImage: (...args) => drawings.push(args) }; }
         toolbarWidth() {
-            const count = this.children[0].children.filter(n => n.classList.contains('ym-btn')).length;
-            return count * ((coarse ? 44 : 30) + 4) + 11;
+            const button = coarse ? 44 : 30;
+            return 5 * button + 4 * 4 + 8 + 2;
         }
         get offsetWidth() {
             if (this.style.width) return parseFloat(this.style.width);
@@ -59,7 +59,7 @@ function widget(options = {}, screen = {}) {
             if (this.style.height) return parseFloat(this.style.height);
             if (this.classList.contains('ym-toolbar')) {
                 const scrollbar = this.offsetWidth < this.toolbarWidth() ? 8 : 0;
-                return Math.min((coarse ? 54 : 40) + scrollbar, parseFloat(this.style.maxHeight) || 1000);
+                return Math.min((coarse ? 102 : 74) + scrollbar, parseFloat(this.style.maxHeight) || 1000);
             }
             if (this.classList.contains('ym-bubble')) {
                 const text = this.children.find(n => n.classList.contains('ym-bubble-text'))?.textContent || '';
@@ -175,11 +175,13 @@ function inside(r, width, height) {
 }
 function drag(h, type, x, y, extra = {}) { return h.w.stage.fire(type, { clientX: x, clientY: y, ...extra }); }
 
-test('生成七个功能入口和隐藏按钮，默认收起且不占 Tab 顺序', () => {
+test('生成八个功能入口和隐藏按钮，默认收起且不占 Tab 顺序', () => {
     const { w } = widget();
-    assert.equal(w.controls.length, 8);
-    assert.deepEqual(Array.from(w.controls, n => n.title), ['换姿势和对话', '只换对话', '小游戏合集', '识谱练习', '24点计算器', '暂无可播放音乐', '每日学英语', '隐藏看板娘']);
+    assert.equal(w.controls.length, 9);
+    assert.deepEqual(Array.from(w.controls, n => n.title), ['换姿势和对话', '只换对话', '小游戏合集', '识谱练习', '24点计算器', '暂无可播放音乐', '每日学英语', '地图', '隐藏看板娘']);
     assert.equal(w.controls[6], w.englishBtn);
+    assert.equal(w.controls[7], w.mapBtn);
+    assert.equal(w.controls[8], w.hideBtn);
     assert.equal(w.root.all().some(n => n.tagName === 'SELECT'), false);
     assert.equal(w.toolbar.inert, true);
     assert.equal(w.toolbar.getAttribute('aria-hidden'), 'true');
@@ -191,6 +193,9 @@ test('生成七个功能入口和隐藏按钮，默认收起且不占 Tab 顺序
     assert.equal(w.controls[2].tagName, 'A');
     assert.equal(w.controls[3].href, 'games/sight-reading/index.html');
     assert.equal(w.controls[4].href, 'games/24point/index.html');
+    assert.equal(w.controls[7].tagName, 'A');
+    assert.equal(w.controls[7].href, 'map/index.html');
+    assert.equal(w.controls[7].getAttribute('target'), null);
     assert.match(w.controls[4].innerHTML, />24</);
 });
 
@@ -325,7 +330,7 @@ test('按钮和原生链接不触发角色拖拽或额外换姿势，支持修�
     w.randomAction(); const pose = w.state;
     w._setMenu(true); w.talkBtn.fire('pointerdown'); w.talkBtn.fire('pointerup'); w.talkBtn.click();
     assert.equal(w.state, pose); assert.equal(w._pointer, null);
-    for (const link of w.controls.slice(2, 5)) {
+    for (const link of [...w.controls.slice(2, 5), w.mapBtn]) {
         const e = link.fire('click', { ctrlKey: true });
         assert.equal(e.defaultPrevented, undefined);
         assert.equal(w.state, pose); assert.equal(link.getAttribute('target'), null);
@@ -368,12 +373,12 @@ test('指针取消、捕获丢失及窗口失焦均不误点击，右键和第�
     }
 });
 
-test('初始工具栏位于脚下，气泡距头顶6px且不随菜单展开上移', () => {
+test('初始两行工具栏位于脚下，气泡距头顶6px且不随菜单展开上移', () => {
     for (const coarse of [false, true]) for (const width of [320, 1280]) {
         const { w } = widget({}, { width, height: 480, coarse });
         w.say('贴近角色的气泡', 3200);
         const character = rect(w.root), bubble = rect(w.bubble);
-        assert.equal(480 - character.bottom, 80);
+        assert.equal(480 - character.bottom, 128);
         assert.equal(character.top - bubble.bottom, 6);
         w._setMenu(true);
         assert.deepEqual(rect(w.root), character);
@@ -384,14 +389,14 @@ test('初始工具栏位于脚下，气泡距头顶6px且不随菜单展开上�
         assert.equal(rect(w.bridge).height, 6);
         assert.equal(rect(w.bridge).bottom, rect(w.toolbar).top);
         inside(rect(w.toolbar), width, 480);
-        assert.equal(rect(w.toolbar).height, coarse ? (width < 363 ? 62 : 54) : 40);
-        assert.equal(w.toolbar.toolbarWidth(), coarse ? 395 : 283);
+        assert.equal(rect(w.toolbar).height, coarse ? (width < 262 ? 110 : 102) : 74);
+        assert.equal(w.toolbar.toolbarWidth(), coarse ? 246 : 176);
         w._setMenu(false);
         assert.deepEqual(rect(w.bubble), bubble);
     }
 });
 
-test('超窄触屏横排宽度受视口约束，保留横向滚动区域', () => {
+test('超窄触屏两行网格宽度受视口约束，保留横向滚动区域', () => {
     const { w } = widget({}, { width: 240, height: 480, coarse: true });
     w._setMenu(true);
     assert.equal(w.toolbar.style.maxWidth, '224px');
@@ -670,15 +675,15 @@ test('两处真实页面提供正确相对链接，兼容站点子目录，24点
             const relative = track.file.split('/').map(encodeURIComponent).join('/');
             assert.equal(new URL(config.music.baseUrl + relative, prefix + file).href, prefix + 'assets/music/' + relative);
         }
-        assert.equal(config.bottom, 80);
+        assert.equal(config.bottom, 128);
         const mobile = widget(config, { width: 320, height: 480, coarse: true });
         mobile.w._setMenu(true);
         assert.equal(rect(mobile.w.toolbar).top - rect(mobile.w.root).bottom, 6);
         inside(rect(mobile.w.toolbar), 320, 480);
-        const targets = ['games/index.html', 'games/sight-reading/index.html', 'games/24point/index.html'];
+        const targets = ['games/index.html', 'games/sight-reading/index.html', 'games/24point/index.html', 'map/index.html'];
         for (const prefix of ['https://example.test/', 'https://example.test/project/', 'file:///F:/site/']) {
-            h.w.controls.slice(2, 5).forEach((link, i) => {
-                assert.equal(new URL(link.href, prefix + file).href, prefix + targets[i]);
+            [2, 3, 4, 7].forEach((controlIndex, i) => {
+                assert.equal(new URL(h.w.controls[controlIndex].href, prefix + file).href, prefix + targets[i]);
             });
         }
     }
@@ -765,8 +770,9 @@ test('样式约束：不依赖纯hover，不硬编码配色，保留触屏尺寸
     assert.match(css, /width: 30px;[\s\S]*height: 30px;/);
     assert.match(css, /width: 18px; height: 18px;/);
     assert.match(css, /width: 44px; height: 44px;/);
-    assert.match(css, /\.ym-toolbar-list\s*\{[^}]*flex-direction: row;[^}]*gap: 4px;[^}]*padding: 4px;[^}]*overflow: auto;/);
-    assert.match(css, /\.ym-divider\s*\{[^}]*border-left:/);
+    assert.match(css, /\.ym-toolbar-list\s*\{[^}]*display: grid;[^}]*grid-template-columns: repeat\(5, 30px\);[^}]*gap: 4px;[^}]*padding: 4px;[^}]*overflow: auto;/);
+    assert.match(css, /grid-template-columns: repeat\(5, 44px\)/);
+    assert.match(css, /\.ym-divider\s*\{\s*display: none;\s*\}/);
     assert.match(css, /prefers-reduced-motion/);
     assert.match(css, /\.ym-english-open \.ym-english-pop/);
 });

@@ -1,0 +1,867 @@
+0 verbose cli C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VisualStudio\NodeJs\node.exe C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VisualStudio\NodeJs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.5.2
+2 info using node@v20.13.1
+3 timing npm:load:whichnode Completed in 1ms
+4 timing config:load:defaults Completed in 0ms
+5 timing config:load:file:C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VisualStudio\NodeJs\node_modules\npm\npmrc Completed in 0ms
+6 timing config:load:builtin Completed in 0ms
+7 timing config:load:cli Completed in 1ms
+8 timing config:load:env Completed in 1ms
+9 timing config:load:file:F:\GitHub\H874589148.github.io\map\zelda\.npmrc Completed in 0ms
+10 timing config:load:project Completed in 0ms
+11 timing config:load:file:C:\Users\Hawkeye\.npmrc Completed in 1ms
+12 timing config:load:user Completed in 1ms
+13 timing config:load:file:F:\GitHub\H874589148.github.io\map\zelda\etc\npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 1ms
+16 timing config:load Completed in 5ms
+17 timing npm:load:configload Completed in 6ms
+18 timing config:load:flatten Completed in 1ms
+19 timing npm:load:mkdirpcache Completed in 0ms
+20 timing npm:load:mkdirplogs Completed in 0ms
+21 verbose title npm ci
+22 verbose argv "ci" "--prefix" "F:\\GitHub\\H874589148.github.io\\map\\zelda" "--cache" "F:\\GitHub\\H874589148.github.io\\_tmp\\npm-cache" "--no-audit" "--no-fund"
+23 timing npm:load:setTitle Completed in 0ms
+24 timing npm:load:display Completed in 0ms
+25 verbose logfile logs-max:10 dir:F:\GitHub\H874589148.github.io\_tmp\npm-cache\_logs\2026-12-16T15_42_21_533Z-
+26 verbose logfile F:\GitHub\H874589148.github.io\_tmp\npm-cache\_logs\2026-12-16T15_42_21_533Z-debug-0.log
+27 timing npm:load:logFile Completed in 3ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 26ms
+31 timing arborist:ctor Completed in 0ms
+32 silly logfile done cleaning log files
+33 timing idealTree:init Completed in 22ms
+34 timing idealTree:userRequests Completed in 0ms
+35 silly idealTree buildDeps
+36 timing idealTree:#root Completed in 0ms
+37 timing idealTree:buildDeps Completed in 1ms
+38 timing idealTree:fixDepFlags Completed in 0ms
+39 warn EBADENGINE Unsupported engine {
+39 warn EBADENGINE   package: '@asamuzakjp/css-color@5.1.11',
+39 warn EBADENGINE   required: { node: '^20.19.0 || ^22.12.0 || >=24.0.0' },
+39 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+39 warn EBADENGINE }
+40 warn EBADENGINE Unsupported engine {
+40 warn EBADENGINE   package: '@asamuzakjp/dom-selector@7.1.1',
+40 warn EBADENGINE   required: { node: '^20.19.0 || ^22.12.0 || >=24.0.0' },
+40 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+40 warn EBADENGINE }
+41 warn EBADENGINE Unsupported engine {
+41 warn EBADENGINE   package: '@asamuzakjp/generational-cache@1.0.1',
+41 warn EBADENGINE   required: { node: '^20.19.0 || ^22.12.0 || >=24.0.0' },
+41 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+41 warn EBADENGINE }
+42 warn EBADENGINE Unsupported engine {
+42 warn EBADENGINE   package: '@csstools/color-helpers@6.1.3',
+42 warn EBADENGINE   required: { node: '>=20.19.0' },
+42 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+42 warn EBADENGINE }
+43 warn EBADENGINE Unsupported engine {
+43 warn EBADENGINE   package: '@csstools/css-calc@3.4.4',
+43 warn EBADENGINE   required: { node: '>=20.19.0' },
+43 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+43 warn EBADENGINE }
+44 warn EBADENGINE Unsupported engine {
+44 warn EBADENGINE   package: '@csstools/css-color-parser@4.2.8',
+44 warn EBADENGINE   required: { node: '>=20.19.0' },
+44 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+44 warn EBADENGINE }
+45 warn EBADENGINE Unsupported engine {
+45 warn EBADENGINE   package: '@csstools/css-parser-algorithms@4.0.3',
+45 warn EBADENGINE   required: { node: '>=20.19.0' },
+45 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+45 warn EBADENGINE }
+46 warn EBADENGINE Unsupported engine {
+46 warn EBADENGINE   package: '@csstools/css-tokenizer@4.0.3',
+46 warn EBADENGINE   required: { node: '>=20.19.0' },
+46 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+46 warn EBADENGINE }
+47 warn EBADENGINE Unsupported engine {
+47 warn EBADENGINE   package: '@exodus/bytes@1.16.0',
+47 warn EBADENGINE   required: { node: '^20.19.0 || ^22.12.0 || >=24.0.0' },
+47 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+47 warn EBADENGINE }
+48 warn EBADENGINE Unsupported engine {
+48 warn EBADENGINE   package: 'data-urls@7.0.0',
+48 warn EBADENGINE   required: { node: '^20.19.0 || ^22.12.0 || >=24.0.0' },
+48 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+48 warn EBADENGINE }
+49 warn EBADENGINE Unsupported engine {
+49 warn EBADENGINE   package: 'html-encoding-sniffer@6.0.0',
+49 warn EBADENGINE   required: { node: '^20.19.0 || ^22.12.0 || >=24.0.0' },
+49 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+49 warn EBADENGINE }
+50 warn EBADENGINE Unsupported engine {
+50 warn EBADENGINE   package: 'jsdom@29.1.1',
+50 warn EBADENGINE   required: { node: '^20.19.0 || ^22.13.0 || >=24.0.0' },
+50 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+50 warn EBADENGINE }
+51 warn EBADENGINE Unsupported engine {
+51 warn EBADENGINE   package: 'entities@9.0.0',
+51 warn EBADENGINE   required: { node: '>=20.19.0' },
+51 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+51 warn EBADENGINE }
+52 warn EBADENGINE Unsupported engine {
+52 warn EBADENGINE   package: 'undici@7.30.5',
+52 warn EBADENGINE   required: { node: '>=20.18.1' },
+52 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+52 warn EBADENGINE }
+53 warn EBADENGINE Unsupported engine {
+53 warn EBADENGINE   package: 'vitest@5.1.2',
+53 warn EBADENGINE   required: { node: '^22.12.0 || ^24.0.0 || >=26.0.0' },
+53 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+53 warn EBADENGINE }
+54 warn EBADENGINE Unsupported engine {
+54 warn EBADENGINE   package: 'whatwg-url@16.0.1',
+54 warn EBADENGINE   required: { node: '^20.19.0 || ^22.12.0 || >=24.0.0' },
+54 warn EBADENGINE   current: { node: 'v20.13.1', npm: '10.5.2' }
+54 warn EBADENGINE }
+55 timing idealTree Completed in 44ms
+56 timing npm-ci:rm Completed in 4ms
+57 timing reify:loadTrees Completed in 2ms
+58 timing reify:diffTrees Completed in 3ms
+59 silly reify moves {}
+60 timing reify:retireShallow Completed in 0ms
+61 timing reify:createSparse Completed in 18ms
+62 timing reify:loadBundles Completed in 0ms
+63 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\fsevents
+64 silly reify mark deleted [
+64 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\fsevents'
+64 silly reify ]
+65 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-win32-ia32-msvc
+66 silly reify mark deleted [
+66 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+66 silly reify ]
+67 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-win32-arm64-msvc
+68 silly reify mark deleted [
+68 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+68 silly reify ]
+69 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-openharmony-arm64
+70 silly reify mark deleted [
+70 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-openharmony-arm64'
+70 silly reify ]
+71 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-openbsd-x64
+72 silly reify mark deleted [
+72 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-openbsd-x64'
+72 silly reify ]
+73 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-x64-musl
+74 silly reify mark deleted [
+74 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-x64-musl'
+74 silly reify ]
+75 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-x64-gnu
+76 silly reify mark deleted [
+76 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+76 silly reify ]
+77 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-s390x-gnu
+78 silly reify mark deleted [
+78 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+78 silly reify ]
+79 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-riscv64-musl
+80 silly reify mark deleted [
+80 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+80 silly reify ]
+81 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-riscv64-gnu
+82 silly reify mark deleted [
+82 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+82 silly reify ]
+83 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-ppc64-musl
+84 silly reify mark deleted [
+84 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+84 silly reify ]
+85 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-ppc64-gnu
+86 silly reify mark deleted [
+86 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+86 silly reify ]
+87 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-loong64-musl
+88 silly reify mark deleted [
+88 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+88 silly reify ]
+89 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-loong64-gnu
+90 silly reify mark deleted [
+90 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+90 silly reify ]
+91 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-arm64-musl
+92 silly reify mark deleted [
+92 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+92 silly reify ]
+93 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-arm64-gnu
+94 silly reify mark deleted [
+94 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+94 silly reify ]
+95 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-arm-musleabihf
+96 silly reify mark deleted [
+96 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+96 silly reify ]
+97 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-linux-arm-gnueabihf
+98 silly reify mark deleted [
+98 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+98 silly reify ]
+99 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-freebsd-x64
+100 silly reify mark deleted [
+100 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-freebsd-x64'
+100 silly reify ]
+101 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-freebsd-arm64
+102 silly reify mark deleted [
+102 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-freebsd-arm64'
+102 silly reify ]
+103 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-darwin-x64
+104 silly reify mark deleted [
+104 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-darwin-x64'
+104 silly reify ]
+105 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-darwin-arm64
+106 silly reify mark deleted [
+106 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-darwin-arm64'
+106 silly reify ]
+107 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-android-x64
+108 silly reify mark deleted [
+108 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-android-x64'
+108 silly reify ]
+109 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-android-arm64
+110 silly reify mark deleted [
+110 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-android-arm64'
+110 silly reify ]
+111 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@rollup\rollup-android-arm-eabi
+112 silly reify mark deleted [
+112 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@rollup\\rollup-android-arm-eabi'
+112 silly reify ]
+113 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-win32-ia32
+114 silly reify mark deleted [
+114 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-win32-ia32'
+114 silly reify ]
+115 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-win32-arm64
+116 silly reify mark deleted [
+116 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-win32-arm64'
+116 silly reify ]
+117 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-webcontainers-wasm32
+118 silly reify mark deleted [
+118 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-webcontainers-wasm32'
+118 silly reify ]
+119 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-linuxmusl-x64
+120 silly reify mark deleted [
+120 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-linuxmusl-x64'
+120 silly reify ]
+121 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-linuxmusl-arm64
+122 silly reify mark deleted [
+122 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-linuxmusl-arm64'
+122 silly reify ]
+123 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-linux-x64
+124 silly reify mark deleted [
+124 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-linux-x64'
+124 silly reify ]
+125 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-linux-s390x
+126 silly reify mark deleted [
+126 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-linux-s390x'
+126 silly reify ]
+127 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-linux-riscv64
+128 silly reify mark deleted [
+128 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-linux-riscv64'
+128 silly reify ]
+129 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-linux-ppc64
+130 silly reify mark deleted [
+130 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-linux-ppc64'
+130 silly reify ]
+131 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-linux-arm64
+132 silly reify mark deleted [
+132 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-linux-arm64'
+132 silly reify ]
+133 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-linux-arm
+134 silly reify mark deleted [
+134 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-linux-arm'
+134 silly reify ]
+135 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-libvips-linuxmusl-x64
+136 silly reify mark deleted [
+136 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-libvips-linuxmusl-x64'
+136 silly reify ]
+137 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-libvips-linuxmusl-arm64
+138 silly reify mark deleted [
+138 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64'
+138 silly reify ]
+139 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-libvips-linux-x64
+140 silly reify mark deleted [
+140 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-libvips-linux-x64'
+140 silly reify ]
+141 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-libvips-linux-s390x
+142 silly reify mark deleted [
+142 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-libvips-linux-s390x'
+142 silly reify ]
+143 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-libvips-linux-riscv64
+144 silly reify mark deleted [
+144 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-libvips-linux-riscv64'
+144 silly reify ]
+145 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-libvips-linux-ppc64
+146 silly reify mark deleted [
+146 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-libvips-linux-ppc64'
+146 silly reify ]
+147 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-libvips-linux-arm64
+148 silly reify mark deleted [
+148 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-libvips-linux-arm64'
+148 silly reify ]
+149 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-libvips-linux-arm
+150 silly reify mark deleted [
+150 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-libvips-linux-arm'
+150 silly reify ]
+151 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-libvips-darwin-x64
+152 silly reify mark deleted [
+152 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-libvips-darwin-x64'
+152 silly reify ]
+153 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-libvips-darwin-arm64
+154 silly reify mark deleted [
+154 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-libvips-darwin-arm64'
+154 silly reify ]
+155 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-freebsd-wasm32
+156 silly reify mark deleted [
+156 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-freebsd-wasm32'
+156 silly reify ]
+157 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-darwin-x64
+158 silly reify mark deleted [
+158 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-darwin-x64'
+158 silly reify ]
+159 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@img\sharp-darwin-arm64
+160 silly reify mark deleted [
+160 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@img\\sharp-darwin-arm64'
+160 silly reify ]
+161 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\win32-ia32
+162 silly reify mark deleted [
+162 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\win32-ia32'
+162 silly reify ]
+163 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\win32-arm64
+164 silly reify mark deleted [
+164 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\win32-arm64'
+164 silly reify ]
+165 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\sunos-x64
+166 silly reify mark deleted [
+166 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\sunos-x64'
+166 silly reify ]
+167 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\openharmony-arm64
+168 silly reify mark deleted [
+168 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\openharmony-arm64'
+168 silly reify ]
+169 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\openbsd-x64
+170 silly reify mark deleted [
+170 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\openbsd-x64'
+170 silly reify ]
+171 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\openbsd-arm64
+172 silly reify mark deleted [
+172 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\openbsd-arm64'
+172 silly reify ]
+173 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\netbsd-x64
+174 silly reify mark deleted [
+174 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\netbsd-x64'
+174 silly reify ]
+175 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\netbsd-arm64
+176 silly reify mark deleted [
+176 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\netbsd-arm64'
+176 silly reify ]
+177 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\linux-x64
+178 silly reify mark deleted [
+178 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\linux-x64'
+178 silly reify ]
+179 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\linux-s390x
+180 silly reify mark deleted [
+180 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\linux-s390x'
+180 silly reify ]
+181 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\linux-riscv64
+182 silly reify mark deleted [
+182 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\linux-riscv64'
+182 silly reify ]
+183 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\linux-ppc64
+184 silly reify mark deleted [
+184 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\linux-ppc64'
+184 silly reify ]
+185 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\linux-mips64el
+186 silly reify mark deleted [
+186 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\linux-mips64el'
+186 silly reify ]
+187 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\linux-loong64
+188 silly reify mark deleted [
+188 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\linux-loong64'
+188 silly reify ]
+189 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\linux-ia32
+190 silly reify mark deleted [
+190 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\linux-ia32'
+190 silly reify ]
+191 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\linux-arm64
+192 silly reify mark deleted [
+192 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\linux-arm64'
+192 silly reify ]
+193 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\linux-arm
+194 silly reify mark deleted [
+194 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\linux-arm'
+194 silly reify ]
+195 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\freebsd-x64
+196 silly reify mark deleted [
+196 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\freebsd-x64'
+196 silly reify ]
+197 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\freebsd-arm64
+198 silly reify mark deleted [
+198 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\freebsd-arm64'
+198 silly reify ]
+199 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\darwin-x64
+200 silly reify mark deleted [
+200 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\darwin-x64'
+200 silly reify ]
+201 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\darwin-arm64
+202 silly reify mark deleted [
+202 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\darwin-arm64'
+202 silly reify ]
+203 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\android-x64
+204 silly reify mark deleted [
+204 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\android-x64'
+204 silly reify ]
+205 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\android-arm64
+206 silly reify mark deleted [
+206 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\android-arm64'
+206 silly reify ]
+207 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\android-arm
+208 silly reify mark deleted [
+208 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\android-arm'
+208 silly reify ]
+209 verbose reify failed optional dependency F:\GitHub\H874589148.github.io\map\zelda\node_modules\@esbuild\aix-ppc64
+210 silly reify mark deleted [
+210 silly reify   'F:\\GitHub\\H874589148.github.io\\map\\zelda\\node_modules\\@esbuild\\aix-ppc64'
+210 silly reify ]
+211 timing reifyNode:node_modules/fsevents Completed in 19ms
+212 timing reifyNode:node_modules/@rollup/rollup-win32-ia32-msvc Completed in 18ms
+213 timing reifyNode:node_modules/@rollup/rollup-win32-arm64-msvc Completed in 18ms
+214 timing reifyNode:node_modules/@rollup/rollup-openharmony-arm64 Completed in 18ms
+215 timing reifyNode:node_modules/@rollup/rollup-openbsd-x64 Completed in 18ms
+216 timing reifyNode:node_modules/@rollup/rollup-linux-x64-musl Completed in 18ms
+217 timing reifyNode:node_modules/@rollup/rollup-linux-x64-gnu Completed in 18ms
+218 timing reifyNode:node_modules/@rollup/rollup-linux-s390x-gnu Completed in 18ms
+219 timing reifyNode:node_modules/@rollup/rollup-linux-riscv64-musl Completed in 18ms
+220 timing reifyNode:node_modules/@rollup/rollup-linux-riscv64-gnu Completed in 18ms
+221 timing reifyNode:node_modules/@rollup/rollup-linux-ppc64-musl Completed in 18ms
+222 timing reifyNode:node_modules/@rollup/rollup-linux-ppc64-gnu Completed in 18ms
+223 timing reifyNode:node_modules/@rollup/rollup-linux-loong64-musl Completed in 18ms
+224 timing reifyNode:node_modules/@rollup/rollup-linux-loong64-gnu Completed in 18ms
+225 timing reifyNode:node_modules/@rollup/rollup-linux-arm64-musl Completed in 18ms
+226 timing reifyNode:node_modules/@rollup/rollup-linux-arm64-gnu Completed in 18ms
+227 timing reifyNode:node_modules/@rollup/rollup-linux-arm-musleabihf Completed in 18ms
+228 timing reifyNode:node_modules/@rollup/rollup-linux-arm-gnueabihf Completed in 18ms
+229 timing reifyNode:node_modules/@rollup/rollup-freebsd-x64 Completed in 18ms
+230 timing reifyNode:node_modules/@rollup/rollup-freebsd-arm64 Completed in 18ms
+231 timing reifyNode:node_modules/@rollup/rollup-darwin-x64 Completed in 18ms
+232 timing reifyNode:node_modules/@rollup/rollup-darwin-arm64 Completed in 18ms
+233 timing reifyNode:node_modules/@rollup/rollup-android-x64 Completed in 18ms
+234 timing reifyNode:node_modules/@rollup/rollup-android-arm64 Completed in 18ms
+235 timing reifyNode:node_modules/@rollup/rollup-android-arm-eabi Completed in 18ms
+236 timing reifyNode:node_modules/@img/sharp-win32-ia32 Completed in 18ms
+237 timing reifyNode:node_modules/@img/sharp-win32-arm64 Completed in 18ms
+238 timing reifyNode:node_modules/@img/sharp-webcontainers-wasm32 Completed in 18ms
+239 timing reifyNode:node_modules/@img/sharp-linuxmusl-x64 Completed in 18ms
+240 timing reifyNode:node_modules/@img/sharp-linuxmusl-arm64 Completed in 18ms
+241 timing reifyNode:node_modules/@img/sharp-linux-x64 Completed in 18ms
+242 timing reifyNode:node_modules/@img/sharp-linux-s390x Completed in 19ms
+243 timing reifyNode:node_modules/@img/sharp-linux-riscv64 Completed in 19ms
+244 timing reifyNode:node_modules/@img/sharp-linux-ppc64 Completed in 19ms
+245 timing reifyNode:node_modules/@img/sharp-linux-arm64 Completed in 19ms
+246 timing reifyNode:node_modules/@img/sharp-linux-arm Completed in 19ms
+247 timing reifyNode:node_modules/@img/sharp-libvips-linuxmusl-x64 Completed in 19ms
+248 timing reifyNode:node_modules/@img/sharp-libvips-linuxmusl-arm64 Completed in 19ms
+249 timing reifyNode:node_modules/@img/sharp-libvips-linux-x64 Completed in 19ms
+250 timing reifyNode:node_modules/@img/sharp-libvips-linux-s390x Completed in 19ms
+251 timing reifyNode:node_modules/@img/sharp-libvips-linux-riscv64 Completed in 19ms
+252 timing reifyNode:node_modules/@img/sharp-libvips-linux-ppc64 Completed in 19ms
+253 timing reifyNode:node_modules/@img/sharp-libvips-linux-arm64 Completed in 19ms
+254 timing reifyNode:node_modules/@img/sharp-libvips-linux-arm Completed in 19ms
+255 timing reifyNode:node_modules/@img/sharp-libvips-darwin-x64 Completed in 19ms
+256 timing reifyNode:node_modules/@img/sharp-libvips-darwin-arm64 Completed in 19ms
+257 timing reifyNode:node_modules/@img/sharp-freebsd-wasm32 Completed in 18ms
+258 timing reifyNode:node_modules/@img/sharp-darwin-x64 Completed in 18ms
+259 timing reifyNode:node_modules/@img/sharp-darwin-arm64 Completed in 18ms
+260 timing reifyNode:node_modules/@esbuild/win32-ia32 Completed in 18ms
+261 timing reifyNode:node_modules/@esbuild/win32-arm64 Completed in 18ms
+262 timing reifyNode:node_modules/@esbuild/sunos-x64 Completed in 18ms
+263 timing reifyNode:node_modules/@esbuild/openharmony-arm64 Completed in 18ms
+264 timing reifyNode:node_modules/@esbuild/openbsd-x64 Completed in 18ms
+265 timing reifyNode:node_modules/@esbuild/openbsd-arm64 Completed in 18ms
+266 timing reifyNode:node_modules/@esbuild/netbsd-x64 Completed in 18ms
+267 timing reifyNode:node_modules/@esbuild/netbsd-arm64 Completed in 18ms
+268 timing reifyNode:node_modules/@esbuild/linux-x64 Completed in 18ms
+269 timing reifyNode:node_modules/@esbuild/linux-s390x Completed in 18ms
+270 timing reifyNode:node_modules/@esbuild/linux-riscv64 Completed in 18ms
+271 timing reifyNode:node_modules/@esbuild/linux-ppc64 Completed in 18ms
+272 timing reifyNode:node_modules/@esbuild/linux-mips64el Completed in 18ms
+273 timing reifyNode:node_modules/@esbuild/linux-loong64 Completed in 18ms
+274 timing reifyNode:node_modules/@esbuild/linux-ia32 Completed in 18ms
+275 timing reifyNode:node_modules/@esbuild/linux-arm64 Completed in 18ms
+276 timing reifyNode:node_modules/@esbuild/linux-arm Completed in 18ms
+277 timing reifyNode:node_modules/@esbuild/freebsd-x64 Completed in 18ms
+278 timing reifyNode:node_modules/@esbuild/freebsd-arm64 Completed in 18ms
+279 timing reifyNode:node_modules/@esbuild/darwin-x64 Completed in 18ms
+280 timing reifyNode:node_modules/@esbuild/darwin-arm64 Completed in 18ms
+281 timing reifyNode:node_modules/@esbuild/android-x64 Completed in 18ms
+282 timing reifyNode:node_modules/@esbuild/android-arm64 Completed in 18ms
+283 timing reifyNode:node_modules/@esbuild/android-arm Completed in 18ms
+284 timing reifyNode:node_modules/@esbuild/aix-ppc64 Completed in 18ms
+285 timing reifyNode:node_modules/require-from-string Completed in 689ms
+286 timing reifyNode:node_modules/is-potential-custom-element-name Completed in 694ms
+287 timing reifyNode:node_modules/@types/geojson Completed in 696ms
+288 timing reifyNode:node_modules/@types/deep-eql Completed in 696ms
+289 timing reifyNode:node_modules/xml-name-validator Completed in 702ms
+290 timing reifyNode:node_modules/webidl-conversions Completed in 703ms
+291 timing reifyNode:node_modules/html-encoding-sniffer Completed in 707ms
+292 timing reifyNode:node_modules/quickselect Completed in 741ms
+293 timing reifyNode:node_modules/assertion-error Completed in 745ms
+294 timing reifyNode:node_modules/data-urls Completed in 769ms
+295 timing reifyNode:node_modules/@types/estree Completed in 768ms
+296 timing reifyNode:node_modules/@asamuzakjp/nwsapi Completed in 774ms
+297 timing reifyNode:node_modules/std-env Completed in 779ms
+298 timing reifyNode:node_modules/tinyexec Completed in 779ms
+299 timing reifyNode:node_modules/punycode Completed in 781ms
+300 timing reifyNode:node_modules/@types/leaflet Completed in 803ms
+301 timing reifyNode:node_modules/@asamuzakjp/generational-cache Completed in 802ms
+302 timing reifyNode:node_modules/@babel/helper-string-parser Completed in 804ms
+303 timing reifyNode:node_modules/@vue/compiler-ssr Completed in 821ms
+304 timing reifyNode:node_modules/vue-tsc Completed in 824ms
+305 timing reifyNode:node_modules/@types/chai Completed in 838ms
+306 timing reifyNode:node_modules/w3c-xmlserializer Completed in 843ms
+307 timing reifyNode:node_modules/tinybench Completed in 851ms
+308 timing reifyNode:node_modules/rbush Completed in 868ms
+309 timing reifyNode:node_modules/@vitest/spy Completed in 872ms
+310 timing reifyNode:node_modules/@csstools/css-tokenizer Completed in 876ms
+311 timing reifyNode:node_modules/@csstools/css-parser-algorithms Completed in 877ms
+312 timing reifyNode:node_modules/@img/colour Completed in 877ms
+313 timing reifyNode:node_modules/picocolors Completed in 881ms
+314 timing reifyNode:node_modules/why-is-node-running Completed in 882ms
+315 timing reifyNode:node_modules/saxes Completed in 888ms
+316 timing reifyNode:node_modules/@csstools/color-helpers Completed in 887ms
+317 timing reifyNode:node_modules/@csstools/css-calc Completed in 888ms
+318 timing reifyNode:node_modules/vitest/node_modules/magic-string Completed in 900ms
+319 timing reifyNode:node_modules/@csstools/css-color-parser Completed in 904ms
+320 timing reifyNode:node_modules/tinyglobby Completed in 907ms
+321 timing reifyNode:node_modules/@csstools/css-syntax-patches-for-csstree Completed in 916ms
+322 timing reifyNode:node_modules/symbol-tree Completed in 945ms
+323 timing reifyNode:node_modules/fdir Completed in 947ms
+324 timing reifyNode:node_modules/detect-libc Completed in 965ms
+325 timing reifyNode:node_modules/@jridgewell/resolve-uri Completed in 990ms
+326 timing reifyNode:node_modules/chai Completed in 1004ms
+327 timing reifyNode:node_modules/esbuild Completed in 1011ms
+328 timing reifyNode:node_modules/@vue/shared Completed in 1028ms
+329 timing reifyNode:node_modules/@babel/helper-validator-identifier Completed in 1027ms
+330 timing reifyNode:node_modules/decimal.js Completed in 1050ms
+331 timing reifyNode:node_modules/alien-signals Completed in 1052ms
+332 timing reifyNode:node_modules/tr46 Completed in 1054ms
+333 timing reifyNode:node_modules/whatwg-mimetype Completed in 1066ms
+334 timing reifyNode:node_modules/@playwright/test Completed in 1074ms
+335 timing reifyNode:node_modules/@vitejs/plugin-vue Completed in 1074ms
+336 timing reifyNode:node_modules/obug Completed in 1085ms
+337 timing reifyNode:node_modules/@volar/source-map Completed in 1086ms
+338 timing reifyNode:node_modules/estree-walker Completed in 1096ms
+339 timing reifyNode:node_modules/picomatch Completed in 1097ms
+340 timing reifyNode:node_modules/vscode-languageserver-textdocument Completed in 1098ms
+341 timing reifyNode:node_modules/@volar/language-core Completed in 1129ms
+342 timing reifyNode:node_modules/tslib Completed in 1331ms
+343 timing reifyNode:node_modules/es-module-lexer Completed in 1337ms
+344 timing reifyNode:node_modules/expect-type Completed in 1396ms
+345 timing reifyNode:node_modules/@vue/server-renderer Completed in 1415ms
+346 timing reifyNode:node_modules/vscode-languageserver-types Completed in 1431ms
+347 timing reifyNode:node_modules/@vue/reactivity Completed in 1435ms
+348 timing reifyNode:node_modules/@vue/compiler-core Completed in 1446ms
+349 timing reifyNode:node_modules/pinia Completed in 1448ms
+350 timing reifyNode:node_modules/magic-string Completed in 1458ms
+351 timing reifyNode:node_modules/whatwg-url Completed in 1460ms
+352 timing reifyNode:node_modules/@vue/compiler-sfc/node_modules/estree-walker Completed in 1474ms
+353 timing reifyNode:node_modules/@vue/compiler-core/node_modules/estree-walker Completed in 1474ms
+354 timing reifyNode:node_modules/path-browserify Completed in 1497ms
+355 timing reifyNode:node_modules/@asamuzakjp/dom-selector Completed in 1495ms
+356 timing reifyNode:node_modules/xmlchars Completed in 1518ms
+357 timing reifyNode:node_modules/source-map-js Completed in 1525ms
+358 timing reifyNode:node_modules/vscode-uri Completed in 1543ms
+359 timing reifyNode:node_modules/tough-cookie Completed in 1568ms
+360 timing reifyNode:node_modules/vue-demi Completed in 1590ms
+361 timing reifyNode:node_modules/bidi-js Completed in 1592ms
+362 timing reifyNode:node_modules/@vue/runtime-core Completed in 1593ms
+363 timing reifyNode:node_modules/@vue/compiler-dom Completed in 1607ms
+364 timing reifyNode:node_modules/@emnapi/runtime Completed in 1648ms
+365 timing reifyNode:node_modules/csstype Completed in 1654ms
+366 timing reifyNode:node_modules/fuse.js Completed in 1697ms
+367 timing reifyNode:node_modules/nanoid Completed in 1716ms
+368 timing reifyNode:node_modules/muggle-string Completed in 1808ms
+369 timing reifyNode:node_modules/@bramus/specificity Completed in 1817ms
+370 timing reifyNode:node_modules/vitest/node_modules/@vitest/mocker Completed in 2858ms
+371 timing reifyNode:node_modules/@jridgewell/sourcemap-codec Completed in 2856ms
+372 timing reifyNode:node_modules/@vue/runtime-dom Completed in 2862ms
+373 timing reifyNode:node_modules/vue-router Completed in 2870ms
+374 timing reifyNode:node_modules/@rollup/rollup-win32-x64-gnu Completed in 2888ms
+375 timing reifyNode:node_modules/mdn-data Completed in 2903ms
+376 timing reifyNode:node_modules/@babel/parser Completed in 2916ms
+377 timing reifyNode:node_modules/undici-types Completed in 2947ms
+378 timing reifyNode:node_modules/parse5 Completed in 2954ms
+379 timing reifyNode:node_modules/@vue/devtools-api Completed in 2971ms
+380 timing reifyNode:node_modules/@vue/compiler-sfc Completed in 3006ms
+381 timing reifyNode:node_modules/@rollup/rollup-win32-x64-msvc Completed in 3007ms
+382 timing reifyNode:node_modules/@volar/typescript Completed in 3062ms
+383 timing reifyNode:node_modules/vscode-jsonrpc Completed in 3065ms
+384 timing reifyNode:node_modules/parse5/node_modules/entities Completed in 3064ms
+385 timing reifyNode:node_modules/@jridgewell/trace-mapping Completed in 3097ms
+386 timing reifyNode:node_modules/semver Completed in 3107ms
+387 timing reifyNode:node_modules/postcss Completed in 3158ms
+388 timing reifyNode:node_modules/sharp Completed in 3248ms
+389 timing reifyNode:node_modules/@asamuzakjp/css-color Completed in 3271ms
+390 timing reifyNode:node_modules/vscode-languageserver-protocol Completed in 3333ms
+391 timing reifyNode:node_modules/rollup Completed in 3347ms
+392 timing reifyNode:node_modules/vue Completed in 3350ms
+393 timing reifyNode:node_modules/vite Completed in 3365ms
+394 timing reifyNode:node_modules/@exodus/bytes Completed in 3408ms
+395 timing reifyNode:node_modules/tldts Completed in 3413ms
+396 timing reifyNode:node_modules/@volar/language-service Completed in 3447ms
+397 timing reifyNode:node_modules/tldts-core Completed in 3586ms
+398 timing reifyNode:node_modules/entities Completed in 3849ms
+399 timing reifyNode:node_modules/@types/node Completed in 3868ms
+400 timing reifyNode:node_modules/@img/sharp-wasm32 Completed in 3888ms
+401 timing reifyNode:node_modules/@esbuild/win32-x64 Completed in 4040ms
+402 timing reifyNode:node_modules/playwright Completed in 4045ms
+403 timing reifyNode:node_modules/vitest Completed in 4103ms
+404 timing reifyNode:node_modules/@vue/language-core Completed in 4135ms
+405 timing reifyNode:node_modules/leaflet Completed in 4231ms
+406 timing reifyNode:node_modules/lru-cache Completed in 4302ms
+407 timing reifyNode:node_modules/@babel/types Completed in 4487ms
+408 timing reifyNode:node_modules/@img/sharp-win32-x64 Completed in 5465ms
+409 timing reifyNode:node_modules/undici Completed in 5550ms
+410 timing reifyNode:node_modules/css-tree Completed in 6415ms
+411 timing reifyNode:node_modules/playwright-core Completed in 6437ms
+412 timing reifyNode:node_modules/typescript Completed in 6631ms
+413 timing reifyNode:node_modules/jsdom Completed in 6927ms
+414 timing reifyNode:node_modules/zod Completed in 7042ms
+415 timing reify:unpack Completed in 7042ms
+416 timing reify:unretire Completed in 0ms
+417 timing build:queue Completed in 5ms
+418 timing build:link:node_modules/playwright Completed in 1ms
+419 timing build:link:node_modules/@playwright/test Completed in 16ms
+420 timing build:link:node_modules/@bramus/specificity Completed in 16ms
+421 timing build:link:node_modules/tldts Completed in 15ms
+422 timing build:link:node_modules/@babel/parser Completed in 16ms
+423 timing build:link:node_modules/esbuild Completed in 16ms
+424 timing build:link:node_modules/nanoid Completed in 16ms
+425 timing build:link:node_modules/playwright-core Completed in 16ms
+426 timing build:link:node_modules/rollup Completed in 15ms
+427 timing build:link:node_modules/vite Completed in 15ms
+428 timing build:link:node_modules/vitest Completed in 15ms
+429 timing build:link:node_modules/semver Completed in 15ms
+430 timing build:link:node_modules/typescript Completed in 15ms
+431 timing build:link:node_modules/vue-demi Completed in 15ms
+432 timing build:link:node_modules/vue-tsc Completed in 16ms
+433 timing build:link:node_modules/why-is-node-running Completed in 16ms
+434 timing build:link Completed in 17ms
+435 info run esbuild@0.25.12 postinstall node_modules/esbuild node install.js
+436 info run vue-demi@0.14.10 postinstall node_modules/vue-demi node -e "try{require('./scripts/postinstall.js')}catch(e){}"
+437 info run vue-demi@0.14.10 postinstall { code: 0, signal: null }
+438 timing build:run:postinstall:node_modules/vue-demi Completed in 108ms
+439 info run esbuild@0.25.12 postinstall { code: 0, signal: null }
+440 timing build:run:postinstall:node_modules/esbuild Completed in 293ms
+441 timing build:run:postinstall Completed in 293ms
+442 timing build:deps Completed in 315ms
+443 timing build Completed in 315ms
+444 timing reify:build Completed in 316ms
+445 timing reify:trash Completed in 5ms
+446 timing reify Completed in 7402ms
+447 silly ADD node_modules/zod
+448 silly ADD node_modules/xmlchars
+449 silly ADD node_modules/xml-name-validator
+450 silly ADD node_modules/why-is-node-running
+451 silly ADD node_modules/whatwg-url
+452 silly ADD node_modules/whatwg-mimetype
+453 silly ADD node_modules/webidl-conversions
+454 silly ADD node_modules/w3c-xmlserializer
+455 silly ADD node_modules/vue-tsc
+456 silly ADD node_modules/vue-router
+457 silly ADD node_modules/vue-demi
+458 silly ADD node_modules/vue
+459 silly ADD node_modules/vscode-uri
+460 silly ADD node_modules/vscode-languageserver-types
+461 silly ADD node_modules/vscode-languageserver-textdocument
+462 silly ADD node_modules/vscode-languageserver-protocol
+463 silly ADD node_modules/vscode-jsonrpc
+464 silly ADD node_modules/vitest
+465 silly ADD node_modules/vitest/node_modules/magic-string
+466 silly ADD node_modules/vitest/node_modules/@vitest/mocker
+467 silly ADD node_modules/vite
+468 silly ADD node_modules/undici-types
+469 silly ADD node_modules/undici
+470 silly ADD node_modules/typescript
+471 silly ADD node_modules/tslib
+472 silly ADD node_modules/tr46
+473 silly ADD node_modules/tough-cookie
+474 silly ADD node_modules/tldts-core
+475 silly ADD node_modules/tldts
+476 silly ADD node_modules/tinyglobby
+477 silly ADD node_modules/tinyexec
+478 silly ADD node_modules/tinybench
+479 silly ADD node_modules/symbol-tree
+480 silly ADD node_modules/std-env
+481 silly ADD node_modules/source-map-js
+482 silly ADD node_modules/sharp
+483 silly ADD node_modules/semver
+484 silly ADD node_modules/saxes
+485 silly ADD node_modules/rollup
+486 silly ADD node_modules/require-from-string
+487 silly ADD node_modules/rbush
+488 silly ADD node_modules/quickselect
+489 silly ADD node_modules/punycode
+490 silly ADD node_modules/postcss
+491 silly ADD node_modules/playwright-core
+492 silly ADD node_modules/playwright
+493 silly ADD node_modules/pinia
+494 silly ADD node_modules/picomatch
+495 silly ADD node_modules/picocolors
+496 silly ADD node_modules/path-browserify
+497 silly ADD node_modules/parse5
+498 silly ADD node_modules/parse5/node_modules/entities
+499 silly ADD node_modules/obug
+500 silly ADD node_modules/nanoid
+501 silly ADD node_modules/muggle-string
+502 silly ADD node_modules/mdn-data
+503 silly ADD node_modules/magic-string
+504 silly ADD node_modules/lru-cache
+505 silly ADD node_modules/leaflet
+506 silly ADD node_modules/jsdom
+507 silly ADD node_modules/is-potential-custom-element-name
+508 silly ADD node_modules/html-encoding-sniffer
+509 silly ADD node_modules/fuse.js
+510 silly ADD
+511 silly ADD node_modules/fdir
+512 silly ADD node_modules/expect-type
+513 silly ADD node_modules/estree-walker
+514 silly ADD node_modules/esbuild
+515 silly ADD node_modules/es-module-lexer
+516 silly ADD node_modules/entities
+517 silly ADD node_modules/detect-libc
+518 silly ADD node_modules/decimal.js
+519 silly ADD node_modules/data-urls
+520 silly ADD node_modules/csstype
+521 silly ADD node_modules/css-tree
+522 silly ADD node_modules/chai
+523 silly ADD node_modules/bidi-js
+524 silly ADD node_modules/assertion-error
+525 silly ADD node_modules/alien-signals
+526 silly ADD node_modules/@vue/shared
+527 silly ADD node_modules/@vue/server-renderer
+528 silly ADD node_modules/@vue/runtime-dom
+529 silly ADD node_modules/@vue/runtime-core
+530 silly ADD node_modules/@vue/reactivity
+531 silly ADD node_modules/@vue/language-core
+532 silly ADD node_modules/@vue/devtools-api
+533 silly ADD node_modules/@vue/compiler-ssr
+534 silly ADD node_modules/@vue/compiler-sfc
+535 silly ADD node_modules/@vue/compiler-sfc/node_modules/estree-walker
+536 silly ADD node_modules/@vue/compiler-dom
+537 silly ADD node_modules/@vue/compiler-core
+538 silly ADD node_modules/@vue/compiler-core/node_modules/estree-walker
+539 silly ADD node_modules/@volar/typescript
+540 silly ADD node_modules/@volar/source-map
+541 silly ADD node_modules/@volar/language-service
+542 silly ADD node_modules/@volar/language-core
+543 silly ADD node_modules/@vitest/spy
+544 silly ADD node_modules/@vitejs/plugin-vue
+545 silly ADD node_modules/@types/node
+546 silly ADD node_modules/@types/leaflet
+547 silly ADD node_modules/@types/geojson
+548 silly ADD node_modules/@types/estree
+549 silly ADD node_modules/@types/deep-eql
+550 silly ADD node_modules/@types/chai
+551 silly ADD node_modules/@rollup/rollup-win32-x64-msvc
+552 silly ADD node_modules/@rollup/rollup-win32-x64-gnu
+553 silly ADD
+554 silly ADD
+555 silly ADD
+556 silly ADD
+557 silly ADD
+558 silly ADD
+559 silly ADD
+560 silly ADD
+561 silly ADD
+562 silly ADD
+563 silly ADD
+564 silly ADD
+565 silly ADD
+566 silly ADD
+567 silly ADD
+568 silly ADD
+569 silly ADD
+570 silly ADD
+571 silly ADD
+572 silly ADD
+573 silly ADD
+574 silly ADD
+575 silly ADD
+576 silly ADD
+577 silly ADD node_modules/@playwright/test
+578 silly ADD node_modules/@jridgewell/trace-mapping
+579 silly ADD node_modules/@jridgewell/sourcemap-codec
+580 silly ADD node_modules/@jridgewell/resolve-uri
+581 silly ADD node_modules/@img/sharp-win32-x64
+582 silly ADD
+583 silly ADD
+584 silly ADD
+585 silly ADD node_modules/@img/sharp-wasm32
+586 silly ADD
+587 silly ADD
+588 silly ADD
+589 silly ADD
+590 silly ADD
+591 silly ADD
+592 silly ADD
+593 silly ADD
+594 silly ADD
+595 silly ADD
+596 silly ADD
+597 silly ADD
+598 silly ADD
+599 silly ADD
+600 silly ADD
+601 silly ADD
+602 silly ADD
+603 silly ADD
+604 silly ADD
+605 silly ADD
+606 silly ADD
+607 silly ADD node_modules/@img/colour
+608 silly ADD node_modules/@exodus/bytes
+609 silly ADD node_modules/@esbuild/win32-x64
+610 silly ADD
+611 silly ADD
+612 silly ADD
+613 silly ADD
+614 silly ADD
+615 silly ADD
+616 silly ADD
+617 silly ADD
+618 silly ADD
+619 silly ADD
+620 silly ADD
+621 silly ADD
+622 silly ADD
+623 silly ADD
+624 silly ADD
+625 silly ADD
+626 silly ADD
+627 silly ADD
+628 silly ADD
+629 silly ADD
+630 silly ADD
+631 silly ADD
+632 silly ADD
+633 silly ADD
+634 silly ADD
+635 silly ADD node_modules/@emnapi/runtime
+636 silly ADD node_modules/@csstools/css-tokenizer
+637 silly ADD node_modules/@csstools/css-syntax-patches-for-csstree
+638 silly ADD node_modules/@csstools/css-parser-algorithms
+639 silly ADD node_modules/@csstools/css-color-parser
+640 silly ADD node_modules/@csstools/css-calc
+641 silly ADD node_modules/@csstools/color-helpers
+642 silly ADD node_modules/@bramus/specificity
+643 silly ADD node_modules/@babel/types
+644 silly ADD node_modules/@babel/parser
+645 silly ADD node_modules/@babel/helper-validator-identifier
+646 silly ADD node_modules/@babel/helper-string-parser
+647 silly ADD node_modules/@asamuzakjp/nwsapi
+648 silly ADD node_modules/@asamuzakjp/generational-cache
+649 silly ADD node_modules/@asamuzakjp/dom-selector
+650 silly ADD node_modules/@asamuzakjp/css-color
+651 timing command:ci Completed in 7480ms
+652 verbose exit 0
+653 timing npm Completed in 7992ms
+654 info ok

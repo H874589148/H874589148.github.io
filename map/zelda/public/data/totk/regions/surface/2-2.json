@@ -1,0 +1,3801 @@
+[
+  {
+    "id": "totk-shrine-surface-hyrule-field-Dungeon004",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "马亚奇诺乌神庙",
+    "nameEn": "Mayachin Shrine",
+    "x": -705.5,
+    "y": 150.614990234375,
+    "z": 868.5,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "固定之物",
+    "description": "固定之物",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Mayachin_Shrine",
+    "descriptionEn": "A Fixed Device",
+    "subtitleEn": "A Fixed Device",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0004",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2004",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2004",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-lindor-s-brow-Dungeon020",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "希纳卡瓦卡神庙",
+    "nameEn": "Sinakawak Shrine",
+    "x": -1414.623779296875,
+    "y": 208.04180908203125,
+    "z": -756.8497924804688,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "飘浮之物",
+    "description": "飘浮之物",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Sinakawak_Shrine",
+    "descriptionEn": "An Uplifting Device",
+    "subtitleEn": "An Uplifting Device",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0020",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2020",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2020",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-lookout-landing-Dungeon029",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "伊修达古恩神庙",
+    "nameEn": "Ishodag Shrine",
+    "x": -879.3878784179688,
+    "y": 168.39999389648438,
+    "z": -422.5399169921875,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "吹风之物",
+    "description": "吹风之物",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Ishodag_Shrine",
+    "descriptionEn": "A Windy Device",
+    "subtitleEn": "A Windy Device",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0029",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2029",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2029",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-lookout-landing-Dungeon048",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "斯斯亚伊神庙",
+    "nameEn": "Susuyai Shrine",
+    "x": -785.4137573242188,
+    "y": 137.38156127929688,
+    "z": 434.0478820800781,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "飞驰之物",
+    "description": "飞驰之物",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Susuyai_Shrine",
+    "descriptionEn": "A Spinning Device",
+    "subtitleEn": "A Spinning Device",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0048",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2048",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2048",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-hyrule-field-Dungeon059",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "索纳帕诺神庙",
+    "nameEn": "Sonapan Shrine",
+    "x": -1921.5,
+    "y": 347.5,
+    "z": 358.5,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "残缺通道",
+    "description": "残缺通道",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Sonapan_Shrine",
+    "descriptionEn": "Missing Pathways",
+    "subtitleEn": "Missing Pathways",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0059",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2059",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2059",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-lookout-landing-Dungeon136",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "巧诺尼希乌神庙",
+    "nameEn": "Kyononis Shrine",
+    "x": -205.1547088623047,
+    "y": 139.89999389648438,
+    "z": -451.4667053222656,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "战斗的教导",
+    "description": "战斗的教导",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Kyononis_Shrine",
+    "descriptionEn": "Combat Training",
+    "subtitleEn": "Combat Training",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0136",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2136",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2136",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-lookout-landing-Dungeon142",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "吉欧希尼欧神庙",
+    "nameEn": "Jiosin Shrine",
+    "x": -240.74392700195312,
+    "y": 145.89999389648438,
+    "z": 371.0340881347656,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "巧穿迷墙",
+    "description": "巧穿迷墙",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Jiosin_Shrine",
+    "descriptionEn": "Shape Rotation",
+    "subtitleEn": "Shape Rotation",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0142",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2142",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2142",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF01",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF01",
+    "nameEn": "Korok HF01",
+    "x": -1849.0753173828125,
+    "y": 267.6043701171875,
+    "z": 329.1990966796875,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": -1797.98,
+        "Y": 225,
+        "Z": 323.45
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-HF22",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF22",
+    "nameEn": "Korok HF22",
+    "x": -880.588134765625,
+    "y": 125.20883178710938,
+    "z": 929.7100830078125,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": -776.07,
+        "Y": 123.5,
+        "Z": 500.62
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF10",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF10",
+    "nameEn": "Korok HF10",
+    "x": -1321.3421630859375,
+    "y": 116.41215515136719,
+    "z": 570.08837890625,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": -1550.65,
+        "Y": 133.5,
+        "Z": 1000.09
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL37",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL37",
+    "nameEn": "Korok LL37",
+    "x": -253.96511840820312,
+    "y": 134.91595458984375,
+    "z": -425.9103088378906,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL60",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL60",
+    "nameEn": "Korok LL60",
+    "x": -588.7369995117188,
+    "y": 130.02651977539062,
+    "z": 559.2005004882812,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL41",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL41",
+    "nameEn": "Korok LL41",
+    "x": -312.9949035644531,
+    "y": 130.50062561035156,
+    "z": -324.1188049316406,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL10",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL10",
+    "nameEn": "Korok LL10",
+    "x": -381.2712097167969,
+    "y": 497.77630615234375,
+    "z": -995.8673095703125,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL26",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL26",
+    "nameEn": "Korok LL26",
+    "x": -272.92034912109375,
+    "y": 239.93321228027344,
+    "z": -746.4461059570312,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "风车气球射击",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pinwheel Balloons",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL43",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL43",
+    "nameEn": "Korok LL43",
+    "x": -427.7953186035156,
+    "y": 144.29771423339844,
+    "z": -249.1621856689453,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追随花朵",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Flower Trail",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL25",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL25",
+    "nameEn": "Korok LL25",
+    "x": -344.479736328125,
+    "y": 164.27700805664062,
+    "z": -785.73095703125,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL19",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL19",
+    "nameEn": "Korok LL19",
+    "x": -675.1522216796875,
+    "y": 120.88836669921875,
+    "z": -860.52587890625,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追逐移动光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Moving Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL34",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL34",
+    "nameEn": "Korok LL34",
+    "x": -796.6137084960938,
+    "y": 187.67408752441406,
+    "z": -558.8001708984375,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追逐移动光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Moving Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF19",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF19",
+    "nameEn": "Korok HF19",
+    "x": -1557.4376220703125,
+    "y": 166.3408660888672,
+    "z": 824.299560546875,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追逐移动光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Moving Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL24",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL24",
+    "nameEn": "Korok LL24",
+    "x": -128.3128662109375,
+    "y": 202.34498596191406,
+    "z": -813.755859375,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL55",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL55",
+    "nameEn": "Korok LL55",
+    "x": -1146.0333251953125,
+    "y": 144.76832580566406,
+    "z": 381.286865234375,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "降落在目标上",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Land on Target",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL17",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL17",
+    "nameEn": "Korok LL17",
+    "x": -360.4242858886719,
+    "y": 384.4680480957031,
+    "z": -885.0150756835938,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "风车气球射击",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pinwheel Balloons",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL42",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL42",
+    "nameEn": "Korok LL42",
+    "x": -254.2786865234375,
+    "y": 151.8883514404297,
+    "z": -257.244140625,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF07",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF07",
+    "nameEn": "Korok HF07",
+    "x": -311.1424255371094,
+    "y": 131.0279998779297,
+    "z": 550.09375,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "击碎洞中的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Acorn in a Hole",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF11",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF11",
+    "nameEn": "Korok HF11",
+    "x": -1968.591796875,
+    "y": 254.26296997070312,
+    "z": 594.9315795898438,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB51",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB51",
+    "nameEn": "Korok LB51",
+    "x": -1588.9478759765625,
+    "y": 216.2071533203125,
+    "z": -228.90277099609375,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL61",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL61",
+    "nameEn": "Korok LL61",
+    "x": -1112.0283203125,
+    "y": 200.01451110839844,
+    "z": 570.541015625,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "补齐石头图案",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Pattern",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF24",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF24",
+    "nameEn": "Korok HF24",
+    "x": -1816.156494140625,
+    "y": 249.4437255859375,
+    "z": 971.9208984375,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "摆放供品",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Offering Plate",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF04",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF04",
+    "nameEn": "Korok HF04",
+    "x": -1955.851806640625,
+    "y": 312.9148254394531,
+    "z": 410.1116943359375,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "击碎洞中的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Acorn in a Hole",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL40",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL40",
+    "nameEn": "Korok LL40",
+    "x": -945.4945068359375,
+    "y": 133.2088165283203,
+    "z": -348.3009033203125,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "穿越顶板",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Through the Roof",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL33",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL33",
+    "nameEn": "Korok LL33",
+    "x": -1017.1166381835938,
+    "y": 115.53274536132812,
+    "z": -569.3999633789062,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "补齐石头图案",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Pattern",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL16",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL16",
+    "nameEn": "Korok LL16",
+    "x": -426.9474792480469,
+    "y": 223.02552795410156,
+    "z": -890.66259765625,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追随花朵",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Flower Trail",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL38",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL38",
+    "nameEn": "Korok LL38",
+    "x": -86.67422485351562,
+    "y": 138.0746612548828,
+    "z": -401.43255615234375,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "穿越顶板",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Through the Roof",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL30",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL30",
+    "nameEn": "Korok LL30",
+    "x": -237.4087371826172,
+    "y": 185.3637237548828,
+    "z": -632.455078125,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL11",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL11",
+    "nameEn": "Korok LL11",
+    "x": -52.51179504394531,
+    "y": 382.94610595703125,
+    "z": -971.3526611328125,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB59",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB59",
+    "nameEn": "Korok LB59",
+    "x": -1863.106689453125,
+    "y": 223.6117401123047,
+    "z": 93.76697540283203,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL56",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL56",
+    "nameEn": "Korok LL56",
+    "x": -217.74740600585938,
+    "y": 157.85377502441406,
+    "z": 383.1056213378906,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL21",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL21",
+    "nameEn": "Korok LL21",
+    "x": -287.3392028808594,
+    "y": 210.59173583984375,
+    "z": -839.581298828125,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL59",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL59",
+    "nameEn": "Korok LL59",
+    "x": -1088.655029296875,
+    "y": 165.67405700683594,
+    "z": 514.0573120117188,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射落悬挂的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Hanging Acorn",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL28",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL28",
+    "nameEn": "Korok LL28",
+    "x": -530.0032348632812,
+    "y": 139.56845092773438,
+    "z": -693.8859252929688,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL14",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL14",
+    "nameEn": "Korok LL14",
+    "x": -83.79281616210938,
+    "y": 425.15643310546875,
+    "z": -906.6775512695312,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射破固定气球",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Balloon",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL23",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL23",
+    "nameEn": "Korok LL23",
+    "x": -941.8992919921875,
+    "y": 134.967529296875,
+    "z": -819.6802978515625,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "限时到达终点光圈",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Goal Ring (Race)",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB52",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB52",
+    "nameEn": "Korok LB52",
+    "x": -1148.638427734375,
+    "y": 145.27195739746094,
+    "z": -221.74551391601562,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射落悬挂的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Hanging Acorn",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL18",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL18",
+    "nameEn": "Korok LL18",
+    "x": -61.38533020019531,
+    "y": 274.0316162109375,
+    "z": -867.260009765625,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "补齐石头图案",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Pattern",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF05",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF05",
+    "nameEn": "Korok HF05",
+    "x": -1408.6815185546875,
+    "y": 149.94618225097656,
+    "z": 464.5001525878906,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追逐移动光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Moving Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF14",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF14",
+    "nameEn": "Korok HF14",
+    "x": -1650.8919677734375,
+    "y": 246.53564453125,
+    "z": 687.9971313476562,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL35",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL35",
+    "nameEn": "Korok LL35",
+    "x": -664.67578125,
+    "y": 132.5267333984375,
+    "z": -546.9724731445312,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF15",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF15",
+    "nameEn": "Korok HF15",
+    "x": -1343.5684814453125,
+    "y": 115.9989013671875,
+    "z": 689.1953735351562,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF13",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF13",
+    "nameEn": "Korok HF13",
+    "x": -764.7544555664062,
+    "y": 135.03875732421875,
+    "z": 673.61767578125,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB57",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB57",
+    "nameEn": "Korok LB57",
+    "x": -1645.9635009765625,
+    "y": 233.78457641601562,
+    "z": 13.394867897033691,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "风车气球射击",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pinwheel Balloons",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB35",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB35",
+    "nameEn": "Korok LB35",
+    "x": -1163.93505859375,
+    "y": 174.73828125,
+    "z": -666.210205078125,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "将巨石放上石台",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Boulder Stand",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF02",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF02",
+    "nameEn": "Korok HF02",
+    "x": -1741.99609375,
+    "y": 226.561279296875,
+    "z": 400.96722412109375,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF23",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF23",
+    "nameEn": "Korok HF23",
+    "x": -124.77984619140625,
+    "y": 150.93580627441406,
+    "z": 938.1735229492188,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "接住蒲公英种子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Seed",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL22",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL22",
+    "nameEn": "Korok LL22",
+    "x": -351.24072265625,
+    "y": 286.58404541015625,
+    "z": -827.73486328125,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB58",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB58",
+    "nameEn": "Korok LB58",
+    "x": -1702.410888671875,
+    "y": 197.72503662109375,
+    "z": 83.89920043945312,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL45",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL45",
+    "nameEn": "Korok LL45",
+    "x": -1130.86865234375,
+    "y": 144.73806762695312,
+    "z": -18.49676513671875,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL12",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL12",
+    "nameEn": "Korok LL12",
+    "x": -666.3086547851562,
+    "y": 115.66795349121094,
+    "z": -962.9130859375,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射落悬挂的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Hanging Acorn",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL31",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL31",
+    "nameEn": "Korok LL31",
+    "x": -284.3594665527344,
+    "y": 118.17777252197266,
+    "z": -608.8650512695312,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "跳水",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Dive",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL51",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL51",
+    "nameEn": "Korok LL51",
+    "x": -1352.1409912109375,
+    "y": 121.50399780273438,
+    "z": 191.94619750976562,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-hyrule-field-HF20",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · HF20",
+    "nameEn": "Korok HF20",
+    "x": -1440.1544189453125,
+    "y": 127.72280883789062,
+    "z": 846.880126953125,
+    "region": "Hyrule Field",
+    "regionZh": "海拉鲁平原",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "接住蒲公英种子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Seed",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_CentralHyrule",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL29",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL29",
+    "nameEn": "Korok LL29",
+    "x": -612.7379150390625,
+    "y": 118.0430908203125,
+    "z": -666.6531372070312,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射破固定气球",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Balloon",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL09",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL09",
+    "nameEn": "Korok LL09",
+    "x": -394,
+    "y": 426.781005859375,
+    "z": -998.8673095703125,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射破固定气球",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Balloon",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB42",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB42",
+    "nameEn": "Korok LB42",
+    "x": -1346.6114501953125,
+    "y": 201.07485961914062,
+    "z": -530.5422973632812,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射落悬挂的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Hanging Acorn",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL52",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL52",
+    "nameEn": "Korok LL52",
+    "x": -1095.8321533203125,
+    "y": 150.65455627441406,
+    "z": 197.1937255859375,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "接住蒲公英种子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Seed",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB56",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB56",
+    "nameEn": "Korok LB56",
+    "x": -1399.055908203125,
+    "y": 130.00401306152344,
+    "z": -80.02751922607422,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拔出木塞",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pull the Plug",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL44",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL44",
+    "nameEn": "Korok LL44",
+    "x": -748.1771240234375,
+    "y": 136.485595703125,
+    "z": -200.2786407470703,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "击碎洞中的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Acorn in a Hole",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lindor-s-brow-LB25",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LB25",
+    "nameEn": "Korok LB25",
+    "x": -1287.8692626953125,
+    "y": 204.7017822265625,
+    "z": -897.4819946289062,
+    "region": "Lindor's Brow",
+    "regionZh": "拉布拉山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/KikinosaMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL13",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL13",
+    "nameEn": "Korok LL13",
+    "x": -254.20274353027344,
+    "y": 410.9171142578125,
+    "z": -943.8572387695312,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL48",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL48",
+    "nameEn": "Korok LL48",
+    "x": -923.5071411132812,
+    "y": 212.2342529296875,
+    "z": 44.93025207519531,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL20",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL20",
+    "nameEn": "Korok LL20",
+    "x": -421.38409423828125,
+    "y": 191.4886016845703,
+    "z": -845.1319580078125,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追逐移动光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Moving Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL50",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL50",
+    "nameEn": "Korok LL50",
+    "x": -425.9581604003906,
+    "y": 136.85281372070312,
+    "z": 146.88031005859375,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "风车气球射击",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pinwheel Balloons",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-lookout-landing-LL47",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · LL47",
+    "nameEn": "Korok LL47",
+    "x": -795.134033203125,
+    "y": 175.7209930419922,
+    "z": 14.05828857421875,
+    "region": "Lookout Landing",
+    "regionZh": "监视堡垒",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射破固定气球",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Balloon",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-dragonTear-surface-surface-DragonTears01",
+    "game": "totk",
+    "category": "dragonTear",
+    "layer": "surface",
+    "name": "龙之泪 01",
+    "nameEn": "Dragon Tear 1",
+    "x": -1412.5262451171875,
+    "y": 229.67532348632812,
+    "z": -966.0866088867188,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "description": "固定地表图案中的龙之泪位置。",
+    "guideUrl": "https://www.powerpyx.com/zelda-tears-of-the-kingdom-all-dragon-tears-locations/",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-skyviewTower-surface-tower01-1",
+    "game": "totk",
+    "category": "skyviewTower",
+    "layer": "surface",
+    "name": "监视堡垒 鸟望台",
+    "nameEn": "Lookout Landing Skyview Tower",
+    "x": -298.8500061035156,
+    "y": 123.94050598144531,
+    "z": -142.85000610351562,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "鸟望台位置由 ZeldaMods 对象地图核验。",
+    "messageId": "Tower01",
+    "icon": "tower",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Tower01",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-village-surface-city-basecamp-1",
+    "game": "totk",
+    "category": "village",
+    "layer": "surface",
+    "name": "监视堡垒",
+    "nameEn": "Lookout Landing",
+    "x": -254.11993408203125,
+    "y": 123.44666290283203,
+    "z": -101.6016845703125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "村庄位置由 ZeldaMods 对象地图核验。",
+    "messageId": "City_BaseCamp",
+    "icon": "village",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/City_BaseCamp",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-village-surface-horsestablebranchoffice-basecamp-12",
+    "game": "totk",
+    "category": "village",
+    "layer": "surface",
+    "name": "驿站分站",
+    "nameEn": "Mini Stable",
+    "x": -248.69700622558594,
+    "y": 124.51065063476562,
+    "z": -52.30645751953125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "驿站位置由 ZeldaMods 对象地图核验。",
+    "messageId": "HorseStableBranchOffice_BaseCamp",
+    "icon": "stable",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/HorseStableBranchOffice_BaseCamp",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-village-surface-newhyrulewesthatago-20",
+    "game": "totk",
+    "category": "village",
+    "layer": "surface",
+    "name": "新玛丽塔驿站",
+    "nameEn": "New Serenne Stable",
+    "x": -1361,
+    "y": 191.5,
+    "z": -724,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "驿站位置由 ZeldaMods 对象地图核验。",
+    "messageId": "NewHyruleWestHatago",
+    "icon": "stable",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/NewHyruleWestHatago",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-shop-surface-shoparmor-basecamp-1",
+    "game": "totk",
+    "category": "shop",
+    "layer": "surface",
+    "name": "防具店",
+    "nameEn": "Armor Shop",
+    "x": -205.7667999267578,
+    "y": 125.37027740478516,
+    "z": -86.80245208740234,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "商店或服务设施位置；营业内容以游戏内为准。",
+    "messageId": "ShopArmor_BaseCamp",
+    "icon": "shopArmor",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/ShopArmor_BaseCamp",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-shop-surface-shopgeneral-basecamp-8",
+    "game": "totk",
+    "category": "shop",
+    "layer": "surface",
+    "name": "杂货店",
+    "nameEn": "General Store",
+    "x": -205.7669677734375,
+    "y": 125.37027740478516,
+    "z": -76.56111145019531,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "商店或服务设施位置；营业内容以游戏内为准。",
+    "messageId": "ShopGeneral_BaseCamp",
+    "icon": "shopGeneral",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/ShopGeneral_BaseCamp",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-shop-surface-batteryexchangeshop-01-39",
+    "game": "totk",
+    "category": "shop",
+    "layer": "surface",
+    "name": "电池制造机",
+    "nameEn": "Crystal Refinery",
+    "x": -219.2041015625,
+    "y": 143.6400604248047,
+    "z": -191.8544921875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "商店或服务设施位置；营业内容以游戏内为准。",
+    "messageId": "BatteryExchangeShop_01",
+    "icon": "battery",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BatteryExchangeShop_01",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-centralhyrule-0018-22",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "王族的密道",
+    "nameEn": "Royal Hidden Passage",
+    "x": -325.66650390625,
+    "y": 159.5706329345703,
+    "z": -802.5263671875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_CentralHyrule_0018",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_CentralHyrule_0018",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-centralhyrule-0018-23",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "王族的密道",
+    "nameEn": "Royal Hidden Passage",
+    "x": -254.0375213623047,
+    "y": 113.50167083740234,
+    "z": -129,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_CentralHyrule_0018",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_CentralHyrule_0018",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-centralhyrule-0018-24",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "王族的密道",
+    "nameEn": "Royal Hidden Passage",
+    "x": -253.96670532226562,
+    "y": 132.8977508544922,
+    "z": -767.083984375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_CentralHyrule_0018",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_CentralHyrule_0018",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-centralhyrule-0020-27",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "腐朽的千年古树的洞窟",
+    "nameEn": "Ancient Tree Stump Cave",
+    "x": -1111.5,
+    "y": 128.1999969482422,
+    "z": 432.06256103515625,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_CentralHyrule_0020",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_CentralHyrule_0020",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-centralhyrule-0022-29",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "鸟鸣草原的洞窟",
+    "nameEn": "Passeri Greenbelt Cave",
+    "x": -512.3590698242188,
+    "y": 125.86895751953125,
+    "z": -127.59182739257812,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_CentralHyrule_0022",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_CentralHyrule_0022",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-centralhyrule-0030-31",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "贤者之神殿地下的洞窟",
+    "nameEn": "Sage Temple Cave",
+    "x": -1404.5,
+    "y": 101.55999755859375,
+    "z": 256.5,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_CentralHyrule_0030",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_CentralHyrule_0030",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hyruleridge-0000-144",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "北海拉鲁平原的洞窟",
+    "nameEn": "North Hyrule Plain Cave",
+    "x": -1234.1781005859375,
+    "y": 182.9717254638672,
+    "z": -770.2173461914062,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_HyruleRidge_0000",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_HyruleRidge_0000",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-hyruleridge-0000-145",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "北海拉鲁平原的洞窟",
+    "nameEn": "North Hyrule Plain Cave",
+    "x": -1188.38720703125,
+    "y": 177.8507843017578,
+    "z": -644.513671875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_HyruleRidge_0000",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_HyruleRidge_0000",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-chasm-surface-deephole-hyrulecastlewest-22",
+    "game": "totk",
+    "category": "chasm",
+    "layer": "surface",
+    "name": "海拉鲁城堡护城河西边深穴",
+    "nameEn": "Hyrule Castle Moat West Chasm",
+    "x": -922.6068725585938,
+    "y": 95.52115631103516,
+    "z": -666.79248046875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "通往地底的深穴入口位置。",
+    "messageId": "DeepHole_HyruleCastleWest",
+    "icon": "chasm",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/DeepHole_HyruleCastleWest",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-chasm-surface-deephole-hyruleplains-24",
+    "game": "totk",
+    "category": "chasm",
+    "layer": "surface",
+    "name": "海拉鲁平原的深穴",
+    "nameEn": "Hyrule Field Chasm",
+    "x": -255.0257110595703,
+    "y": 103.46820831298828,
+    "z": 299.58056640625,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "通往地底的深穴入口位置。",
+    "messageId": "DeepHole_HyrulePlains",
+    "icon": "chasm",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/DeepHole_HyrulePlains",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  }
+]

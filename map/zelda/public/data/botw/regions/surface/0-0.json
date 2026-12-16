@@ -1,0 +1,304 @@
+[
+  {
+    "id": "botw-shrine-surface-hebra-Dungeon118",
+    "game": "botw",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "托·库摩神庙",
+    "nameEn": "To Quomo Shrine",
+    "x": -4022.127197265625,
+    "y": 301.09124755859375,
+    "z": -3711.696533203125,
+    "region": "Hebra",
+    "regionZh": "海布拉地区",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "subtitle": "托·库摩的祝福",
+    "description": "托·库摩的祝福",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/To_Quomo_Shrine",
+    "descriptionEn": "To Quomo's Blessing",
+    "subtitleEn": "To Quomo's Blessing",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon118",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/LocationMarker/MapRegion_Hebura",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon118_sub",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon118_sub",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "botw-shrine-surface-hebra-Dungeon088",
+    "game": "botw",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "席亚·米乌神庙",
+    "nameEn": "Hia Miu Shrine",
+    "x": -4446.01806640625,
+    "y": 342.85357666015625,
+    "z": -3802.418701171875,
+    "region": "Hebra",
+    "regionZh": "海布拉地区",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "subtitle": "力之试练 终阶",
+    "description": "力之试练 终阶",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Hia_Miu_Shrine",
+    "descriptionEn": "A Major Test of Strength",
+    "subtitleEn": "A Major Test of Strength",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon088",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/LocationMarker/MapRegion_Hebura",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon082_sub",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon082_sub",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-a-1-H23",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · H23",
+    "nameEn": "Korok H23",
+    "x": -4424.15478515625,
+    "y": 497.164794921875,
+    "z": -3215.942138671875,
+    "region": "A-1",
+    "regionZh": "网格 A-1",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-a-1-H24",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · H24",
+    "nameEn": "Korok H24",
+    "x": -4230.89306640625,
+    "y": 284.85693359375,
+    "z": -3134.811279296875,
+    "region": "A-1",
+    "regionZh": "网格 A-1",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-a-1-H17",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · H17",
+    "nameEn": "Korok H17",
+    "x": -4155.93701171875,
+    "y": 350.44818115234375,
+    "z": -3404.128173828125,
+    "region": "A-1",
+    "regionZh": "网格 A-1",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-a-1-H01",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · H01",
+    "nameEn": "Korok H01",
+    "x": -4397.6064453125,
+    "y": 332.44537353515625,
+    "z": -3773.916748046875,
+    "region": "A-1",
+    "regionZh": "网格 A-1",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-a-1-H07",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · H07",
+    "nameEn": "Korok H07",
+    "x": -4167.162109375,
+    "y": 516.820068359375,
+    "z": -3615.93701171875,
+    "region": "A-1",
+    "regionZh": "网格 A-1",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-a-1-H02",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · H02",
+    "nameEn": "Korok H02",
+    "x": -4029.338623046875,
+    "y": 464.85235595703125,
+    "z": -3760.17919921875,
+    "region": "A-1",
+    "regionZh": "网格 A-1",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  }
+]

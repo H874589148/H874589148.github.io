@@ -1,0 +1,983 @@
+[
+  {
+    "id": "totk-shrine-surface-ulri-mountain-Dungeon044",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "卡马兹奇萨神庙",
+    "nameEn": "Kamatukis Shrine",
+    "x": 3431.066650390625,
+    "y": 189.9747314453125,
+    "z": -3356.71728515625,
+    "region": "Ulri Mountain",
+    "regionZh": "乌尔利山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "全力一击",
+    "description": "全力一击",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Kamatukis_Shrine",
+    "descriptionEn": "A Precise Strike",
+    "subtitleEn": "A Precise Strike",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0044",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MoriMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2044",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2044",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-eldin-canyon-Dungeon054",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "希巴吉塔奇欧神庙",
+    "nameEn": "Sibajitak Shrine",
+    "x": 2400.267822265625,
+    "y": 521.6953125,
+    "z": -3275.067138671875,
+    "region": "Eldin Canyon",
+    "regionZh": "奥尔汀峡谷",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "连接道路之钥",
+    "description": "连接道路之钥",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Sibajitak_Shrine",
+    "descriptionEn": "Alignment",
+    "subtitleEn": "Alignment",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0054",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_EldinCanyon",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2054",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2054",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-eldin-canyon-Dungeon088",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "奇马亚塔神庙",
+    "nameEn": "Kimayat Shrine",
+    "x": 2864.04150390625,
+    "y": 360.05279541015625,
+    "z": -3638.216064453125,
+    "region": "Eldin Canyon",
+    "regionZh": "奥尔汀峡谷",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "孑然一身之战 粉碎",
+    "description": "孑然一身之战 粉碎",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Kimayat_Shrine",
+    "descriptionEn": "Proving Grounds: Smash",
+    "subtitleEn": "Proving Grounds: Smash",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0088",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_EldinCanyon",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2088",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2088",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-ulri-mountain-EC03",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · EC03",
+    "nameEn": "Korok EC03",
+    "x": 2968.302978515625,
+    "y": 330.35113525390625,
+    "z": -3648.064208984375,
+    "region": "Ulri Mountain",
+    "regionZh": "乌尔利山",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 3349.6,
+        "Y": 327,
+        "Z": -3664.5
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MoriMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-ulri-mountain-UM09",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · UM09",
+    "nameEn": "Korok UM09",
+    "x": 3446.3603515625,
+    "y": 159.80406188964844,
+    "z": -3173.0654296875,
+    "region": "Ulri Mountain",
+    "regionZh": "乌尔利山",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 3965.74,
+        "Y": 284.5,
+        "Z": -3097.01
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MoriMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-ulri-mountain-UM13",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · UM13",
+    "nameEn": "Korok UM13",
+    "x": 3151.256103515625,
+    "y": 252.312744140625,
+    "z": -3092.47705078125,
+    "region": "Ulri Mountain",
+    "regionZh": "乌尔利山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MoriMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-ulri-mountain-UM02",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · UM02",
+    "nameEn": "Korok UM02",
+    "x": 3453.025634765625,
+    "y": 315.89666748046875,
+    "z": -3580.593994140625,
+    "region": "Ulri Mountain",
+    "regionZh": "乌尔利山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "风车气球射击",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pinwheel Balloons",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MoriMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-ulri-mountain-UM05",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · UM05",
+    "nameEn": "Korok UM05",
+    "x": 3772.291015625,
+    "y": 281.1558532714844,
+    "z": -3377.22021484375,
+    "region": "Ulri Mountain",
+    "regionZh": "乌尔利山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "将巨石放上石台",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Boulder Stand",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MoriMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-eldin-canyon-EC05",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · EC05",
+    "nameEn": "Korok EC05",
+    "x": 2405.96533203125,
+    "y": 520.324462890625,
+    "z": -3327.94970703125,
+    "region": "Eldin Canyon",
+    "regionZh": "奥尔汀峡谷",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "穿越顶板",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Through the Roof",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_EldinCanyon",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-ulri-mountain-UM03",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · UM03",
+    "nameEn": "Korok UM03",
+    "x": 3186.2021484375,
+    "y": 196.2164764404297,
+    "z": -3458.822509765625,
+    "region": "Ulri Mountain",
+    "regionZh": "乌尔利山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "降落在目标上",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Land on Target",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MoriMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-ulri-mountain-UM04",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · UM04",
+    "nameEn": "Korok UM04",
+    "x": 3267.365966796875,
+    "y": 139.6878662109375,
+    "z": -3396.783203125,
+    "region": "Ulri Mountain",
+    "regionZh": "乌尔利山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MoriMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-eldin-canyon-EC02",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · EC02",
+    "nameEn": "Korok EC02",
+    "x": 2233.67138671875,
+    "y": 342.70001220703125,
+    "z": -3677.483642578125,
+    "region": "Eldin Canyon",
+    "regionZh": "奥尔汀峡谷",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_EldinCanyon",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-ulri-mountain-UM14",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · UM14",
+    "nameEn": "Korok UM14",
+    "x": 3350.308349609375,
+    "y": 164.95855712890625,
+    "z": -3074.138671875,
+    "region": "Ulri Mountain",
+    "regionZh": "乌尔利山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "摆放供品",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Offering Plate",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MoriMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-eldin-canyon-EC01",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · EC01",
+    "nameEn": "Korok EC01",
+    "x": 3078.40234375,
+    "y": 320.1803894042969,
+    "z": -3682.720947265625,
+    "region": "Eldin Canyon",
+    "regionZh": "奥尔汀峡谷",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "风车气球射击",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pinwheel Balloons",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_EldinCanyon",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-eldin-canyon-EC09",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · EC09",
+    "nameEn": "Korok EC09",
+    "x": 2172.319091796875,
+    "y": 561.3685913085938,
+    "z": -3036.158447265625,
+    "region": "Eldin Canyon",
+    "regionZh": "奥尔汀峡谷",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "接住蒲公英种子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Seed",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_EldinCanyon",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-eldin-canyon-EC07",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · EC07",
+    "nameEn": "Korok EC07",
+    "x": 2155.552001953125,
+    "y": 582.9805908203125,
+    "z": -3055.784423828125,
+    "region": "Eldin Canyon",
+    "regionZh": "奥尔汀峡谷",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "限时到达终点光圈",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Goal Ring (Race)",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_EldinCanyon",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-eldin-canyon-EC08",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · EC08",
+    "nameEn": "Korok EC08",
+    "x": 2231.74365234375,
+    "y": 551.6575317382812,
+    "z": -3042.2138671875,
+    "region": "Eldin Canyon",
+    "regionZh": "奥尔汀峡谷",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射落悬挂的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Hanging Acorn",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_EldinCanyon",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-ulri-mountain-UM15",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · UM15",
+    "nameEn": "Korok UM15",
+    "x": 3544.47412109375,
+    "y": 187.8728485107422,
+    "z": -3023.964111328125,
+    "region": "Ulri Mountain",
+    "regionZh": "乌尔利山",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "降落在目标上",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Land on Target",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MoriMt",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-eldin-canyon-EC04",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · EC04",
+    "nameEn": "Korok EC04",
+    "x": 2671.914306640625,
+    "y": 482.05914306640625,
+    "z": -3442.48046875,
+    "region": "Eldin Canyon",
+    "regionZh": "奥尔汀峡谷",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/MapArea_EldinCanyon",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-akkala-0011-9",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "骷髅池塘的洞窟",
+    "nameEn": "Skull Lake Cave",
+    "x": 3321.5,
+    "y": 276.5,
+    "z": -3424,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Akkala_0011",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Akkala_0011",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-eldin-0022-34",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "达鲁马湖的魔窟",
+    "nameEn": "Lake Darman Monster Den",
+    "x": 2373.343017578125,
+    "y": 550.839599609375,
+    "z": -3051.70263671875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Eldin_0022",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Eldin_0022",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-eldin-0030-41",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "蜥蜴地洞",
+    "nameEn": "Lizard's Burrow",
+    "x": 2206.31396484375,
+    "y": 510.9432373046875,
+    "z": -3075.3193359375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Eldin_0030",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Eldin_0030",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-chasm-surface-deephole-akkareskull-5",
+    "game": "totk",
+    "category": "chasm",
+    "layer": "surface",
+    "name": "骷髅池塘的深穴",
+    "nameEn": "Skull Lake Chasm",
+    "x": 3246.81640625,
+    "y": 61.89331817626953,
+    "z": -3441.88330078125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "通往地底的深穴入口位置。",
+    "messageId": "DeepHole_AkkareSkull",
+    "icon": "chasm",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/DeepHole_AkkareSkull",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  }
+]

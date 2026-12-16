@@ -1,0 +1,1956 @@
+[
+  {
+    "id": "botw-shrine-surface-lake-Dungeon054",
+    "game": "botw",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "卡奥·玛卡神庙",
+    "nameEn": "Ka'o Makagh Shrine",
+    "x": 522.9542236328125,
+    "y": 191.9074249267578,
+    "z": 3525.324462890625,
+    "region": "Lake",
+    "regionZh": "湖之塔地区",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "subtitle": "连接道路之物",
+    "description": "连接道路之物",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Ka'o_Makagh_Shrine",
+    "descriptionEn": "Metal Doors Open the Way",
+    "subtitleEn": "Metal Doors Open the Way",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon054",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon054_sub",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon054_sub",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "botw-shrine-surface-lake-Dungeon080",
+    "game": "botw",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "希·塔塔恩科神庙",
+    "nameEn": "Shoqa Tatone Shrine",
+    "x": 94.99838256835938,
+    "y": 119.671875,
+    "z": 3840.94287109375,
+    "region": "Lake",
+    "regionZh": "湖之塔地区",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "subtitle": "力之试练 高阶",
+    "description": "力之试练 高阶",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Shoqa_Tatone_Shrine",
+    "descriptionEn": "A Modest Test of Strength",
+    "subtitleEn": "A Modest Test of Strength",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon080",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon076_sub",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon076_sub",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "botw-shrine-surface-faron-Dungeon050",
+    "game": "botw",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "塞伊·乌托神庙",
+    "nameEn": "Shai Utoh Shrine",
+    "x": 1586.375244140625,
+    "y": 179.9945526123047,
+    "z": 3613.991943359375,
+    "region": "Faron",
+    "regionZh": "费罗尼地区",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "subtitle": "防倾之物",
+    "description": "防倾之物",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Shai_Utoh_Shrine",
+    "descriptionEn": "Halt the Tilt",
+    "subtitleEn": "Halt the Tilt",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon050",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/LocationMarker/MapRegion_Firone",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon050_sub",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/Dungeon/Dungeon050_sub",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-7-L53",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L53",
+    "nameEn": "Korok L53",
+    "x": 581.2494506835938,
+    "y": 123.03912353515625,
+    "z": 3007.602783203125,
+    "region": "F-7",
+    "regionZh": "网格 F-7",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L56",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L56",
+    "nameEn": "Korok L56",
+    "x": 824.9434204101562,
+    "y": 120.73628997802734,
+    "z": 3005.300537109375,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L57",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L57",
+    "nameEn": "Korok L57",
+    "x": 806.0728759765625,
+    "y": 124.54973602294922,
+    "z": 3112.856201171875,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L75",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L75",
+    "nameEn": "Korok L75",
+    "x": 645.7246704101562,
+    "y": 152.3000030517578,
+    "z": 3615.123046875,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L89",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L89",
+    "nameEn": "Korok L89",
+    "x": 286.8358154296875,
+    "y": 109.9000015258789,
+    "z": 3899.42236328125,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L52",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L52",
+    "nameEn": "Korok L52",
+    "x": 406.11358642578125,
+    "y": 139.90000915527344,
+    "z": 3051.13427734375,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L87",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L87",
+    "nameEn": "Korok L87",
+    "x": 97.36087036132812,
+    "y": 145.46632385253906,
+    "z": 3821.547607421875,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L78",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L78",
+    "nameEn": "Korok L78",
+    "x": 891.1671142578125,
+    "y": 284.3682556152344,
+    "z": 3694.826904296875,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L59",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L59",
+    "nameEn": "Korok L59",
+    "x": 56.6949462890625,
+    "y": 109.89762878417969,
+    "z": 3150.02294921875,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L71",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L71",
+    "nameEn": "Korok L71",
+    "x": 279.02508544921875,
+    "y": 184.6331329345703,
+    "z": 3503.7900390625,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L77",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L77",
+    "nameEn": "Korok L77",
+    "x": 639.39111328125,
+    "y": 219.09579467773438,
+    "z": 3710.8388671875,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L88",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L88",
+    "nameEn": "Korok L88",
+    "x": 265.6219482421875,
+    "y": 111.81475830078125,
+    "z": 3837.0078125,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L65",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L65",
+    "nameEn": "Korok L65",
+    "x": 271.719482421875,
+    "y": 222.37265014648438,
+    "z": 3289.58935546875,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L91",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L91",
+    "nameEn": "Korok L91",
+    "x": 517.5667724609375,
+    "y": 193.85452270507812,
+    "z": 3765.022705078125,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L55",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L55",
+    "nameEn": "Korok L55",
+    "x": 695.5232543945312,
+    "y": 119.43766784667969,
+    "z": 3071.40966796875,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L61",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L61",
+    "nameEn": "Korok L61",
+    "x": 742.8929443359375,
+    "y": 134.01922607421875,
+    "z": 3243.07958984375,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L76",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L76",
+    "nameEn": "Korok L76",
+    "x": 522.4663696289062,
+    "y": 166.30335998535156,
+    "z": 3680.958251953125,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L74",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L74",
+    "nameEn": "Korok L74",
+    "x": 367.0970458984375,
+    "y": 176.9334716796875,
+    "z": 3642.119140625,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L92",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L92",
+    "nameEn": "Korok L92",
+    "x": 909.6229248046875,
+    "y": 183.59579467773438,
+    "z": 3837.292236328125,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L70",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L70",
+    "nameEn": "Korok L70",
+    "x": 216.32260131835938,
+    "y": 199.1464080810547,
+    "z": 3488.014892578125,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L72",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L72",
+    "nameEn": "Korok L72",
+    "x": 963.302978515625,
+    "y": 173.48321533203125,
+    "z": 3371.102783203125,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L73",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L73",
+    "nameEn": "Korok L73",
+    "x": 266.10235595703125,
+    "y": 276.4652404785156,
+    "z": 3668.951416015625,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L66",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L66",
+    "nameEn": "Korok L66",
+    "x": 699.9200439453125,
+    "y": 133.67205810546875,
+    "z": 3276.862548828125,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L60",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L60",
+    "nameEn": "Korok L60",
+    "x": 69.03472900390625,
+    "y": 127.1400375366211,
+    "z": 3221.873291015625,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L90",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L90",
+    "nameEn": "Korok L90",
+    "x": 416.757080078125,
+    "y": 106.41260528564453,
+    "z": 3848.9228515625,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-f-8-L86",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L86",
+    "nameEn": "Korok L86",
+    "x": 13.9576416015625,
+    "y": 106.5948257446289,
+    "z": 3790.429931640625,
+    "region": "F-8",
+    "regionZh": "网格 F-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F35",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F35",
+    "nameEn": "Korok F35",
+    "x": 1857.4305419921875,
+    "y": 176.84051513671875,
+    "z": 3351.671630859375,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-L58",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L58",
+    "nameEn": "Korok L58",
+    "x": 1196.099853515625,
+    "y": 132.03419494628906,
+    "z": 3055.431396484375,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F55",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F55",
+    "nameEn": "Korok F55",
+    "x": 1821.037353515625,
+    "y": 272.0273742675781,
+    "z": 3742.025634765625,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F40",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F40",
+    "nameEn": "Korok F40",
+    "x": 1449.4744873046875,
+    "y": 222.69558715820312,
+    "z": 3531.367919921875,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F38",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F38",
+    "nameEn": "Korok F38",
+    "x": 1217.3858642578125,
+    "y": 135.04061889648438,
+    "z": 3524.105224609375,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F27",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F27",
+    "nameEn": "Korok F27",
+    "x": 1799.42041015625,
+    "y": 224.83380126953125,
+    "z": 3157.65478515625,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F53",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F53",
+    "nameEn": "Korok F53",
+    "x": 1374.62060546875,
+    "y": 107.24613189697266,
+    "z": 3751.463623046875,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F25",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F25",
+    "nameEn": "Korok F25",
+    "x": 1406.7125244140625,
+    "y": 255.48915100097656,
+    "z": 3198.7548828125,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F42",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F42",
+    "nameEn": "Korok F42",
+    "x": 1733.1610107421875,
+    "y": 168.0592803955078,
+    "z": 3450.58935546875,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F15",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F15",
+    "nameEn": "Korok F15",
+    "x": 1325.560791015625,
+    "y": 296.66778564453125,
+    "z": 3008.677734375,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F34",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F34",
+    "nameEn": "Korok F34",
+    "x": 1492.117431640625,
+    "y": 188.12911987304688,
+    "z": 3370.484619140625,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F48",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F48",
+    "nameEn": "Korok F48",
+    "x": 1757.8018798828125,
+    "y": 253.70486450195312,
+    "z": 3685.9775390625,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F23",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F23",
+    "nameEn": "Korok F23",
+    "x": 1012.0673828125,
+    "y": 127.12100982666016,
+    "z": 3258.183349609375,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F24",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F24",
+    "nameEn": "Korok F24",
+    "x": 1055.1160888671875,
+    "y": 167.1360626220703,
+    "z": 3254.7705078125,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F41",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F41",
+    "nameEn": "Korok F41",
+    "x": 1552.487060546875,
+    "y": 182.81076049804688,
+    "z": 3529.2412109375,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-L79",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · L79",
+    "nameEn": "Korok L79",
+    "x": 1074.549560546875,
+    "y": 182.09524536132812,
+    "z": 3620.944580078125,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F20",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F20",
+    "nameEn": "Korok F20",
+    "x": 1943.7462158203125,
+    "y": 348.58984375,
+    "z": 3009.421630859375,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F19",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F19",
+    "nameEn": "Korok F19",
+    "x": 1785.5367431640625,
+    "y": 344.3603210449219,
+    "z": 3011.0703125,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F28",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F28",
+    "nameEn": "Korok F28",
+    "x": 1803.734375,
+    "y": 202.60110473632812,
+    "z": 3221.99560546875,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F56",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F56",
+    "nameEn": "Korok F56",
+    "x": 1625.4940185546875,
+    "y": 143.74700927734375,
+    "z": 3891.732421875,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F46",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F46",
+    "nameEn": "Korok F46",
+    "x": 1840.6885986328125,
+    "y": 135.0218048095703,
+    "z": 3595.8271484375,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F26",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F26",
+    "nameEn": "Korok F26",
+    "x": 1660.1514892578125,
+    "y": 252.65347290039062,
+    "z": 3163.641845703125,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F39",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F39",
+    "nameEn": "Korok F39",
+    "x": 1378.0985107421875,
+    "y": 256.94000244140625,
+    "z": 3503.561279296875,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-korok-surface-g-8-F54",
+    "game": "botw",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · F54",
+    "nameEn": "Korok F54",
+    "x": 1513.7421875,
+    "y": 136.27101135253906,
+    "z": 3725.036865234375,
+    "region": "G-8",
+    "regionZh": "网格 G-8",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-botw",
+    "description": "克洛格解谜地点；每个地点计 1 颗果实。",
+    "guideUrl": "https://github.com/zeldamods/objmap",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-skyviewTower-surface-tower14-11",
+    "game": "botw",
+    "category": "skyviewTower",
+    "layer": "surface",
+    "name": "费罗尼之塔",
+    "nameEn": "Faron Tower",
+    "x": 1331.203125,
+    "y": 290.75,
+    "z": 3273.72265625,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "希卡塔位置由 ZeldaMods 对象地图核验。",
+    "messageId": "Tower14",
+    "icon": "oldTower",
+    "source": "zeldamods-objmap-botw",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/LocationMarker/Tower14",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-village-surface-faronhatago002-18",
+    "game": "botw",
+    "category": "village",
+    "layer": "surface",
+    "name": "高原驿站",
+    "nameEn": "Highland Stable",
+    "x": 529.60009765625,
+    "y": 200.55810546875,
+    "z": 3450.882568359375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "驿站位置由 ZeldaMods 对象地图核验。",
+    "messageId": "FaronHatago002",
+    "icon": "stable",
+    "source": "zeldamods-objmap-botw",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/LocationMarker/FaronHatago002",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "botw-village-surface-faronhatago001-21",
+    "game": "botw",
+    "category": "village",
+    "layer": "surface",
+    "name": "湖畔驿站",
+    "nameEn": "Lakeside Stable",
+    "x": 1552.022705078125,
+    "y": 210.56248474121094,
+    "z": 3537.839111328125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "驿站位置由 ZeldaMods 对象地图核验。",
+    "messageId": "FaronHatago001",
+    "icon": "stable",
+    "source": "zeldamods-objmap-botw",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "botw-game-text",
+        "textId": "StaticMsg/LocationMarker/FaronHatago001",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  }
+]

@@ -1,0 +1,1923 @@
+[
+  {
+    "id": "totk-shrine-surface-popla-foothills-Dungeon056",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "乌兹修奇神庙",
+    "nameEn": "Utsushok Shrine",
+    "x": 669.9970092773438,
+    "y": 190.92599487304688,
+    "z": 3358.3935546875,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "纵与横",
+    "description": "纵与横",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Utsushok_Shrine",
+    "descriptionEn": "Long or Wide",
+    "subtitleEn": "Long or Wide",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0056",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2056",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2056",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-shrine-surface-popla-foothills-Dungeon141",
+    "game": "totk",
+    "category": "shrine",
+    "layer": "surface",
+    "name": "乔久乌乌神庙",
+    "nameEn": "Joju-u-u Shrine",
+    "x": 1515.1944580078125,
+    "y": 261.1430969238281,
+    "z": 3577.113525390625,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "reviewed",
+    "source": "zeldamods-objmap-totk",
+    "subtitle": "连接桥梁",
+    "description": "连接桥梁",
+    "guideUrl": "https://www.zeldadungeon.net/wiki/Joju-u-u_Shrine",
+    "descriptionEn": "Building Bridges",
+    "subtitleEn": "Building Bridges",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/0141",
+        "method": "english-match"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2141",
+        "method": "english-match"
+      },
+      "subtitle": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Dungeon/2141",
+        "method": "english-match"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF86",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF86",
+    "nameEn": "Korok PF86",
+    "x": 397.65167236328125,
+    "y": 106.42245483398438,
+    "z": 3861.706298828125,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 67.88,
+        "Y": 111,
+        "Z": 3759.13
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF68",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF68",
+    "nameEn": "Korok PF68",
+    "x": 47.98863983154297,
+    "y": 130.4541778564453,
+    "z": 3393.378173828125,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 221.57,
+        "Y": 175.5,
+        "Z": 3533.8
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF82",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF82",
+    "nameEn": "Korok PF82",
+    "x": 994.705810546875,
+    "y": 107.05345153808594,
+    "z": 3804.744140625,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 1397.62,
+        "Y": 107.61,
+        "Z": 3642.27
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF73",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF73",
+    "nameEn": "Korok PF73",
+    "x": 517.4816284179688,
+    "y": 177.01747131347656,
+    "z": 3513.773193359375,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 522,
+        "Y": 156.26,
+        "Z": 3464
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF67",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF67",
+    "nameEn": "Korok PF67",
+    "x": 1979.1820068359375,
+    "y": 155.2731170654297,
+    "z": 3390.53466796875,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 2,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "帮助克洛格与朋友会合",
+    "description": "帮助克洛格与朋友会合，完成后获得 2 颗果实。",
+    "route": {
+      "end": {
+        "X": 1611.22,
+        "Y": 166.5,
+        "Z": 3490.6
+      }
+    },
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Korok Friends",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF58",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF58",
+    "nameEn": "Korok PF58",
+    "x": 1475.6119384765625,
+    "y": 191.943359375,
+    "z": 3263.5283203125,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF81",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF81",
+    "nameEn": "Korok PF81",
+    "x": 1610.6365966796875,
+    "y": 197.32574462890625,
+    "z": 3802.168212890625,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追逐移动光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Moving Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF55",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF55",
+    "nameEn": "Korok PF55",
+    "x": 1023.264892578125,
+    "y": 122.0498275756836,
+    "z": 3228.34326171875,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射破固定气球",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Balloon",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF75",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF75",
+    "nameEn": "Korok PF75",
+    "x": 1793.89794921875,
+    "y": 135.0338592529297,
+    "z": 3580.353515625,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF76",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF76",
+    "nameEn": "Korok PF76",
+    "x": 389.6363525390625,
+    "y": 185.12890625,
+    "z": 3608.894775390625,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "将巨石放上石台",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Boulder Stand",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF57",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF57",
+    "nameEn": "Korok PF57",
+    "x": 1532.960205078125,
+    "y": 201.7685089111328,
+    "z": 3261.471435546875,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追随花朵",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Flower Trail",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF79",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF79",
+    "nameEn": "Korok PF79",
+    "x": 814.0850219726562,
+    "y": 210.74452209472656,
+    "z": 3704.927734375,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追随花朵",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Flower Trail",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF87",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF87",
+    "nameEn": "Korok PF87",
+    "x": 272.3720703125,
+    "y": 109.51911163330078,
+    "z": 3905.60302734375,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "射落悬挂的橡子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Hanging Acorn",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF64",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF64",
+    "nameEn": "Korok PF64",
+    "x": 1847.4315185546875,
+    "y": 164.32078552246094,
+    "z": 3342.593017578125,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "摆放供品",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Offering Plate",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF77",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF77",
+    "nameEn": "Korok PF77",
+    "x": 527.3883666992188,
+    "y": 176.60496520996094,
+    "z": 3665.8974609375,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "将巨石放上石台",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Boulder Stand",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF72",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF72",
+    "nameEn": "Korok PF72",
+    "x": 1372.972900390625,
+    "y": 277.5108337402344,
+    "z": 3508.73486328125,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "接住蒲公英种子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Seed",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF53",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF53",
+    "nameEn": "Korok PF53",
+    "x": 1273.703125,
+    "y": 210.15052795410156,
+    "z": 3190.65087890625,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "接住蒲公英种子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Seed",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF78",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF78",
+    "nameEn": "Korok PF78",
+    "x": 1637.46435546875,
+    "y": 284.5218811035156,
+    "z": 3675.983154296875,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "跳水",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Dive",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF52",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF52",
+    "nameEn": "Korok PF52",
+    "x": 1793.1199951171875,
+    "y": 186.0101318359375,
+    "z": 3179.002685546875,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "跳水",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Dive",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF70",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF70",
+    "nameEn": "Korok PF70",
+    "x": 1738.267333984375,
+    "y": 155.66177368164062,
+    "z": 3468.015625,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF85",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF85",
+    "nameEn": "Korok PF85",
+    "x": 573,
+    "y": 140.29949951171875,
+    "z": 3853,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF71",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF71",
+    "nameEn": "Korok PF71",
+    "x": 953.8298950195312,
+    "y": 128.24351501464844,
+    "z": 3476.40771484375,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "调查静止光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Stationary Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF74",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF74",
+    "nameEn": "Korok PF74",
+    "x": 1449.47705078125,
+    "y": 222.64773559570312,
+    "z": 3531.73291015625,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "追逐移动光点",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Moving Lights",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF50",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF50",
+    "nameEn": "Korok PF50",
+    "x": 1580.8389892578125,
+    "y": 333.78948974609375,
+    "z": 3033.531005859375,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "接住蒲公英种子",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Catch the Seed",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF83",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF83",
+    "nameEn": "Korok PF83",
+    "x": 1095.997314453125,
+    "y": 107.84976959228516,
+    "z": 3832.778076171875,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF54",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF54",
+    "nameEn": "Korok PF54",
+    "x": 1235.091552734375,
+    "y": 151.695068359375,
+    "z": 3217.126953125,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "穿越顶板",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Through the Roof",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF60",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF60",
+    "nameEn": "Korok PF60",
+    "x": 206.39669799804688,
+    "y": 165.94261169433594,
+    "z": 3312.529541015625,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "举起石头",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Rock Lift",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF80",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF80",
+    "nameEn": "Korok PF80",
+    "x": 588.991943359375,
+    "y": 140,
+    "z": 3740,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "跳水",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Dive",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF61",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF61",
+    "nameEn": "Korok PF61",
+    "x": 1691.970947265625,
+    "y": 171.5,
+    "z": 3324.425048828125,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF84",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF84",
+    "nameEn": "Korok PF84",
+    "x": 101.44619750976562,
+    "y": 138.2331085205078,
+    "z": 3842.4326171875,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拔出木塞",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pull the Plug",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF65",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF65",
+    "nameEn": "Korok PF65",
+    "x": 795.5808715820312,
+    "y": 186.64320373535156,
+    "z": 3345.529052734375,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "风车气球射击",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Pinwheel Balloons",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-korok-surface-popla-foothills-PF59",
+    "game": "totk",
+    "category": "korok",
+    "layer": "surface",
+    "name": "呀哈哈 · PF59",
+    "nameEn": "Korok PF59",
+    "x": 1327.75,
+    "y": 199,
+    "z": 3275.25,
+    "region": "Popla Foothills",
+    "regionZh": "泡泡拉高地",
+    "dlc": false,
+    "seedWeight": 1,
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "source": "zeldamods-objmap-totk",
+    "puzzleType": "拼合方块",
+    "description": "克洛格解谜地点；具体解谜类型以对象数据为准。",
+    "guideUrl": "https://github.com/zeldamods/objmap-totk",
+    "puzzleTypeEn": "Puzzle Blocks",
+    "localization": {
+      "name": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "regionZh": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/BuramuPlateau",
+        "method": "english-match"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      },
+      "puzzleType": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-village-surface-faronhatago001-15",
+    "game": "totk",
+    "category": "village",
+    "layer": "surface",
+    "name": "湖畔驿站",
+    "nameEn": "Lakeside Stable",
+    "x": 1552.022705078125,
+    "y": 210.56248474121094,
+    "z": 3537.839111328125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "驿站位置由 ZeldaMods 对象地图核验。",
+    "messageId": "FaronHatago001",
+    "icon": "stable",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/FaronHatago001",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-village-surface-faronhatago002-16",
+    "game": "totk",
+    "category": "village",
+    "layer": "surface",
+    "name": "高原驿站",
+    "nameEn": "Highland Stable",
+    "x": 529.60009765625,
+    "y": 200.55810546875,
+    "z": 3450.882568359375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "驿站位置由 ZeldaMods 对象地图核验。",
+    "messageId": "FaronHatago002",
+    "icon": "stable",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/FaronHatago002",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-shop-surface-forgeshopgolem-46",
+    "game": "totk",
+    "category": "shop",
+    "layer": "surface",
+    "name": "锻造魔像",
+    "nameEn": "Smithing Construct",
+    "x": 1356.912841796875,
+    "y": -631.9738159179688,
+    "z": 3375.746826171875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "商店或服务设施位置；营业内容以游戏内为准。",
+    "messageId": "ForgeShopGolem",
+    "icon": "sword",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/ForgeShopGolem",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-well-0043b-1",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "科莫莱海滩的洞窟",
+    "nameEn": "Komo Shoreline Cave",
+    "x": 486.9327392578125,
+    "y": 113.21366119384766,
+    "z": 3831.136474609375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Well_0043B",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Well_0043B",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-firone-0008-51",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "思古兰特树海的遗迹窟",
+    "nameEn": "Pagos Woods Excavation Site",
+    "x": 671.8048095703125,
+    "y": 129.38632202148438,
+    "z": 3109.480712890625,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Firone_0008",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Firone_0008",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-firone-0022-56",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "撒戎树海的洞窟",
+    "nameEn": "Sarjon Woods Cave",
+    "x": 1203.0943603515625,
+    "y": 130.9193115234375,
+    "z": 3170.906005859375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Firone_0022",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Firone_0022",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-firone-0029-59",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "帕发海岸的天井窟",
+    "nameEn": "Puffer Beach Overhead Cave",
+    "x": 283.9779968261719,
+    "y": 138.57913208007812,
+    "z": 3851.468994140625,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_Firone_0029",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_Firone_0029",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-haterueast-0006-104",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "路特斯湖的洞窟",
+    "nameEn": "Corta Lake Cave",
+    "x": 1676.7952880859375,
+    "y": 269.8357849121094,
+    "z": 3038.772705078125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_HateruEast_0006",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_HateruEast_0006",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-haterueast-0007-105",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "罗达伊湖附近的横洞",
+    "nameEn": "Rodai Lakefront Tunnel",
+    "x": 1896.3988037109375,
+    "y": 237.52804565429688,
+    "z": 3111.24365234375,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_HateruEast_0007",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_HateruEast_0007",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-haterueast-0008-106",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "克拉尔湖附近的洞窟",
+    "nameEn": "Calora Lake Cave",
+    "x": 1958.7816162109375,
+    "y": 298.3885803222656,
+    "z": 3032.7861328125,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_HateruEast_0008",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_HateruEast_0008",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-haterueast-0009-108",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "布伊达湖附近的洞窟",
+    "nameEn": "Rassla Lake Cave",
+    "x": 1813.530029296875,
+    "y": 224,
+    "z": 3738.020263671875,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_HateruEast_0009",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_HateruEast_0009",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  },
+  {
+    "id": "totk-cave-surface-cave-haterueast-0014-110",
+    "game": "totk",
+    "category": "cave",
+    "layer": "surface",
+    "name": "乌波茨台地的洞窟",
+    "nameEn": "Ubota Point Cave",
+    "x": 1446.71923828125,
+    "y": 182.77279663085938,
+    "z": 3483.650390625,
+    "region": "surface",
+    "regionZh": "地面",
+    "dlc": false,
+    "seedWeight": 1,
+    "description": "洞窟入口位置；同一洞窟的多个入口分别标记，不包含水井。",
+    "messageId": "Cave_HateruEast_0014",
+    "icon": "cave",
+    "source": "zeldamods-objmap-totk",
+    "verification": "verified",
+    "localizationStatus": "translated",
+    "localization": {
+      "name": {
+        "kind": "game-text",
+        "source": "totk-game-text",
+        "textId": "LocationMsg/Location/Cave_HateruEast_0014",
+        "method": "message-id"
+      },
+      "regionZh": {
+        "kind": "project-translation",
+        "source": "project-localization"
+      },
+      "description": {
+        "kind": "project",
+        "source": "project-localization"
+      }
+    }
+  }
+]

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.tools/
+scripts/.cache/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.local
+.DS_Store

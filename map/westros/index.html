@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="权力的游戏维斯特洛中文世界地图，支持羊皮卷与彩绘版本切换、缩放和拖动。">
+  <title>维斯特洛大陆 · 世界地图</title>
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="westeros-body">
+  <header class="viewer-header">
+    <a class="viewer-nav" href="../index.html" aria-label="返回世界地图">← <span>世界地图</span></a>
+    <div class="viewer-heading">
+      <p>GAME OF THRONES · ATLAS</p>
+      <h1>维斯特洛大陆</h1>
+    </div>
+    <a class="viewer-nav viewer-original" id="originalLink" href="Westros300ppi.jpg" target="_blank" rel="noopener">查看原图 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="viewer-main">
+    <section class="map-frame" aria-label="维斯特洛地图查看器">
+      <div class="map-viewport" id="mapViewport" tabindex="0" role="region" aria-label="可缩放地图" aria-describedby="mapHelp">
+        <img id="mapImage" class="map-image" src="Westros300ppi.jpg" alt="维斯特洛大陆中文羊皮卷地图" draggable="false">
+        <div class="map-vignette" aria-hidden="true"></div>
+        <div class="map-loading" id="mapLoading" role="status">正在展开图卷…</div>
+        <div class="map-error" id="mapError" role="alert" hidden>
+          <p>图卷暂时无法展开，请检查网络后重试。</p>
+          <button class="viewer-button" id="retryButton" type="button">重新加载</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="viewer-toolbar" aria-label="地图控制">
+      <div class="version-switch" role="group" aria-label="地图版本">
+        <button class="version-button is-active" type="button" data-map="parchment" aria-pressed="true">羊皮卷版</button>
+        <button class="version-button" type="button" data-map="color" aria-pressed="false">彩绘版</button>
+      </div>
+
+      <div class="zoom-controls" role="group" aria-label="缩放控制">
+        <button class="viewer-button zoom-button" id="zoomOut" type="button" aria-label="缩小地图">−</button>
+        <button class="viewer-button reset-button" id="resetButton" type="button" aria-label="复位地图">复位</button>
+        <button class="viewer-button zoom-button" id="zoomIn" type="button" aria-label="放大地图">+</button>
+        <output class="zoom-value" id="zoomValue" aria-live="polite" aria-label="当前缩放比例">100%</output>
+      </div>
+
+      <p class="map-help" id="mapHelp">拖动探索 · 滚轮缩放 · 方向键平移 · + / − 缩放 · 0 复位</p>
+    </section>
+  </main>
+
+  <footer class="viewer-footer">非官方粉丝作品。地图素材与相关作品权利归原权利方所有。</footer>
+  <script src="../../js/common.js"></script>
+</body>
+</html>
