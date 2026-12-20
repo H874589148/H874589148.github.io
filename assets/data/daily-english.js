@@ -1,8 +1,8 @@
 /* 自动生成：请运行 node tools/build-daily-english.js 更新，勿手动维护。 */
 window.YuexinmiaoDailyEnglish = {
-  "dateline": "2026-12-20",
-  "content": "Count the streetlights, and feel less alone.",
-  "note": "数一数路灯，就没那么孤单。",
-  "fenxiang_img": "https://staticedu-wps-cache.iciba.com/image/27f7b1335c9f97f642e7849eefeb066c.png",
-  "tts": "https://staticedu-wps-cache.iciba.com/audio/6a77626c8eaf596bca96637ad2506f5d.mp3"
+  "dateline": "2026-12-21",
+  "content": "The longest night of the year is already turning.",
+  "note": "一年中最长的夜，已经开始转向白天。",
+  "fenxiang_img": "https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png",
+  "tts": "https://staticedu-wps-cache.iciba.com/audio/7adf3ed2a52bf9955fd72dd0cb486904.mp3"
 };
