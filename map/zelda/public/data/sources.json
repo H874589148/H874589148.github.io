@@ -105,7 +105,7 @@
     "url": "https://stamen.com/cartographers-play-video-games-a-review-of-the-map-in-the-legend-of-zelda-tears-of-the-kingdom/",
     "license": "新增文字与 SVG 为项目编辑内容；游戏原设计与截图权利仍归原权利方",
     "usage": "社区解谜类型、上游异常字段的中文对照；三层选择器图形参考",
-    "localFiles": "scripts/localization-overrides.mjs; src/pages/MapPage.vue",
+    "localFiles": "scripts/localization-overrides.mjs; js/map-page.js",
     "modification": "非官方自行翻译保留英文并标识；云层、山峰和地底轮廓按游戏截图重绘 SVG，非官方提取纹理；截图不随网站分发",
     "retrievedAt": "2026-12-16T00:00:00.000Z"
   }

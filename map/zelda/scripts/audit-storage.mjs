@@ -38,7 +38,8 @@ for (const [index, file] of pngFiles.entries()) {
 console.log(JSON.stringify({
   total: size(files.reduce((total, file) => total + file.bytes, 0)),
   directories: [...groups.entries()].sort((a, b) => b[1] - a[1]).map(([directory, bytes]) => ({ directory, ...size(bytes) })),
-  assets: ['public/assets/maps/', 'public/assets/compendium/', 'public/data/', 'scripts/.cache/', 'dist/'].map((directory) => ({ directory, ...size(sum(directory)) })),
+  runtime: size(sum('index.html') + sum('css/') + sum('js/') + sum('data/') + sum('public/assets/')),
+  assets: ['public/assets/maps/', 'public/assets/compendium/', 'data/', 'public/data/', 'scripts/.cache/', 'dist/'].map((directory) => ({ directory, ...size(sum(directory)) })),
   largestFiles: [...files].sort((a, b) => b.bytes - a.bytes).slice(0, 15),
   filesOver100MiB: files.filter((file) => file.bytes >= 100 * 1048576),
   compendium: {

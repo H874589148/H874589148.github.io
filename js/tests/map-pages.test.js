@@ -24,8 +24,8 @@ function assertLocalReferences(file) {
 test('世界选择页按顺序提供两个真实世界与轻量预览', () => {
     const html = code('map/index.html');
     const worlds = [...html.matchAll(/<a class="world-card" href="([^"]+)"/g)].map(match => match[1]);
-    assert.deepEqual(worlds, ['zelda/dist/index.html', 'westros/index.html']);
-    assert.match(html, /src="zelda\/dist\/assets\/maps\/totk\/surface\/preview\.webp"/);
+    assert.deepEqual(worlds, ['zelda/index.html', 'westros/index.html']);
+    assert.match(html, /src="zelda\/public\/assets\/maps\/totk\/surface\/preview\.webp"/);
     assert.match(html, /src="westros\/preview\.webp"/);
     assert.doesNotMatch(html, /敬请期待/);
     assertLocalReferences('map/index.html');
@@ -65,13 +65,24 @@ test('首页地图卡片、图标、搜索映射和两页挂件配置完整', ()
     assert.match(games, /map: '\.\.\/map\/index\.html'/);
 });
 
-test('塞尔达生产入口、hash 路由与相对资源适配已接入', () => {
-    const vite = code('map/zelda/vite.config.ts');
-    const router = code('map/zelda/src/router.ts');
-    const data = code('map/zelda/src/services/data.ts');
-    assert.match(vite, /command === 'build' \? '\.\/' : '\/',/);
-    assert.match(router, /createWebHashHistory\(\)/);
-    assert.match(data, /fetch\(staticUrl\(url\)\)/);
-    assert.match(data, /image: staticUrl\(entry\.image\)/);
+test('塞尔达原生入口、hash 路由与本地经典脚本完整', () => {
+    const entry = code('map/zelda/index.html');
+    const app = code('map/zelda/js/app.js');
+    const data = code('map/zelda/js/data.js');
+    assert.doesNotMatch(entry, /type="module"|\/src\/main\.ts|https?:\/\//);
+    assert.match(entry, /defer src="\.\/js\/app\.js"/);
+    assert.match(app, /addEventListener\('hashchange'/);
+    assert.match(data, /document\.createElement\('script'\)/);
+    assertLocalReferences('map/zelda/index.html');
     assertLocalReferences('map/zelda/dist/index.html');
+    const redirect = code('map/zelda/dist/index.html').match(/<script>([\s\S]*?)<\/script>/)[1];
+    let destination;
+    vm.runInNewContext(redirect, { location: { search: '?from=old', hash: '#/characters?character=totk-character-link', replace(url) { destination = url; } } });
+    assert.equal(destination, '../index.html?from=old#/characters?character=totk-character-link');
+    assert.doesNotMatch(code('map/zelda/css/style.css'), /@import|url\(\s*['"]?https?:/);
+    for (const name of ['core', 'data', 'ui', 'map', 'map-page', 'library', 'app']) {
+        const source = code(`map/zelda/js/${name}.js`);
+        assert.doesNotMatch(source, /\bfetch\s*\(|\bXMLHttpRequest\b|\bimport\s*\(/);
+        new vm.Script(source);
+    }
 });

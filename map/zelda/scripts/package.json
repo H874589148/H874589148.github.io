@@ -1,0 +1,26 @@
+{
+  "name": "zelda-data-maintenance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "可选资料维护和验收工具；网页运行与发布无需安装此目录依赖",
+  "engines": { "node": ">=20.9" },
+  "scripts": {
+    "sync:data": "node build-marker-chunks.mjs && node validate-data.mjs && node export-runtime.mjs",
+    "check:data": "node validate-data.mjs && node export-runtime.mjs --check",
+    "test": "node --test ../tests/native-core.test.cjs && npm run check:data",
+    "test:browser": "node ../tests/native-browser.cjs",
+    "serve": "node ../tests/static-server.cjs",
+    "fetch:data": "node fetch-data.mjs && node apply-localization.mjs && npm run sync:data",
+    "fetch:localization": "node fetch-localization.mjs && npm run localize",
+    "localize": "node apply-localization.mjs && npm run sync:data",
+    "refresh:facilities": "node build-location-markers.mjs && npm run localize",
+    "fetch:maps": "node fetch-maps.mjs && node export-runtime.mjs",
+    "audit:storage": "node audit-storage.mjs",
+    "compress:compendium": "node compress-compendium.mjs && npm run sync:data"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0",
+    "sharp": "0.35.6"
+  }
+}
