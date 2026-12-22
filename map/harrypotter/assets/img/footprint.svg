@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- 自制脚印图标（仅交互叠加元素）：脚尖朝上 -->
+  <ellipse cx="12" cy="7.6" rx="5" ry="6.8" fill="#3b2a17"/>
+  <ellipse cx="12" cy="18.2" rx="3.7" ry="4.1" fill="#3b2a17"/>
+</svg>

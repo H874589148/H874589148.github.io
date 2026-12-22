@@ -21,12 +21,13 @@ function assertLocalReferences(file) {
     }
 }
 
-test('世界选择页按顺序提供两个真实世界与轻量预览', () => {
+test('世界选择页按顺序提供三个真实世界与本地预览', () => {
     const html = code('map/index.html');
     const worlds = [...html.matchAll(/<a class="world-card" href="([^"]+)"/g)].map(match => match[1]);
-    assert.deepEqual(worlds, ['zelda/index.html', 'westros/index.html']);
+    assert.deepEqual(worlds, ['zelda/index.html', 'westros/index.html', 'harrypotter/index.html']);
     assert.match(html, /src="zelda\/public\/assets\/maps\/totk\/surface\/preview\.webp"/);
     assert.match(html, /src="westros\/preview\.webp"/);
+    assert.match(html, /src="harrypotter\/assets\/img\/cover\.jpg"/);
     assert.doesNotMatch(html, /敬请期待/);
     assertLocalReferences('map/index.html');
     const preview = fs.statSync(path.join(base, 'map/westros/preview.webp'));

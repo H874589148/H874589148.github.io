@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="《哈利·波特》活点地图互动网页：念咒显形，整幅高清长卷自由浏览，人物脚印实时移动。非官方粉丝作品。">
+  <meta name="theme-color" content="#1a120b">
+  <title>活点地图 · The Marauder's Map</title>
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- 仪式首屏：折叠的羊皮纸 -->
+  <section id="ritual" class="ritual" aria-label="开图仪式">
+    <div class="ritual-desk">
+      <p class="ritual-heading">The Marauder's Map</p>
+      <button type="button" id="parchment" class="parchment" aria-label="轻点羊皮纸，念出咒语以显现地图">
+        <img src="assets/img/cover.jpg" alt="折叠的活点地图羊皮纸封面" draggable="false">
+      </button>
+      <p class="incantation" id="incantation" aria-live="polite"></p>
+      <p class="ritual-sub" id="ritual-sub">用魔杖（鼠标 / 手指）轻点羊皮纸</p>
+    </div>
+    <footer class="ritual-footer">
+      非官方粉丝作品，仅供个人学习与娱乐 · 底图扫描：
+      <a href="https://www.deviantart.com/littlefallingstar/art/The-Marauders-Map-389921556" target="_blank" rel="noopener noreferrer">LittleFallingStar / DeviantArt</a>
+      · 原设计 © Warner Bros. / MinaLima
+    </footer>
+  </section>
+
+  <!-- 地图主界面 -->
+  <main id="map-app" class="map-app" hidden aria-label="活点地图主界面">
+    <div id="map" class="map" aria-label="活点地图长卷，可拖拽平移、滚轮或双指缩放"></div>
+
+    <header class="hud hud-top">
+      <h1 class="hud-title">The Marauder's Map</h1>
+      <div class="hud-actions" role="toolbar" aria-label="地图操作">
+        <label class="region-picker">
+          <span class="sr-only">快捷定位到区域</span>
+          <select id="region-select" title="快捷定位到区域">
+            <option value="">快捷定位…</option>
+          </select>
+        </label>
+        <button type="button" id="btn-actors" class="hud-btn" aria-pressed="true" title="显示 / 隐藏人物脚印">人物</button>
+        <button type="button" id="btn-speed" class="hud-btn" title="切换人物移动速度">1×</button>
+        <button type="button" id="btn-fullscreen" class="hud-btn" title="全屏 / 横屏（F）">全屏</button>
+        <button type="button" id="btn-help" class="hud-btn" title="操作帮助（H）">帮助</button>
+        <button type="button" id="btn-mischief" class="hud-btn hud-btn-primary" title="恶作剧完毕，清空地图（M）">Mischief Managed</button>
+      </div>
+    </header>
+
+    <div class="hud hud-zoom" role="group" aria-label="缩放控制">
+      <button type="button" id="btn-zoom-in" class="hud-btn" title="放大（+）" aria-label="放大">+</button>
+      <button type="button" id="btn-zoom-out" class="hud-btn" title="缩小（−）" aria-label="缩小">−</button>
+      <button type="button" id="btn-reset" class="hud-btn" title="复位视图（0）" aria-label="复位视图">⌂</button>
+    </div>
+
+    <!-- 角色卡片 -->
+    <aside id="actor-card" class="actor-card" hidden aria-live="polite">
+      <button type="button" id="actor-card-close" class="actor-card-close" aria-label="关闭角色卡片">×</button>
+      <h2 id="actor-card-name"></h2>
+      <p id="actor-card-title"></p>
+      <p id="actor-card-status"></p>
+    </aside>
+
+    <!-- 帮助弹层 -->
+    <div id="help-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="help-title">
+      <div class="modal-panel">
+        <button type="button" id="help-close" class="actor-card-close" aria-label="关闭帮助">×</button>
+        <h2 id="help-title">操作指南</h2>
+        <div class="help-columns">
+          <div>
+            <h3>电脑端</h3>
+            <ul>
+              <li>拖拽：平移地图</li>
+              <li>滚轮 / <kbd>+</kbd> <kbd>−</kbd>：缩放</li>
+              <li>方向键：平移</li>
+              <li><kbd>0</kbd>：复位视图</li>
+              <li><kbd>F</kbd>：全屏</li>
+              <li><kbd>M</kbd>：恶作剧完毕 / 重新开图</li>
+              <li><kbd>H</kbd>：帮助 · <kbd>Esc</kbd>：关闭弹层</li>
+            </ul>
+          </div>
+          <div>
+            <h3>手机 / 平板</h3>
+            <ul>
+              <li>单指拖拽：平移地图</li>
+              <li>双指捏合：缩放</li>
+              <li>双击：放大</li>
+              <li>「全屏」按钮：进入全屏并尝试锁定横屏</li>
+              <li>iPhone 不支持网页全屏：可旋转设备，或通过 Safari「添加到主屏幕」获得全屏体验</li>
+              <li>点触人物名字：查看角色卡片</li>
+            </ul>
+          </div>
+        </div>
+        <p class="help-note">人物与路线为虚构演示，非任何真实数据。</p>
+      </div>
+    </div>
+
+    <!-- 横屏 / 全屏降级提示 -->
+    <div id="rotate-tip" class="toast" hidden role="status"></div>
+
+    <!-- 出处 -->
+    <button type="button" id="credits-btn" class="credits-btn" aria-expanded="false" aria-controls="credits-drawer">出处 · Credits</button>
+    <footer id="credits-drawer" class="credits-drawer" hidden>
+      <h2>素材出处与许可</h2>
+      <ul>
+        <li>
+          底图（整幅长卷扫描，29764×7016）：
+          <a href="https://www.deviantart.com/littlefallingstar/art/The-Marauders-Map-389921556" target="_blank" rel="noopener noreferrer">The Marauders Map — LittleFallingStar / DeviantArt</a>。
+          由作者将官方道具 36 张扫描拼接而成；作者声明仅限个人使用，本站按粉丝非商业用途署名引用。
+        </li>
+        <li>活点地图原始设计 © Warner Bros. / MinaLima；《哈利·波特》相关名称与角色 © J.K. Rowling / Warner Bros.，本站为非官方粉丝作品，不作商业用途。</li>
+        <li>地图引擎：<a href="https://leafletjs.com/" target="_blank" rel="noopener noreferrer">Leaflet</a>（BSD-2-Clause，本地副本见 assets/vendor/leaflet）。</li>
+        <li>英文字体：<a href="https://fonts.google.com/specimen/IM+Fell+English" target="_blank" rel="noopener noreferrer">IM Fell English</a>（SIL Open Font License，本地副本见 assets/fonts）。</li>
+        <li>备用图片来源：<a href="https://archive.org/details/MaraudersPDF" target="_blank" rel="noopener noreferrer">Internet Archive — Marauder's PDF</a>（本站未采用，仅作记录）。</li>
+        <li>人物、路线与剧情均为虚构演示；脚印图标为本站自制 SVG（仅交互元素，非底图）。</li>
+      </ul>
+      <p class="credits-note">完整清单见仓库 <code>CREDITS.md</code>。如权利人认为不妥，请联系删除。</p>
+    </footer>
+  </main>
+
+  <script src="assets/vendor/leaflet/leaflet.js"></script>
+  <script src="assets/js/map-config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/map.js"></script>
+  <script src="assets/js/actors.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/ritual.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
